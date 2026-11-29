@@ -80,7 +80,8 @@ export const CONTABILIDAD: Section[] = [
 <tr><td>Cuadro de Resultados → cuenta <strong>Utilidades</strong> (PN)</td><td>Cuenta <strong>Disponibilidades</strong> (caja y bancos)</td></tr>
 <tr><td>Se puede ganar plata y no tenerla</td><td>Se puede tener plata y estar perdiendo</td></tr>
 </table></div>
-<span class="warn">Las empresas no quiebran por perder plata: quiebran cuando no pueden pagar. El <strong>runway</strong> es una métrica financiera: cuenta caja, no utilidad.</span>`,
+<span class="warn">Las empresas no quiebran por perder plata: quiebran cuando no pueden pagar. El <strong>runway</strong> es una métrica financiera: cuenta caja, no utilidad.</span>
+<span class="tip">La respuesta que toman los parciales desde 2023: <strong>"lo económico tiene que ver con lo patrimonial y lo financiero con la liquidez"</strong>. La opción "lo económico se ve en el Balance y lo financiero en el Cuadro de Resultados" está mal.</span>`,
       },
       {
         title: 'Cuentas patrimoniales: Activo',

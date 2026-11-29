@@ -1260,4 +1260,264 @@ export const QUESTIONS: Question[] = [
     ],
     explain: 'Technology Readiness Level: la creó la NASA en los 70 y hoy la usan agencias, aceleradoras e inversores.',
   },
+
+  /* ---------- Preguntas de parciales 2023 a 2025 (1° parcial) ---------- */
+  {
+    sec: 'EBT',
+    q: '¿Cuál de estas características NO corresponde a una Empresa de Base Tecnológica?',
+    options: ['Optimización de costos.', 'Alto valor agregado.', 'Desarrollo tecnológico.', 'Vinculación entre ciencia y mercado.'],
+    explain: 'Recuperatorio de 2023. Una EBT se define por el valor agregado y el desarrollo tecnológico, no por ser la más barata.',
+  },
+  {
+    sec: 'EBT',
+    q: '¿Qué significa que una EBT tenga un TRL elevado?',
+    options: ['Que su tecnología está suficientemente madura.', 'Que tiene más acceso a recursos financieros.', 'Que está en instancia de aceleración.', 'Ninguna de las anteriores.'],
+    explain: 'El TRL mide la madurez de la tecnología, de 1 a 9. Recuperatorio de 2023.',
+  },
+  {
+    sec: 'EBT',
+    q: 'En el contexto de las EBT, el valor agregado representa mejor…',
+    options: [
+      'La habilidad de la empresa para innovar y ofrecer soluciones únicas en el mercado.',
+      'La cantidad total invertida en tecnología.',
+      'Todas las anteriores.',
+      'La diferencia entre la inversión inicial y el capital social.',
+    ],
+    explain: 'Respuesta corregida en el 1° parcial de 2023: "todas" fue marcada como incorrecta.',
+  },
+  {
+    sec: 'Economía',
+    q: 'La diferencia entre lo Económico y lo Financiero es que…',
+    options: [
+      'Lo económico tiene que ver con lo patrimonial y lo financiero con la liquidez.',
+      'Lo económico se refleja en el Balance y lo financiero en el Cuadro de Resultados.',
+      'Lo económico no se refleja en ningún documento contable.',
+      'Todas las anteriores.',
+    ],
+    explain: 'Aparece en los parciales de 2023 y 2024. La opción del Balance y el Cuadro de Resultados fue corregida como incorrecta: los dos muestran lo económico.',
+  },
+  {
+    sec: 'Economía',
+    q: '¿Cuáles son los factores de la producción?',
+    options: ['Tierra, trabajo, capital y empresario/Estado.', 'Renta, salario, interés y beneficio.', 'Tierra, trabajo, capital e interés.', 'Oferta, demanda, precio y cantidad.'],
+    explain: 'Renta, salario, interés y beneficio son sus remuneraciones, no los factores.',
+  },
+  {
+    sec: 'Dinero',
+    q: '¿Cuál de estas NO es una función del dinero?',
+    options: ['Rendimiento.', 'Medio de pago.', 'Unidad de cuenta.', 'Depósito de valor.'],
+    explain: 'Recuperatorio de 2024. El dinero sirve para pagar, medir y guardar valor; el rendimiento es de las inversiones.',
+  },
+  {
+    sec: 'Dinero',
+    q: '¿Qué origina la inflación de demanda?',
+    options: [
+      'Un aumento de la demanda agregada por encima de la oferta agregada.',
+      'Un aumento de los precios de los bienes y servicios para producir.',
+      'Las expectativas de que se repita la inflación anterior.',
+      'Que la oferta de dinero crezca más que la demanda de dinero.',
+    ],
+    explain: 'Las otras son la inflación de costos, la inercial y la monetaria.',
+  },
+  {
+    sec: 'Mercado',
+    q: 'En competencia perfecta, ¿qué influencia tiene cada empresa sobre el precio?',
+    options: ['Ninguna: es tomadora de precio.', 'Alta, porque hay pocas empresas.', 'Total: fija el precio.', 'Depende de la publicidad.'],
+    explain: 'Parcial de 2024: muchas empresas, información perfecta, ninguna influencia en el precio. En el oligopolio son pocas, con información imperfecta y mucha influencia.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: 'El patrimonio neto, según la corrección de la cátedra, son…',
+    options: ['Las deudas con los socios.', 'Las deudas con terceros.', 'El resultado de restar el activo al pasivo.', 'Todas son correctas.'],
+    explain: 'Recuperatorio de 2023. Ojo: "activo menos pasivo" estaría bien, pero la opción dice "restar el activo al pasivo", que es pasivo menos activo.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: 'La contabilidad refleja…',
+    options: [
+      'Hechos económicos pasados, presentes y proyectados a futuro por el ente.',
+      'Solo hechos económicos del ente que ya sucedieron.',
+      'Hechos financieros del ejercicio en curso y proyectados.',
+      'Ninguna de las anteriores.',
+    ],
+    explain: 'Respuesta corregida por la cátedra en el recuperatorio de 2023, y repetida en 2024.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: '¿Cómo se ordena el estado de resultados?',
+    options: [
+      'Se muestran los ingresos y luego los egresos.',
+      'El activo por liquidez decreciente.',
+      'El pasivo por exigibilidad creciente.',
+      'Activo y pasivo por liquidez.',
+    ],
+    explain: 'Ordenar por liquidez y exigibilidad es del balance, no del estado de resultados.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: 'Los estados contables contienen…',
+    options: [
+      'El cuadro de resultados y el balance de un ejercicio.',
+      'Los asientos por partida doble en orden cronológico.',
+      'Los asientos ordenados según el tipo de cuenta.',
+      'El plan de cuentas.',
+    ],
+    explain: 'Los asientos en orden cronológico son el libro diario, y por tipo de cuenta, el libro mayor.',
+  },
+  {
+    sec: 'Partida doble',
+    q: 'Un hecho económico es…',
+    options: ['Un hecho que modifica el patrimonio del ente.', 'Un hecho que genera una variación del efectivo.', 'Un devengamiento de obligaciones.', 'Un hecho que modifica el patrimonio neto.'],
+    explain: 'Recuperatorio de 2023. Un hecho económico puede no mover el efectivo (una venta a crédito) ni el patrimonio neto (una compra al contado).',
+  },
+  {
+    sec: 'Partida doble',
+    q: 'En el libro mayor se expresan…',
+    options: ['Los asientos contables según el tipo de cuenta.', 'Los asientos por partida doble en orden cronológico.', 'El cuadro de resultados.', 'El balance de cierre.'],
+    explain: 'El diario es cronológico y obligatorio; el mayor agrupa los movimientos por cuenta para ver su saldo.',
+  },
+  {
+    sec: 'Tasas',
+    q: 'En interés simple, los intereses al cabo de n períodos se calculan como…',
+    options: ['La sumatoria de los intereses de cada período.', 'El valor presente menos el valor futuro.', 'La productoria de los intereses de cada período.', 'Ninguna de las anteriores.'],
+    explain: 'En interés simple cada período paga lo mismo sobre el capital inicial, así que se suman. En compuesto se calculan como VF − VP.',
+  },
+  {
+    sec: 'Tasas',
+    q: 'La tasa de interés efectiva…',
+    options: [
+      'Incluye la cantidad de veces que se capitalizan los intereses en un período.',
+      'Nos brinda toda la información que necesitamos.',
+      'Nos informa el efecto de la inflación.',
+      'Es siempre igual a la nominal.',
+    ],
+    explain: 'Respuesta corregida en el recuperatorio de 2023. Por eso para comparar se pasa todo a tasa efectiva.',
+  },
+  {
+    sec: 'Préstamos',
+    q: 'Sobre el sistema Alemán y el sistema Directo, es correcto que…',
+    options: [
+      'Todas: los dos amortizan constante, el directo cobra interés sobre el capital inicial y el alemán sobre saldos, y por eso el alemán tiene cuota decreciente y el directo constante.',
+      'Solo que los dos son de cuota constante.',
+      'Solo que el directo calcula intereses sobre saldos.',
+      'Ninguna de las anteriores.',
+    ],
+    explain: '1° parcial de 2023: la respuesta es "todas las definiciones son correctas".',
+  },
+
+  /* ---------- Costos (master class de Fernando Dos Santos) ---------- */
+  {
+    sec: 'Costos',
+    q: '¿Cuál es la principal diferencia entre costo y gasto?',
+    options: [
+      'Los costos se capitalizan en el balance; los gastos se reflejan en el estado de resultados.',
+      'Los costos afectan al producto y los gastos a la contabilidad.',
+      'Los gastos son inversiones de corto plazo y los costos de largo plazo.',
+      'Todas las anteriores.',
+    ],
+    explain: 'Aparece en los parciales de 2023 y 2024. "Todas" fue corregida como incorrecta.',
+  },
+  {
+    sec: 'Costos',
+    q: '¿Qué diferencia a un costo de una inversión?',
+    options: [
+      'El tiempo: el costo es una inversión de corto plazo y la inversión, un costo de largo plazo.',
+      'Que la inversión no se puede expresar en dinero.',
+      'Que el costo siempre es fijo.',
+      'Ninguna: son sinónimos.',
+    ],
+    explain: 'Pregunta de desarrollo del 1° parcial de 2025. La inversión se consume a lo largo de varios ejercicios.',
+  },
+  {
+    sec: 'Costos',
+    q: '¿Qué ejemplo muestra un costo directo y uno indirecto?',
+    options: [
+      'Directo: salarios de los trabajadores. Indirecto: suministros de oficina.',
+      'Directo: seguro de la empresa. Indirecto: materiales del proyecto.',
+      'Directo: compra de equipos. Indirecto: alquiler de vehículos.',
+      'Directo: servicios públicos. Indirecto: salarios de los profesionales.',
+    ],
+    explain: 'Directo es lo que se puede rastrear al producto. Es la respuesta corregida del 1° parcial de 2023.',
+  },
+  {
+    sec: 'Costos',
+    q: 'Los costos de operación son aquellos que…',
+    options: ['Incluyen gastos administrativos y de ventas.', 'Se pueden rastrear directamente a un producto.', 'Se relacionan con la producción.', 'Ninguna de las anteriores.'],
+    explain: 'Por función, los costos son de producción (se consideran costo) o de operación (administración y ventas: se consideran gasto).',
+  },
+  {
+    sec: 'Costos',
+    q: '¿Cuál es un costo fijo para una EBT de software?',
+    options: ['La licencia del software de gestión.', 'La publicidad en línea por campaña.', 'Los servidores que escalan con el tráfico.', 'La comisión por cada venta.'],
+    explain: 'Recuperatorio de 2023: el software de gestión se paga igual, se venda lo que se venda.',
+  },
+  {
+    sec: 'Costos',
+    q: '¿Qué vértices forman el triángulo de hierro?',
+    options: ['Costos, alcance y tiempo.', 'Tiempo, precio y alcance.', 'Alcance, ventas y costos.', 'Estado, empresas y universidad.'],
+    explain: 'Con la calidad en el medio. El de Estado, empresas y universidad es el Triángulo de Sábato.',
+  },
+  {
+    sec: 'Costos',
+    q: 'Los costos acumulados por órdenes de trabajo corresponden a…',
+    options: [
+      'Productos hechos a pedido: la demanda antecede a la oferta.',
+      'Producción en serie que se acumula en inventario.',
+      'Producción continua, como la electricidad.',
+      'Costos del período anterior.',
+    ],
+    explain: 'Por proceso es al revés: la oferta antecede a la demanda (fábrica de autos, de quesos, o una empresa de gas).',
+  },
+
+  /* ---------- Master class de Carlos Maslatón ---------- */
+  {
+    sec: 'Maslatón',
+    q: '¿Cuáles son los 4 activos financieros que destacó Maslatón?',
+    options: ['Acciones, mercaderías (commodities), bonos y monedas.', 'Acciones, bonos, inmuebles y oro.', 'Bonos, plazos fijos, dólares y cripto.', 'Acciones, opciones, futuros y bonos.'],
+    explain: 'Pregunta del 1° parcial de 2025 y de 2026.',
+  },
+  {
+    sec: 'Maslatón',
+    q: '¿Cuáles son las 3 características para detectar un esquema Ponzi?',
+    options: [
+      'Captación de fondos, promesa de resultados y falsificación de documentos.',
+      'Apalancamiento, short selling y riesgo.',
+      'Alta rentabilidad, liquidez y transparencia.',
+      'Emisión de acciones, dividendos y cotización.',
+    ],
+    explain: 'Pregunta del 1° parcial de 2024. El Ponzi es un fraude: engaño y desplazamiento de fondos.',
+  },
+  {
+    sec: 'Maslatón',
+    q: '¿Qué diferencia al apalancamiento de un esquema Ponzi?',
+    options: [
+      'En el apalancamiento se toma un riesgo con información verídica y por decisión propia; el Ponzi es una estafa.',
+      'Ninguna: los dos son ilegales.',
+      'El apalancamiento siempre gana y el Ponzi siempre pierde.',
+      'El Ponzi requiere endeudarse con un banco.',
+    ],
+    explain: 'Según Maslatón, es raro hasta compararlos: uno es una decisión financiera riesgosa y legal; el otro, un engaño sin consentimiento.',
+  },
+  {
+    sec: 'Maslatón',
+    q: '¿Qué es el short selling?',
+    options: [
+      'Vender un activo que no se tiene, tomado prestado, apostando a que baje.',
+      'Vender acciones a corto plazo con ganancia segura.',
+      'Comprar acciones con deuda.',
+      'Vender bonos antes del vencimiento.',
+    ],
+    explain: 'Si baja se recompra más barato y se devuelve; si sube se pierde. Comprar con deuda es apalancamiento.',
+  },
+  {
+    sec: 'Maslatón',
+    q: '¿Qué relación hay entre el mercado primario y el secundario?',
+    options: [
+      'En el primario se emiten los activos y en el secundario se negocian: el secundario valida al primario.',
+      'Son mercados independientes.',
+      'En el secundario se emiten los activos nuevos.',
+      'El primario es para acciones y el secundario para bonos.',
+    ],
+    explain: 'Nadie compraría en la emisión algo que después no pudiera vender.',
+  },
 ];

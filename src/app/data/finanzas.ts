@@ -84,6 +84,81 @@ export const FINANZAS: Section[] = [
 
   /* ================================================================ */
   {
+    slug: 'costos',
+    title: 'Costos: master class de Fernando Dos Santos',
+    short: 'Costos',
+    icon: '🧾',
+    color: '#ffa657',
+    tag: 'Master class',
+    tagline: 'Qué es un costo, en qué se diferencia de un gasto y de una inversión, y cómo se clasifican. Lo toman los parciales.',
+    topics: [
+      {
+        title: 'Costo, valor, precio y beneficio',
+        html: `
+<p><em>Esta sección sale de los apuntes de alumnos de 2024 y 2025 sobre la master class de costos. Los parciales de 2023 y 2024 la preguntan.</em></p>
+<div class="tablewrap"><table>
+<tr><th>Concepto</th><th>Qué es</th></tr>
+<tr><td><strong>Valor</strong></td><td>La estimación o percepción que cada persona le da a un producto o servicio. Es subjetivo.</td></tr>
+<tr><td><strong>Precio</strong></td><td>El dinero que el consumidor paga para obtenerlo.</td></tr>
+<tr><td><strong>Costo</strong></td><td>El dinero que la empresa invierte para diseñar, producir, vender y distribuir el producto.</td></tr>
+<tr><td><strong>Beneficio</strong></td><td>La diferencia entre el precio de venta y el costo.</td></tr>
+</table></div>
+<p><strong>Costo:</strong> el <strong>sacrificio económico y necesario</strong> para obtener un producto determinado. Si un sacrificio no se puede expresar en dinero, no es costo. Todo costo tiene una cuota de subjetividad.</p>
+<span class="tip">El precio no sale del costo: lo pone lo que el cliente <strong>valora</strong> y lo que paga el mercado. El costo marca el piso por debajo del cual se pierde plata.</span>
+<p><strong>Contabilidad de costos:</strong> es parte de la contabilidad <strong>administrativa</strong> (para decidir puertas adentro), no de la financiera (para terceros). Sirve para calcular costos unitarios, valuar inventarios, fijar políticas de precio, calcular utilidades, planear compras, producción, recursos y financiamiento, y tomar decisiones racionales.</p>
+<p><strong>Objeto de costo:</strong> cualquier cosa de la que se quiere saber cuánto cuesta: un producto, un servicio, un proyecto, un cliente o un área. Es la definición general de contabilidad de costos; los apuntes de la charla no la transcriben, pero el parcial de 2024 la pregunta.</p>
+<p><strong>Tipos de empresa:</strong> de <strong>servicios</strong> (prestan asesoramiento o apoyo), <strong>comerciales</strong> (compran y revenden sin transformar) y <strong>manufactureras</strong> (transforman materia prima).</p>`,
+      },
+      {
+        title: 'Costo, gasto e inversión',
+        html: `
+<div class="tablewrap"><table>
+<tr><th></th><th>Qué es</th><th>Dónde se ve</th></tr>
+<tr><td><strong>Gasto</strong></td><td>Bienes y servicios <strong>adquiridos</strong> para la actividad. Se asocia al momento de la compra.</td><td>Estado de resultados</td></tr>
+<tr><td><strong>Costo</strong></td><td>El gasto <strong>consumido en la producción</strong>. Se asocia al momento en que entra al proceso productivo.</td><td>Se <strong>capitaliza</strong> en el balance (por ejemplo, en el valor del inventario)</td></tr>
+<tr><td><strong>Inversión</strong></td><td>Un gasto que se consume a lo largo de <strong>varios ejercicios</strong></td><td>Activo (bienes de uso), que se amortiza</td></tr>
+</table></div>
+<span class="warn"><strong>Respuesta de parcial:</strong> "los costos se capitalizan en el balance, mientras que los gastos se reflejan en el estado de resultados".</span>
+<ul>
+<li><strong>Costo vs inversión:</strong> los diferencia el <strong>tiempo</strong>. Un costo es una inversión de corto plazo y una inversión es un costo de largo plazo. La materia prima se transforma y se vende rápido; una propiedad tarda en devolver la utilidad.</li>
+<li>Ejemplo: el flete es un costo, pero comprar un camión para hacer los fletes es una inversión para bajar ese costo.</li>
+<li>La función de <strong>producción</strong> genera costos; la de <strong>administración</strong> y la de <strong>comercialización</strong> generan gastos.</li>
+</ul>
+<p><strong>Amortización</strong> (sentido económico): la pérdida de valor de un bien de uso por el paso del tiempo o por el uso. Se descuenta antes de calcular el impuesto a las ganancias, así que <strong>baja el impuesto</strong> aunque no salga plata. ARCA (ex AFIP) fija las pautas para amortizar.</p>`,
+      },
+      {
+        title: 'Clasificación de los costos',
+        widget: 'costos',
+        html: `
+<div class="tablewrap"><table>
+<tr><th>Criterio</th><th>Tipos</th><th>Ejemplo EBT</th></tr>
+<tr><td><strong>Variabilidad</strong> (con el volumen)</td><td><strong>Variables</strong> (proporcionales a lo producido) · <strong>fijos</strong> (no cambian con lo producido) · <strong>semifijos</strong> o mixtos</td><td>Comisión por venta (variable) · alquiler de la oficina (fijo) · comedor según cantidad de empleados (semifijo)</td></tr>
+<tr><td><strong>Comportamiento</strong> (rastreabilidad)</td><td><strong>Directos</strong> (se pueden rastrear a un producto) · <strong>indirectos</strong></td><td>Sueldo de un dev asignado a un proyecto (directo) · electricidad de la oficina (indirecto)</td></tr>
+<tr><td><strong>Función</strong></td><td>De <strong>producción</strong> (se consideran costo) · de <strong>operación</strong>: administración y ventas (se consideran gasto)</td><td>Desarrolladores (producción) · RR.HH., legales, comercialización (operación)</td></tr>
+<tr><td><strong>Acumulación</strong></td><td>Por <strong>órdenes de trabajo</strong> (la demanda antecede a la oferta: se hace a pedido) · por <strong>proceso</strong> (la oferta antecede a la demanda: en serie o continuo)</td><td>Desarrollo a medida (órdenes) · SaaS para muchos clientes (proceso)</td></tr>
+<tr><td><strong>Tiempo</strong></td><td><strong>Históricos</strong> (pasado) · <strong>reales</strong> (período actual) · <strong>predeterminados</strong> (estimados a futuro con los anteriores)</td><td>Presupuesto del año que viene (predeterminado)</td></tr>
+</table></div>
+<span class="warn">Directo o indirecto depende de <strong>respecto de qué</strong>: la escoba para limpiar la oficina es un costo directo del área de mantenimiento, pero indirecto para el producto.</span>
+<p>Respuestas tomadas en parciales: <strong>"directo: pago de salarios de trabajadores; indirecto: suministros de oficina"</strong>. Los <strong>costos de operación</strong> son los que "incluyen gastos administrativos y de ventas". Un ejemplo de <strong>costo fijo</strong> es el software de gestión, que se paga igual venda lo que venda.</p>`,
+      },
+      {
+        title: 'El triángulo de hierro',
+        html: `
+<p>Todo proyecto se mueve entre tres restricciones. Si se toca una, se mueven las otras, y en el medio queda la <strong>calidad</strong>.</p>
+<div class="tablewrap"><table>
+<tr><th>Vértice</th><th>Qué es</th></tr>
+<tr><td><strong>Alcance</strong></td><td>Características y funcionalidades</td></tr>
+<tr><td><strong>Costo</strong></td><td>Recursos y presupuesto</td></tr>
+<tr><td><strong>Tiempo</strong></td><td>Planificación y plazos</td></tr>
+</table></div>
+<span class="tip">Si el cliente pide más funcionalidades (alcance) con el mismo plazo, sube el costo. Si recorta el presupuesto, hay que reducir el alcance o estirar los plazos. Si no se ajusta nada, lo que cae es la calidad.</span>
+<span class="warn">No confundir con el <strong>Triángulo de Sábato</strong> (Estado, empresas, sistema científico), que es del ecosistema de innovación.</span>`,
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  {
     slug: 'tiempo',
     title: 'Valor tiempo del dinero y tasas',
     short: 'Valor tiempo y tasas',
@@ -354,6 +429,76 @@ export const FINANZAS: Section[] = [
 <p><strong>Modelo de Gordon:</strong> el precio es el valor presente de los dividendos pronosticados. Si se proyectan al infinito con una tasa de crecimiento constante <em>g</em>:</p>
 <span class="formula big">P<sub>0</sub> = D<sub>1</sub> / (r<sub>s</sub> − g)</span>
 <p><em>D<sub>1</sub></em> es el dividendo esperado del próximo período y <em>r<sub>s</sub></em> la tasa de rendimiento que el inversor requiere para invertir en esa acción: una suerte de costo de oportunidad. Hace falta que r<sub>s</sub> &gt; g.</p>`,
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  {
+    slug: 'maslaton',
+    title: 'Mercados financieros: master class de Carlos Maslatón',
+    short: 'Master class Maslatón',
+    icon: '💹',
+    color: '#ffa657',
+    tag: 'Master class',
+    tagline: 'Los cuatro activos, cómo funcionan los mercados, short selling, apalancamiento y cómo detectar un esquema Ponzi.',
+    topics: [
+      {
+        title: 'Los cuatro activos financieros',
+        html: `
+<p><em>Sale de los apuntes de alumnos de 2024 y 2025 sobre la charla. El 1° parcial de 2025 preguntó: "¿Cuáles son los 4 activos más importantes que mencionó Maslatón?"</em></p>
+<div class="tablewrap"><table>
+<tr><th>Activo</th><th>Qué es</th><th>Detalles de la charla</th></tr>
+<tr><td><strong>1. Acciones</strong></td><td>Participaciones en el capital de una empresa</td><td>Oferta pública y suscripción, market cap, opciones (call y put), short selling y apalancamiento. Ejemplo: YPF tiene unos 393 millones de acciones.</td></tr>
+<tr><td><strong>2. Mercaderías</strong> (commodities)</td><td>Bienes físicos que se comercian en mercados globales</td><td>Ejemplo: compra y venta de soja. Sobre ellos también se arman productos financieros.</td></tr>
+<tr><td><strong>3. Bonos</strong></td><td>Instrumentos de deuda de renta fija, emitidos por gobiernos y empresas</td><td>Se presta dinero a cambio de un interés fijo.</td></tr>
+<tr><td><strong>4. Monedas</strong></td><td>Las divisas y su tipo de cambio</td><td>El mercado de monedas moderno empieza en <strong>1971</strong>, cuando EE.UU. abandona la convertibilidad del dólar en oro y se pasa de tipos de cambio fijos a <strong>flotantes</strong>. Hay muchas formas de negociarlas. <strong>Bitcoin</strong> (emitido por primera vez en 2009) es la criptomoneda más grande.</td></tr>
+</table></div>
+<span class="tip">Para el parcial: <strong>acciones, mercaderías (commodities), bonos y monedas</strong>.</span>
+<p><strong>Economía ≠ finanzas</strong>, según el ejemplo de la charla: las finanzas hablan solo de <strong>flujos de dinero</strong> y miran el corto plazo; la economía incluye bienes y servicios y mira más largo. Si te despiden con una buena indemnización, estás <strong>financieramente bien</strong> pero <strong>económicamente mal</strong>. Si te acaban de contratar bien pago por 10 años, estás económicamente bien pero financieramente mal, porque todavía no cobraste.</p>`,
+      },
+      {
+        title: 'Mercados, short selling y apalancamiento',
+        html: `
+<div class="tablewrap"><table>
+<tr><th>Mercado</th><th>Qué pasa ahí</th></tr>
+<tr><td><strong>Primario</strong></td><td>Se <strong>emiten</strong> los activos financieros. Se verifican liquidez y solvencia, las calificadoras valúan, y agentes autorizados los colocan. Es el primer filtro.</td></tr>
+<tr><td><strong>Secundario</strong></td><td>Se <strong>negocian</strong> los activos ya emitidos, con oferta y demanda: cotización, trading, especulación.</td></tr>
+</table></div>
+<span class="warn">No son cosas separadas: van de la mano. <strong>El mercado secundario valida al primario</strong>, porque nadie compra en la emisión algo que después no pueda vender.</span>
+<ul>
+<li><strong>Vender acciones vs endeudarse:</strong> emitir acciones junta capital sin tomar deuda, pero si se venden de más se pierde el control de la propia empresa. Elegir entre una cosa y otra "es más un arte que una ciencia".</li>
+<li><strong>Market cap</strong> (capitalización bursátil): lo que vale una empresa en bolsa, es decir, el precio de la acción por la cantidad de acciones. Cambia con la oferta y la demanda.</li>
+<li><strong>Opciones:</strong> un <strong>call</strong> da el derecho (no la obligación) a <strong>comprar</strong> a un precio fijado; un <strong>put</strong>, el derecho a <strong>vender</strong>. Las empresas suelen dar a sus empleados opciones para comprar acciones.</li>
+<li><strong>Short selling</strong> (venta en corto): vender un activo que <strong>no se tiene</strong>, tomándolo prestado (y pagando interés por el préstamo), apostando a que baja. Si se vende a $10 y se recompra a $8, se ganan $2 menos el interés; si sube, se pierde.</li>
+<li><strong>Apalancamiento</strong> (leverage): endeudarse para financiar una operación, apostando a ganar más de lo que cuesta la deuda. Más crédito y menos capital propio = más apalancamiento y más riesgo.</li>
+</ul>
+<p>Para Maslatón, un mercado <strong>sin apalancamiento ni short selling no se mueve</strong>: sin riesgo no hay inversiones con posibilidad de ganancia. El problema aparece cuando se forman <strong>burbujas</strong> con riesgo que no está respaldado por hechos reales.</p>
+<ul>
+<li><strong>Riesgo país:</strong> cuántos <strong>puntos básicos</strong> por encima de los bonos del Tesoro de EE.UU. rinden los bonos de un país (100 puntos = 1%). Cuanto más alto, más le cuesta al país renovar su deuda.</li>
+<li><strong>Corrida bancaria:</strong> cuando todos van a retirar del banco una plata que el banco no tiene (prestó la mayor parte de los depósitos).</li>
+<li><strong>Patrón oro:</strong> cada billete estaba respaldado por oro, lo que limitaba la emisión. Se abandonó porque sin emisión es muy difícil enfrentar crisis como una deflación.</li>
+<li><strong>Bitcoin:</strong> emisión decreciente; se estima que el último se emitirá alrededor de 2140.</li>
+<li>Un gran accionista no puede vender todo de golpe porque movería el precio: muchas veces <strong>alquila</strong> sus acciones.</li>
+</ul>`,
+      },
+      {
+        title: 'Esquema Ponzi',
+        html: `
+<p>Pregunta del 1° parcial de 2024: <strong>"¿Cuáles son las 3 características principales para detectar un esquema Ponzi?"</strong></p>
+<ol>
+<li><strong>Captación de fondos</strong> del público.</li>
+<li><strong>Promesa de resultados</strong> (rendimientos garantizados, algo que en un mercado real nadie puede prometer).</li>
+<li><strong>Falsificación de documentos</strong> (estados y resultados inventados).</li>
+</ol>
+<p>Es un <strong>fraude</strong>: engaño y desplazamiento de fondos. Los rendimientos de los primeros se pagan con la plata de los que entran después, hasta que deja de entrar gente.</p>
+<p><strong>No pierde solo el estafado: distorsiona la macroeconomía.</strong> El estafado gasta como si tuviera la plata que cree tener, los negocios que le venden creen tener ingresos que no son reales, y así en cadena.</p>
+<div class="tablewrap"><table>
+<tr><th></th><th>Apalancamiento</th><th>Esquema Ponzi</th></tr>
+<tr><td>Información</td><td>Verídica</td><td>Falsa</td></tr>
+<tr><td>Consentimiento</td><td>El inversor <strong>elige</strong> tomar el riesgo</td><td>El estafado no consiente: le mienten</td></tr>
+<tr><td>Qué es</td><td>Una decisión financiera riesgosa y legal</td><td>Una estafa</td></tr>
+</table></div>`,
       },
     ],
   },

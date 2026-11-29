@@ -17,6 +17,7 @@ export type Widget =
   | 'van'
   | 'bond'
   | 'actos'
+  | 'costos'
   | 'sociedad'
   | 'edc'
   | 'quiz'

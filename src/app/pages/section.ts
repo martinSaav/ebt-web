@@ -136,6 +136,10 @@ import { EdcDetail } from '../components/detail/edc-detail';
                 @defer (on viewport; prefetch on idle) { <app-trainer-detail mode="actos" /> }
                 @placeholder { <div class="wph"></div> }
               }
+              @case ('costos') {
+                @defer (on viewport; prefetch on idle) { <app-trainer-detail mode="costos" /> }
+                @placeholder { <div class="wph"></div> }
+              }
               @case ('sociedad') {
                 @defer (on viewport; prefetch on idle) { <app-sociedad-detail /> }
                 @placeholder { <div class="wph"></div> }

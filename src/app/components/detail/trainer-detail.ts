@@ -90,6 +90,24 @@ const ACTOS: Item[] = [
   { q: 'Un chico de 11 años compra un celular con sus ahorros', ans: 'INV', why: 'El acto lícito de un menor de 13 años es involuntario por falta de discernimiento.' },
 ];
 
+/* costos de un proyecto de la EBT: fijo o variable (con el volumen) y directo o indirecto (respecto del producto) */
+const COSTOS: Item[] = [
+  { ctx: 'Para el producto de la EBT', q: 'Sueldo mensual del desarrollador asignado full time a ese producto', ans: 'FD', why: 'Se paga igual se venda lo que se venda (fijo) y se puede rastrear al producto (directo).' },
+  { ctx: 'Para el producto de la EBT', q: 'Alquiler de la oficina', ans: 'FI', why: 'No cambia con las ventas (fijo) y lo comparten todos los productos (indirecto).' },
+  { ctx: 'Para el producto de la EBT', q: 'Servidores en la nube que escalan con el uso de ese producto', ans: 'VD', why: 'Más usuarios, más servidores (variable), y son solo de ese producto (directo).' },
+  { ctx: 'Para el producto de la EBT', q: 'Comisión del vendedor por cada licencia vendida del producto', ans: 'VD', why: 'Crece con cada venta (variable) y se atribuye al producto (directo).' },
+  { ctx: 'Para el producto de la EBT', q: 'Licencia anual del software de gestión contable', ans: 'FI', why: 'Es el ejemplo de costo fijo que tomó un parcial: se paga igual. Y sirve a toda la empresa (indirecto).' },
+  { ctx: 'Para el producto de la EBT', q: 'Comisión de la pasarela de pagos: 3% de cada venta del producto', ans: 'VD', why: 'Un porcentaje de cada venta: variable y directo.' },
+  { ctx: 'Para el producto de la EBT', q: 'Sueldo del contador de la empresa', ans: 'FI', why: 'Fijo, y es un costo de operación (administración) que no se rastrea a un producto.' },
+  { ctx: 'Para el producto de la EBT', q: 'Seguro de responsabilidad civil de la empresa', ans: 'FI', why: 'Prima fija que cubre a toda la empresa.' },
+  { ctx: 'Para el producto de la EBT', q: 'API de mapas que se paga por consulta y solo usa ese producto', ans: 'VD', why: 'Se paga por uso (variable) y solo la usa ese producto (directo).' },
+  { ctx: 'Para el producto de la EBT', q: 'Horas extra de los devs para terminar ese producto', ans: 'VD', why: 'Dependen del trabajo que exija el producto (variable) y se le atribuyen (directo).' },
+  { ctx: 'Para el producto de la EBT', q: 'Electricidad de toda la oficina', ans: 'VI', why: 'Varía con el uso, pero no se puede rastrear a un producto en particular: variable e indirecto.' },
+  { ctx: 'Para el producto de la EBT', q: 'Packaging de cada dispositivo vendido', ans: 'VD', why: 'Uno por unidad vendida: variable y directo.' },
+  { ctx: 'Para el producto de la EBT', q: 'Hosting con tarifa plana que comparten todos los productos', ans: 'FI', why: 'Tarifa plana (fijo) compartida (indirecto).' },
+  { ctx: 'Para el producto de la EBT', q: 'Licencia anual de un software de diseño que solo usa el equipo de ese producto', ans: 'FD', why: 'Se paga igual por año (fijo), pero es exclusiva de ese producto (directo).' },
+];
+
 const OPTS: Record<string, { k: string; t: string }[]> = {
   clasificar: [
     { k: 'A', t: 'Activo' },
@@ -110,16 +128,23 @@ const OPTS: Record<string, { k: string; t: string }[]> = {
     { k: 'IL', t: 'Hecho ilícito' },
     { k: 'NO', t: 'No es hecho jurídico' },
   ],
+  costos: [
+    { k: 'FD', t: 'Fijo y directo' },
+    { k: 'FI', t: 'Fijo e indirecto' },
+    { k: 'VD', t: 'Variable y directo' },
+    { k: 'VI', t: 'Variable e indirecto' },
+  ],
 };
 
-type Mode = 'clasificar' | 'debehaber' | 'actos';
+type Mode = 'clasificar' | 'debehaber' | 'actos' | 'costos';
 
-const DATA: Record<Mode, Item[]> = { clasificar: CLASIF, debehaber: DEBEHABER, actos: ACTOS };
+const DATA: Record<Mode, Item[]> = { clasificar: CLASIF, debehaber: DEBEHABER, actos: ACTOS, costos: COSTOS };
 
 const HEAD: Record<Mode, { title: string; caption: string }> = {
   clasificar: { title: '🗂️ ¿Qué tipo de cuenta es?', caption: 'Clasificá cada cuenta. Es el paso previo a poder armar un asiento.' },
   debehaber: { title: '↔️ ¿Debe o Haber?', caption: 'Para cada hecho, decidí de qué lado va la cuenta marcada.' },
   actos: { title: '⚖️ ¿Hecho o acto jurídico?', caption: 'Clasificá cada situación según el Código Civil y Comercial.' },
+  costos: { title: '🧾 ¿Qué tipo de costo es?', caption: 'Fijo o variable según el volumen; directo o indirecto respecto del producto.' },
 };
 
 function shuffled<T>(a: T[]): T[] {

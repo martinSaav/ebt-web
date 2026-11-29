@@ -283,7 +283,7 @@ export const REPASO: Section[] = [
     icon: '📄',
     color: '#79c0ff',
     tag: 'Repaso',
-    tagline: 'Los parciales que circulan entre alumnos, pregunta por pregunta, con la respuesta escondida y por qué.',
+    tagline: 'Nueve parciales de 2023 a 2026 que circulan entre alumnos, pregunta por pregunta, con la respuesta escondida y por qué.',
     topics: [
       {
         title: '1° parcial · 06/05/2026 · Tema A (Economía, contabilidad y finanzas)',
@@ -325,7 +325,7 @@ export const REPASO: Section[] = [
 <details><summary>5 · (1 pt) Defina conceptualmente a la tasa de interés.</summary>
 <p>Es el <strong>costo del dinero</strong> en un período: el precio que se paga por usar dinero ajeno, o lo que se resigna por no ponerlo a rendir (costo de oportunidad). También mide el <strong>riesgo</strong>: a mayor riesgo, mayor tasa.</p></details>
 <details><summary>6 · (1 pt) Según Carlos Maslatón, ¿cuáles son los 4 activos financieros en los que hay que enfocarse?</summary>
-<p><em>No está en ninguna slide de las carpetas: se habrá dicho en clase. Completalo con tus apuntes o preguntalo en el Slack de la materia.</em></p></details>
+<p><strong>Acciones, mercaderías (commodities), bonos y monedas.</strong> No está en las slides: sale del cuadro de la charla de Maslatón que armaron alumnos de 1C 2025, y la misma pregunta se tomó en el 1° parcial de ese cuatrimestre. Ver <a href="/s/maslaton">la master class de Maslatón</a>.</p></details>
 <details><summary>7 · (2 pts) Cuadro comparativo entre bonos y acciones para el Directorio de EBT I SA.</summary>
 <div class="tablewrap"><table>
 <tr><th></th><th>Bonos</th><th>Acciones</th></tr>
@@ -349,6 +349,141 @@ export const REPASO: Section[] = [
 <span class="formula">CC = RF + X − M</span>
 <p>La balanza comercial (exportaciones menos importaciones) más la remuneración neta de factores con el exterior (intereses, dividendos, utilidades).</p>
 <p>Si es <strong>negativa</strong> salen más divisas de las que entran. En el corto plazo se compensa <strong>tomando deuda</strong> o con inversión que entra (cuenta capital y financiera positiva) o <strong>usando reservas</strong> (ΔR &lt; 0). Es insostenible a largo plazo.</p></details>`,
+      },
+      {
+        title: '1° parcial · 1C 2025 (reconstruido por un alumno)',
+        html: `
+<p>No circula el enunciado: un alumno lo reconstruyó de memoria, así que algunas opciones faltan. Mezcla opción múltiple y desarrollo.</p>
+<details><summary>1 · ¿Qué le da valor a una EBT? (innovación · valor agregado · competitividad · todas · ninguna)</summary><p><strong>Todas.</strong></p></details>
+<details><summary>2 · La tasa de interés es… (costo del dinero en un tiempo determinado · forma de medir el costo de oportunidad · …)</summary><p><strong>Todas las anteriores</strong>: costo del dinero, medida del riesgo y forma de medir el costo de oportunidad.</p></details>
+<details><summary>3 · La elasticidad-precio de la oferta es…</summary><p>Cuánto varía (en %) la <strong>cantidad ofrecida</strong> ante una variación de 1% en el precio: <span class="formula">Eo = %ΔQo / %ΔP</span>.</p></details>
+<details><summary>4 · La función de oferta depende de… (precio · ingresos · precio del sustituto · precio del complementario · todas · ninguna)</summary><p>Ojo: ingresos, sustitutos y complementarios son variables de la <strong>demanda</strong>. La oferta depende del <strong>precio del bien</strong>, del precio de los factores y de la tecnología. Si el enunciado era de oferta, la respuesta es solo el <strong>precio</strong>; si era de demanda, "todas".</p></details>
+<details><summary>6 · Principal diferencia entre costo e inversión.</summary><p><strong>El tiempo</strong>: un costo es una inversión de corto plazo y una inversión es un costo de largo plazo (se consume a lo largo de varios ejercicios). Ver <a href="/s/costos#t1">Costos</a>.</p></details>
+<details><summary>7 · Explicar la diferencia entre lo económico y lo financiero.</summary><p>Lo <strong>económico</strong> es lo patrimonial (si se gana o se pierde, lo devengado); lo <strong>financiero</strong> es la liquidez (si entra o sale la plata). Ejemplo de Maslatón: un despido bien indemnizado es económicamente malo y financieramente bueno.</p></details>
+<details><summary>8 · ¿Cuáles son los 4 activos más importantes que mencionó Maslatón?</summary><p><strong>Acciones, mercaderías (commodities), bonos y monedas.</strong></p></details>
+<details><summary>9 · ¿Qué es el costo de oportunidad y cómo se relaciona con la FPP?</summary><p>Lo que se resigna de un bien para obtener más del otro. En la FPP es la <strong>pendiente</strong>: moverse por la frontera obliga a renunciar a un bien, y como la curva es cóncava el costo de oportunidad es <strong>creciente</strong>. Ver <a href="/s/economia#t2">el simulador de la FPP</a>.</p></details>
+<details><summary>10, 11 y 12 · Bonos vs acciones · francés vs alemán con ecuaciones y gráficos · análisis económico y financiero de balances</summary><p>Son las mismas consignas del 1° parcial de 2024 (abajo) y del de 2026 (arriba).</p></details>`,
+      },
+      {
+        title: '1° parcial · 25/10/2024 · Tema A',
+        html: `
+<p>Opción múltiple y desarrollo: 15 preguntas, 90 minutos.</p>
+<details><summary>1 · Una empresa es de base tecnológica si… (alto valor agregado · sustituye importaciones · surge del ámbito universitario · ninguna)</summary><p><strong>Tiene un alto valor agregado.</strong> No hace falta que nazca en la universidad (eso es un spin-off) ni que sustituya importaciones.</p></details>
+<details><summary>2 · La diferencia entre Económico y Financiero es…</summary><p><strong>Lo económico tiene que ver con lo patrimonial y lo financiero con la liquidez.</strong> La opción "lo económico se ve en el balance y lo financiero en el cuadro de resultados" está mal: los dos documentos muestran lo económico.</p></details>
+<details><summary>3 · ¿Qué es el costo de oportunidad?</summary><p><strong>La cantidad de otros bienes o servicios a la que debo renunciar para obtener un determinado bien o servicio.</strong></p></details>
+<details><summary>4 · El Producto Bruto Interno…</summary><p><strong>Es la suma de los bienes y servicios (finales) producidos en una economía en un período.</strong> No es dinero del Gobierno.</p></details>
+<details><summary>5 · ¿De qué variables depende la función de oferta? (precio · precio de los factores · tecnología)</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>6 · La elasticidad-precio de la demanda…</summary><p><strong>Mide la sensibilidad de la cantidad demandada a las variaciones del precio.</strong> No es "un valor positivo": con la ley de la demanda da negativa (se usa su valor absoluto).</p></details>
+<details><summary>7 · Complete el cuadro: competencia perfecta vs oligopolio (cantidad de organizaciones, información, influencia en los precios).</summary>
+<div class="tablewrap"><table>
+<tr><th></th><th>Competencia perfecta</th><th>Oligopolio</th></tr>
+<tr><td>Cantidad de organizaciones</td><td>Muchas</td><td>Pocas</td></tr>
+<tr><td>Información</td><td>Perfecta: todos conocen todo</td><td>Imperfecta</td></tr>
+<tr><td>Influencia en los precios</td><td>Ninguna: son tomadoras de precio</td><td>Alta, y se vigilan entre ellas (interdependencia)</td></tr>
+</table></div></details>
+<details><summary>8 · La tasa de interés es…</summary><p><strong>Todas las definiciones son correctas</strong>: costo del dinero en un período, medida del riesgo y forma de medir el costo de oportunidad.</p></details>
+<details><summary>9 · ¿Cuál es la principal diferencia entre costo y gasto?</summary><p><strong>Los costos se capitalizan en el balance, mientras que los gastos se reflejan en el estado de resultados.</strong></p></details>
+<details><summary>10 · ¿Cuál es una actividad de apoyo en la cadena de valor? (producción · gestión de RR.HH. · ventas)</summary><p><strong>La gestión de recursos humanos.</strong> Producción y ventas son primarias.</p></details>
+<details><summary>11 · Analice los documentos contables de EBT I (balance inicial, cuadro de resultados y balance final) y su situación económica y financiera.</summary>
+<div class="tablewrap"><table class="num">
+<tr><th></th><th>31/10 (inicio)</th><th>30/11 (cierre)</th></tr>
+<tr><td>Caja y banco</td><td>1.500.000</td><td>1.450.000</td></tr>
+<tr><td>Créditos por ventas</td><td>0</td><td>5.000.000</td></tr>
+<tr><td>Pasivo corriente</td><td>500.000</td><td>4.262.500</td></tr>
+<tr><td>Deuda bancaria de largo plazo</td><td>0</td><td>1.500.000</td></tr>
+<tr><td>Patrimonio neto</td><td>1.000.000</td><td>1.487.500</td></tr>
+<tr><td>Liquidez corriente (AC / PC)</td><td>3,00</td><td>1,51</td></tr>
+<tr><td>Liquidez inmediata (caja y banco / PC)</td><td>3,00</td><td><span class="neg">0,34</span></td></tr>
+<tr><td>Endeudamiento (Pasivo / PN)</td><td>0,50</td><td><span class="neg">3,87</span></td></tr>
+</table></div>
+<p><strong>Económicamente, bien:</strong> vendió $5.000.000 y ganó <strong>$487.500</strong> en un mes (margen bruto 80%, margen neto 9,75%), casi la mitad del capital inicial.</p>
+<p><strong>Financieramente, frágil:</strong></p>
+<ul>
+<li><strong>No cobró ninguna venta:</strong> los $5.000.000 de ventas están enteros en créditos por ventas.</li>
+<li><strong>No pagó casi nada:</strong> debe los sueldos ($2.000.000), las cargas sociales ($1.000.000), a los proveedores ($1.000.000, lo mismo que el costo de ventas) y el impuesto ($262.500).</li>
+<li>La caja solo bajó por los intereses ($50.000). Tomó $1.000.000 más de deuda bancaria, pasada a largo plazo, y con eso compró bienes de uso por $1.000.000.</li>
+<li>Con la caja cubre solo el 34% de lo que debe pagar en el corto plazo: <strong>depende de cobrar a tiempo</strong> para pagar sueldos. Lo que la cátedra remarca: la cuenta de deudores no tiene que crecer así.</li>
+</ul>
+<span class="warn">El balance final dice "30 de noviembre de 2023": es un error del enunciado, corresponde a 2024.</span></details>
+<details><summary>12 · Desarrolle los sistemas de préstamos Francés y Alemán, con ecuaciones y gráficos.</summary><p><strong>Francés:</strong> cuota constante <span class="formula">c = P / [(1 − (1 + i)<sup>−n</sup>) / i]</span>; el interés baja y la amortización sube con el tiempo. <strong>Alemán:</strong> amortización constante <span class="formula">A = P / n</span> con interés sobre saldos, así que la cuota baja. En total el alemán paga menos interés porque devuelve capital más rápido. Ver <a href="/s/prestamos#t2">el simulador de préstamos</a>, que dibuja los dos.</p></details>
+<details><summary>13 · Cuadro comparativo de Bonos y Acciones.</summary><p>Es la pregunta 7 del parcial de 2026, más arriba.</p></details>
+<details><summary>14 · Según la clase de Fernando Dos Santos, ¿cuál es la definición de objeto de costo?</summary><p><strong>Cualquier elemento del que se quiere conocer el costo</strong>: un producto, un servicio, un proyecto, un cliente o un área. Los apuntes de la charla no la transcriben; es la definición estándar de contabilidad de costos.</p></details>
+<details><summary>15 · Según la clase de Carlos Maslatón, ¿cuáles son las 3 características principales para detectar un esquema Ponzi?</summary><p><strong>Captación de fondos, promesa de resultados y falsificación de documentos.</strong> Ver <a href="/s/maslaton#t2">Esquema Ponzi</a>.</p></details>`,
+      },
+      {
+        title: '1° recuperatorio · 27/05/2024 · Tema A',
+        html: `
+<p>Opción múltiple: 20 preguntas, 60 minutos.</p>
+<details><summary>1 · ¿Qué diferencia principalmente a una EBT? (innovación · valor agregado · competitividad · todas)</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>2 · La diferencia entre Económico y Financiero es…</summary><p><strong>Lo económico tiene que ver con lo patrimonial y lo financiero con la liquidez.</strong></p></details>
+<details><summary>3 · Los factores de la producción son…</summary><p><strong>Tierra, trabajo, capital y empresario/Estado.</strong> "Renta, salario, interés y beneficio" son sus remuneraciones.</p></details>
+<details><summary>4 · La FPP… (muestra los puntos eficientes · el óptimo entre 2 bienes · el concepto de escasez)</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>5 · ¿De qué variables depende la función de demanda?</summary><p><strong>Todas</strong>: precio del bien, ingreso disponible, precio del sustituto y del complementario.</p></details>
+<details><summary>6 · ¿Cuál NO es una función del dinero? (medio de pago · rendimiento · unidad de cuenta · depósito de valor)</summary><p><strong>Rendimiento.</strong></p></details>
+<details><summary>7 · ¿Cuál definición es errónea? (circulante · reservas · depósitos)</summary><p><strong>"Las Reservas son los dólares y otras divisas que tiene el Banco Central."</strong> En los agregados monetarios, R son las <strong>reservas de los bancos</strong> (los encajes), no las reservas internacionales del BCRA.</p></details>
+<details><summary>8 · La tasa de interés es…</summary><p><strong>Todas las definiciones son correctas.</strong></p></details>
+<details><summary>9 · La inflación de demanda…</summary><p><strong>Se origina por un aumento de la demanda agregada por encima de la oferta agregada.</strong> Las otras opciones son la de costos, la inercial y la monetaria.</p></details>
+<details><summary>10 · ¿Cuál NO es correcta sobre los cuellos de botella?</summary><p><strong>"Los problemas de comunicación con el cliente no suelen ser un caso común de cuello de botella."</strong> Sí lo son: un cuello de botella puede estar en cualquier parte de la cadena.</p></details>
+<details><summary>11 · ¿Qué representa el triángulo de Sábato?</summary><p><strong>Todas las anteriores</strong>: el ecosistema de innovación, los pilares para el desarrollo tecnológico y la interdependencia entre los tres vértices.</p></details>
+<details><summary>12 · La contabilidad refleja…</summary><p><strong>Hechos económicos pasados, presentes y proyectados a futuro por el ente.</strong> Es la respuesta que corrigió la cátedra en 2023.</p></details>
+<details><summary>13 · El cuadro de resultados…</summary><p><strong>C y A</strong>: está formado por las cuentas transitorias y refleja las ganancias y las pérdidas.</p></details>
+<details><summary>14 · El balance…</summary><p><strong>D y B</strong>: refleja el estado patrimonial en un momento determinado y está formado por las cuentas patrimoniales.</p></details>
+<details><summary>15 · En una provisión contable… (monto y fecha · monto pero no fecha · ni monto ni fecha · ninguna)</summary><p><strong>Ninguna de las anteriores.</strong> En la provisión se conoce la <strong>fecha</strong> pero el monto se <strong>estima</strong>. "Monto y fecha" es una deuda y "ni monto ni fecha" es una previsión.</p></details>
+<details><summary>16 · Libro diario: ventas $2.000 el 1/10, cobradas el 5/10; sueldos devengados el 31/10 y pagados el 5/11.</summary><p><strong>El 1/10 hubo un devengamiento originado por una venta.</strong> El cobro fue el 5/10 (no un "pago").</p></details>
+<details><summary>17 · La tasa de interés nominal…</summary><p><strong>Todas las definiciones son erróneas.</strong> La que "incluye la cantidad de veces que se capitalizan los intereses" es la efectiva, según la corrección del recuperatorio de 2023.</p></details>
+<details><summary>18 · En interés simple, los intereses al cabo de n períodos se calculan como…</summary><p><strong>La sumatoria de los intereses de cada período</strong> (todos iguales, sobre el capital inicial).</p></details>
+<details><summary>19 · ¿Qué significa que el VAN sea 0?</summary><p><strong>Que el proyecto le es indistinto a la organización.</strong></p></details>
+<details><summary>20 · ¿Qué condiciones básicas debe cumplir el flujo de fondos de un proyecto?</summary><p><strong>Todos los valores deben representar dinero en efectivo y ser exclusivos del proyecto</strong> (marginales).</p></details>`,
+      },
+      {
+        title: 'Recuperatorio 1° parcial · 13/11/2023',
+        html: `
+<p>Opción múltiple: 20 preguntas, 60 minutos. Las respuestas salen de la corrección de la cátedra sobre un examen resuelto.</p>
+<details><summary>1 · ¿Qué característica NO corresponde a una EBT? (alto valor agregado · desarrollo tecnológico · optimización de costos · vinculación ciencia y mercado)</summary><p><strong>Optimización de costos.</strong></p></details>
+<details><summary>2 · ¿Cuál es una actividad de apoyo en la cadena de valor? (producción · logística de salida · gestión de RR.HH. · atención al cliente)</summary><p><strong>Gestión de recursos humanos.</strong></p></details>
+<details><summary>3 · Identifique un costo fijo: (servidor web · publicidad en línea · software de gestión · ninguno)</summary><p><strong>Software de gestión</strong>: la licencia se paga igual, se venda lo que se venda.</p></details>
+<details><summary>4 · Los costos de operación son aquellos que…</summary><p><strong>Incluyen gastos administrativos y de ventas.</strong> Los que se rastrean a un producto son los directos.</p></details>
+<details><summary>5 · El triángulo de hierro está formado por…</summary><p><strong>Costos, alcance y tiempo.</strong></p></details>
+<details><summary>6 · ¿Qué significa que una EBT tenga un TRL elevado?</summary><p><strong>Que su tecnología está suficientemente madura.</strong></p></details>
+<details><summary>7 · El ecosistema de innovación está compuesto por…</summary><p><strong>El Estado, las empresas y el sistema científico.</strong></p></details>
+<details><summary>8 · La FPP…</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>9 · ¿De qué variables depende la función de demanda?</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>10 · ¿Cuál es errónea? (la base monetaria siempre es mayor que la oferta monetaria · la oferta monetaria son todos los billetes y monedas · M = M1 + M2 + M3 + …)</summary><p><strong>Todas son erróneas.</strong> Por el multiplicador, la oferta monetaria suele ser mayor que la base; incluye depósitos, no solo billetes; y los agregados se contienen (M1 ⊂ M2 ⊂ M3), no se suman.</p></details>
+<details><summary>11 · La tasa de interés es…</summary><p><strong>Todas las definiciones son correctas.</strong></p></details>
+<details><summary>12 · La tasa de interés efectiva…</summary><p><strong>Incluye la cantidad de veces que se capitalizan los intereses en un período.</strong></p></details>
+<details><summary>13 · ¿Qué significa que el VAN sea 0?</summary><p><strong>Que el proyecto le es indistinto a la organización.</strong></p></details>
+<details><summary>14 · El flujo de fondos de un proyecto debe cumplir que…</summary><p><strong>Todos los valores representen dinero en efectivo y sean exclusivos del proyecto.</strong></p></details>
+<details><summary>15 · La definición más acertada de hecho económico…</summary><p><strong>Un hecho que modifica el patrimonio del ente.</strong></p></details>
+<details><summary>16 · En el libro mayor se expresan…</summary><p><strong>Los asientos contables según el tipo de cuenta.</strong> En orden cronológico es el libro diario.</p></details>
+<details><summary>17 · En el estado de resultados…</summary><p><strong>Se muestran los ingresos y luego los egresos.</strong> "El activo por liquidez y el pasivo por exigibilidad" describe el balance.</p></details>
+<details><summary>18 · En una deuda contable…</summary><p><strong>Conozco el monto y la fecha en que debo pagar.</strong></p></details>
+<details><summary>19 · El patrimonio neto…</summary><p><strong>Son las deudas con los socios</strong>, según la corrección de la cátedra. La opción "es el resultado de restar el activo al pasivo" está invertida: PN = Activo − Pasivo.</p></details>
+<details><summary>20 · La contabilidad refleja…</summary><p><strong>Hechos económicos pasados, presentes y proyectados a futuro por el ente.</strong></p></details>`,
+      },
+      {
+        title: '1° parcial · 23/10/2023 · Tema B',
+        html: `
+<p>Opción múltiple: 20 preguntas, 60 minutos. Las respuestas salen de dos exámenes corregidos por la cátedra y de la lista de respuestas que armaron los alumnos de 2024.</p>
+<details><summary>1 · Una empresa es de base tecnológica si…</summary><p><strong>Tiene alto valor agregado.</strong></p></details>
+<details><summary>2 · La diferencia entre Económico y Financiero es…</summary><p><strong>Lo económico tiene que ver con lo patrimonial y lo financiero con la liquidez.</strong> La opción del balance y el cuadro de resultados fue corregida como incorrecta.</p></details>
+<details><summary>3 · ¿Qué es el costo de oportunidad?</summary><p><strong>La cantidad de otros bienes o servicios a la que debo renunciar para obtener un bien o servicio.</strong></p></details>
+<details><summary>4 · La tasa de interés es…</summary><p><strong>Todas las definiciones son correctas.</strong></p></details>
+<details><summary>5 · La inflación de costos…</summary><p><strong>Se origina por un aumento de los precios de los bienes y servicios</strong> (los que se usan para producir).</p></details>
+<details><summary>6 · ¿Qué describe mejor un cuello de botella? (área de almacenamiento · etapa que siempre funciona a máxima capacidad · recurso de poco impacto · ninguna)</summary><p><strong>Ninguna de las anteriores.</strong> Un cuello de botella es una limitación que frena el flujo de trabajo y marca el ritmo de todo el proceso.</p></details>
+<details><summary>7 · ¿Cuál es la principal diferencia entre costo y gasto?</summary><p><strong>Los costos se capitalizan en el balance, mientras que los gastos se reflejan en el estado de resultados.</strong> "Todas" fue corregida como incorrecta.</p></details>
+<details><summary>8 · Ejemplos de costo directo y costo indirecto:</summary><p><strong>Directo: pago de salarios de trabajadores. Indirecto: suministros de oficina.</strong></p></details>
+<details><summary>9 · El valor agregado en el contexto de las EBT es…</summary><p><strong>La habilidad de la empresa para innovar y ofrecer soluciones únicas en el mercado.</strong></p></details>
+<details><summary>10 · ¿Qué representa el triángulo de Sábato?</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>11 · ¿Cuál es la principal diferencia entre incubar y acelerar una empresa?</summary><p><strong>No está clara.</strong> La opción "en la incubación no hay inyección de fondos y en la aceleración sí" coincide con la clase 8 (la incubadora "generalmente no ofrece financiamiento directo"), pero aparece corregida como incorrecta en los dos exámenes, probablemente por ser absoluta. La diferencia que da la clase: la incubación acompaña la etapa temprana y la aceleración el crecimiento rápido, a cambio de acciones.</p></details>
+<details><summary>12 · El activo… (se ordena por liquidez decreciente · incluye todos los derechos · incluye todos los bienes)</summary><p><strong>Todas las anteriores son correctas.</strong></p></details>
+<details><summary>13 · Los estados contables contienen…</summary><p><strong>El cuadro de resultados y el balance de un ejercicio (B y D).</strong> Los asientos en orden cronológico son el libro diario.</p></details>
+<details><summary>14 · ¿De qué forma se ordena el estado de resultados? (activo por liquidez · pasivo por exigibilidad · ninguna · A y B)</summary><p><strong>Ninguna de las anteriores.</strong> Las dos opciones describen el balance.</p></details>
+<details><summary>15 · En una deuda contable…</summary><p><strong>Conozco el monto y la fecha en que debo pagar.</strong></p></details>
+<details><summary>16 · Libro diario: sueldos registrados el 31/10 y pagados el 5/11.</summary><p><strong>El 31/10 se devengaron los sueldos y el 5/11 se pagaron (B y C).</strong></p></details>
+<details><summary>17 · El valor tiempo del dinero considera variables como…</summary><p><strong>Todas</strong>: la tasa de interés y el tiempo.</p></details>
+<details><summary>18 · En interés compuesto, los intereses al cabo de n períodos se calculan como…</summary><p><strong>La diferencia entre el valor futuro y el valor presente.</strong></p></details>
+<details><summary>19 · El sistema Alemán y el sistema Directo…</summary><p><strong>Todas son correctas</strong>: los dos tienen amortización constante; el directo calcula intereses sobre el capital inicial y el alemán sobre saldos; por eso el alemán tiene cuota decreciente y el directo, constante.</p></details>
+<details><summary>20 · Las acciones…</summary><p><strong>Dependen de la performance de la empresa.</strong> Son renta variable.</p></details>`,
       },
       {
         title: '2° parcial · 25/06/2025 · Tema A (Derecho)',
@@ -426,7 +561,7 @@ export const REPASO: Section[] = [
         title: 'Primer parcial: economía, contabilidad y finanzas',
         widget: 'quiz',
         html: `
-<p>Clases del 20/08 al 01/10: la materia y las EBT, economía, contabilidad, cadena de valor, valor tiempo del dinero y evaluación de proyectos. Elegí una unidad o respondé todas. Las opciones se mezclan en cada intento, y cada respuesta trae la explicación.</p>`,
+<p>Clases del 20/08 al 01/10: la materia y las EBT, economía, contabilidad, cadena de valor, valor tiempo del dinero y evaluación de proyectos, más las master classes de costos y de Maslatón. Muchas preguntas salen de parciales de 2023 a 2026. Elegí una unidad o respondé todas. Las opciones se mezclan en cada intento, y cada respuesta trae la explicación.</p>`,
       },
       {
         title: 'Segundo parcial: derecho',
