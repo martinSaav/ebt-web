@@ -145,7 +145,11 @@ import { EdcDetail } from '../components/detail/edc-detail';
                 @placeholder { <div class="wph"></div> }
               }
               @case ('quiz') {
-                @defer (on viewport; prefetch on idle) { <app-quiz-detail /> }
+                @defer (on viewport; prefetch on idle) { <app-quiz-detail [parcial]="1" /> }
+                @placeholder { <div class="wph"></div> }
+              }
+              @case ('quiz2') {
+                @defer (on viewport; prefetch on idle) { <app-quiz-detail [parcial]="2" /> }
                 @placeholder { <div class="wph"></div> }
               }
             }

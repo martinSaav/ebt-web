@@ -353,7 +353,7 @@ export const REPASO: Section[] = [
       {
         title: '2° parcial · 25/06/2025 · Tema A (Derecho)',
         html: `
-<p>Opción múltiple de elección única: 20 preguntas, 60 minutos. Estas mismas preguntas están en el <a href="/s/quiz">quiz</a> (filtros de Derecho).</p>
+<p>Opción múltiple de elección única: 20 preguntas, 60 minutos. Estas mismas preguntas están en el <a href="/s/quiz#t1">quiz del segundo parcial</a>.</p>
 <details><summary>1 · La forma republicana de gobierno…</summary><p><strong>Establece la división de poderes horizontal: la soberanía y el ejercicio del poder residen en el pueblo.</strong> "Las autoridades electas representan al pueblo" es la forma representativa; "las provincias ceden poder al Estado nacional" es la federal.</p></details>
 <details><summary>2 · ¿Cuál NO es una fuente formal del derecho? (doctrina, ley, usos y costumbres, fallos plenarios)</summary><p><strong>La doctrina</strong>: es una fuente material.</p></details>
 <details><summary>3 · ¿Cuál es correcta? (hecho requiere acto · actos jurídicos ilícitos · hecho involuntario = natural · todo acto jurídico es lícito y voluntario)</summary><p><strong>Todo acto jurídico es lícito y voluntario</strong> (art. 259). Las otras invierten la relación o mezclan categorías.</p></details>
@@ -420,13 +420,19 @@ export const REPASO: Section[] = [
     icon: '🎯',
     color: '#58a6ff',
     tag: 'Autoevaluación',
-    tagline: 'Preguntas de opción múltiple por unidad, con la trampa de cada una explicada.',
+    tagline: 'Preguntas de opción múltiple separadas por parcial y por unidad, con la trampa de cada una explicada.',
     topics: [
       {
-        title: 'Modo quiz',
+        title: 'Primer parcial: economía, contabilidad y finanzas',
         widget: 'quiz',
         html: `
-<p>Elegí una unidad o respondé todas. Las opciones se mezclan en cada intento, y cada respuesta trae la explicación.</p>`,
+<p>Clases del 20/08 al 01/10: la materia y las EBT, economía, contabilidad, cadena de valor, valor tiempo del dinero y evaluación de proyectos. Elegí una unidad o respondé todas. Las opciones se mezclan en cada intento, y cada respuesta trae la explicación.</p>`,
+      },
+      {
+        title: 'Segundo parcial: derecho',
+        widget: 'quiz2',
+        html: `
+<p>Clases del 26/10 al 12/11: el Derecho y los actos jurídicos, contratos y sociedades, derecho del trabajo y regímenes de promoción. Muchas preguntas salen de parciales reales de 2024, 2025 y 2026.</p>`,
       },
     ],
   },

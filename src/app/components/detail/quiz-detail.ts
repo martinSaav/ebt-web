@@ -1,5 +1,8 @@
-import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
 import { QUESTIONS } from './quiz-data';
+
+/** unidades que toma el segundo parcial (Derecho); todas las demás son del primero */
+const SEGUNDO = new Set(['Derecho', 'Contratos', 'Sociedades', 'Trabajo', 'Promoción']);
 
 @Component({
   selector: 'app-quiz-detail',
@@ -8,15 +11,15 @@ import { QUESTIONS } from './quiz-data';
     <div class="anim">
       <div class="head">
         <div class="titles">
-          <div class="title">🎯 Modo quiz: autoevaluación tipo parcial</div>
-          <div class="caption">Filtrá por unidad o respondé todas. Cada pregunta trae la trampa explicada.</div>
+          <div class="title">🎯 Quiz del {{ parcial() }}° parcial</div>
+          <div class="caption">{{ parcial() === 1 ? 'Economía, contabilidad y finanzas.' : 'Derecho: Constitución, actos jurídicos, contratos, sociedades, trabajo y promoción.' }} Filtrá por unidad o respondé todas.</div>
         </div>
         <div class="score">Aciertos: <b>{{ score() }}</b> / {{ answeredCount() }}</div>
       </div>
 
       <div class="filters">
-        <button class="fchip" [class.on]="filter() === 'all'" (click)="setFilter('all')">Todas ({{ total }})</button>
-        @for (s of sections; track s.name) {
+        <button class="fchip" [class.on]="filter() === 'all'" (click)="setFilter('all')">Todas ({{ total() }})</button>
+        @for (s of sections(); track s.name) {
           <button class="fchip" [class.on]="filter() === s.name" (click)="setFilter(s.name)">{{ s.name }} ({{ s.n }})</button>
         }
       </div>
@@ -121,9 +124,16 @@ import { QUESTIONS } from './quiz-data';
   `,
 })
 export class QuizDetail {
-  readonly total = QUESTIONS.length;
+  /** 1 = Economía, contabilidad y finanzas; 2 = Derecho */
+  readonly parcial = input<1 | 2>(1);
   readonly letters = ['A', 'B', 'C', 'D', 'E'];
-  readonly sections = [...new Set(QUESTIONS.map((q) => q.sec))].map((name) => ({ name, n: QUESTIONS.filter((q) => q.sec === name).length }));
+
+  private readonly questions = computed(() => QUESTIONS.filter((q) => SEGUNDO.has(q.sec) === (this.parcial() === 2)));
+  readonly total = computed(() => this.questions().length);
+  readonly sections = computed(() => {
+    const qs = this.questions();
+    return [...new Set(qs.map((q) => q.sec))].map((name) => ({ name, n: qs.filter((q) => q.sec === name).length }));
+  });
 
   readonly filter = signal<string>('all');
   readonly idx = signal(0);
@@ -144,7 +154,8 @@ export class QuizDetail {
 
   readonly pool = computed(() => {
     this.shuffleTick();
-    const base = this.filter() === 'all' ? this.shuffle(QUESTIONS) : QUESTIONS.filter((q) => q.sec === this.filter());
+    const qs = this.questions();
+    const base = this.filter() === 'all' ? this.shuffle(qs) : qs.filter((q) => q.sec === this.filter());
     // se mezclan las opciones de cada pregunta: en los datos la correcta es siempre la primera
     return base.map((q) => {
       const order = this.shuffle(q.options.map((_, i) => i));

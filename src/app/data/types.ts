@@ -19,7 +19,8 @@ export type Widget =
   | 'actos'
   | 'sociedad'
   | 'edc'
-  | 'quiz';
+  | 'quiz'
+  | 'quiz2';
 
 export interface Topic {
   title: string;

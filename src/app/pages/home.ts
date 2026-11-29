@@ -176,8 +176,8 @@ const UNITS = [
 export class Home {
   readonly sections = SECTIONS;
   readonly units = UNITS.map((u) => ({ ...u, sections: u.slugs.map((slug) => SECTIONS.find((s) => s.slug === slug)!) }));
-  /** simuladores sin contar el quiz */
-  readonly widgetCount = SECTIONS.reduce((n, s) => n + s.topics.filter((t) => t.widget && t.widget !== 'quiz').length, 0);
+  /** simuladores sin contar los quizzes */
+  readonly widgetCount = SECTIONS.reduce((n, s) => n + s.topics.filter((t) => t.widget && t.widget !== 'quiz' && t.widget !== 'quiz2').length, 0);
 
   animCount(slug: string): number {
     const s = SECTIONS.find((x) => x.slug === slug)!;

@@ -15,7 +15,7 @@ export const DERECHO: Section[] = [
     short: 'Derecho y actos jurídicos',
     icon: '⚖️',
     color: '#f778ba',
-    tag: 'Derecho · 2° parcial',
+    tag: '2° parcial · Clase 12 · 26/10',
     tagline: 'Para qué sirve el Derecho, cómo se organiza el Estado, qué normas mandan sobre cuáles y cuándo un hecho produce efectos jurídicos.',
     topics: [
       {
@@ -177,7 +177,7 @@ export const DERECHO: Section[] = [
     short: 'Contratos y sociedades',
     icon: '🤝',
     color: '#ff7b72',
-    tag: 'Derecho · 2° parcial',
+    tag: '2° parcial · 29/10 y 02/11',
     tagline: 'Qué hace válido a un contrato, qué tipo societario le conviene a una EBT, quién manda en una SA y qué protege la ley laboral.',
     topics: [
       {
@@ -286,7 +286,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Contrato de trabajo (lo que toman los parciales)',
         html: `
-<p><em>Este tema no tiene slides en la carpeta compartida. Está armado a partir de las preguntas de los segundos parciales, con lo que establece la Ley de Contrato de Trabajo (LCT).</em></p>
+<p><em>Es la clase del 02/11, "Derecho del Trabajo y Previsión Social", que no tiene slides ni grabación en la carpeta. Está armado a partir de las preguntas de los segundos parciales, con lo que establece la Ley de Contrato de Trabajo (LCT).</em></p>
 <ul>
 <li><strong>Relación de dependencia:</strong> se da cuando hay <strong>tres dependencias</strong>, la <strong>técnica, la económica y la jurídica</strong>. Hay subordinación y se aplica la normativa laboral, aunque el trabajador esté facturando como monotributista.</li>
 <li><strong>Principio protectorio:</strong> la ley laboral existe para <strong>compensar la desigualdad estructural</strong> entre empleador y trabajador.</li>
@@ -309,7 +309,7 @@ export const DERECHO: Section[] = [
     short: 'Economía del Conocimiento',
     icon: '🏛️',
     color: '#e3b341',
-    tag: 'Derecho · 2° parcial',
+    tag: '2° parcial · Clase 15 · 12/11',
     tagline: 'Qué es un régimen de promoción, quién puede entrar a la Ley 27.506, qué tiene que cumplir para quedarse y qué beneficios da.',
     topics: [
       {
