@@ -2,11 +2,12 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SECTIONS } from '../data/content';
 
-/** las tres unidades del primer parcial, con sus secciones */
+/** las tres unidades del primer parcial y la de Derecho del segundo, con sus secciones */
 const UNITS = [
   { name: 'Economía', icon: '🌎', color: '#34d399', slugs: ['economia', 'mercado', 'elasticidad', 'dinero'] },
   { name: 'Contabilidad', icon: '📒', color: '#a78bfa', slugs: ['contabilidad', 'partida-doble', 'analisis'] },
   { name: 'Finanzas', icon: '📈', color: '#ffa657', slugs: ['valor', 'tiempo', 'prestamos', 'proyectos'] },
+  { name: 'Derecho', icon: '⚖️', color: '#f778ba', slugs: ['derecho', 'contratos', 'promocion'] },
 ];
 
 @Component({
@@ -16,11 +17,12 @@ const UNITS = [
   template: `
     <div class="hero">
       <div class="hero-tag">Empresas de Base Tecnológica I · FIUBA · Resumen interactivo</div>
-      <h1>Economía, contabilidad y finanzas <span class="grad">para armar una EBT</span></h1>
+      <h1>Economía, contabilidad, finanzas y derecho <span class="grad">para armar una EBT</span></h1>
       <p class="sub">
-        El resumen completo del primer parcial, con <strong>{{ widgetCount }} simuladores</strong> para tocar:
-        oferta y demanda, elasticidad, el ejercicio EBT I SA asiento por asiento, punto de equilibrio,
-        tasas, préstamos, VAN y bonos. Más un quiz por unidad con cada trampa explicada.
+        El resumen de los dos parciales, con <strong>{{ widgetCount }} simuladores</strong> para tocar:
+        oferta y demanda, el ejercicio EBT I SA asiento por asiento, tasas, préstamos, VAN, bonos,
+        actos jurídicos, tipos societarios y la Ley de Economía del Conocimiento. Más parciales reales resueltos
+        y un quiz por unidad con cada trampa explicada.
       </p>
       <div class="units">
         @for (u of units; track u.name) {
@@ -34,6 +36,7 @@ const UNITS = [
       </div>
       <div class="cta">
         <a class="btn" routerLink="/s/analisis" fragment="t1">📚 Ir al ejercicio EBT I SA</a>
+        <a class="btn" routerLink="/s/parciales">📄 Parciales reales</a>
         <a class="btn" routerLink="/s/machete">🧮 Machete de fórmulas</a>
         <a class="btn pri" routerLink="/s/quiz">🎯 Hacer el quiz</a>
       </div>
@@ -86,7 +89,7 @@ const UNITS = [
     .sub { color: var(--text-dim); font-size: 1.05rem; max-width: 680px; margin: 0 auto 28px; }
     .sub strong { color: var(--text); }
 
-    .units { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; text-align: left; }
+    .units { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; text-align: left; }
     .unit {
       background: var(--panel);
       border: 1px solid var(--border);
@@ -166,6 +169,7 @@ const UNITS = [
     .card-tag { color: var(--text-dim); font-size: 0.87rem; flex: 1; }
     .card-meta { color: var(--c); font-size: 0.8rem; font-weight: 600; }
 
+    @media (max-width: 1000px) { .units { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 760px) { .units { grid-template-columns: 1fr; } }
   `,
 })

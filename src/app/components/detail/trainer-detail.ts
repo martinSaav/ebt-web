@@ -3,7 +3,8 @@ import { ChangeDetectionStrategy, Component, computed, input, signal } from '@an
 /*
  * Entrenador de cuentas, en dos modos:
  *  - 'clasificar': dada una cuenta, decir si es Activo, Pasivo, PN, Ingreso o Egreso;
- *  - 'debehaber': dado un hecho, decir si la cuenta marcada va al Debe o al Haber.
+ *  - 'debehaber': dado un hecho, decir si la cuenta marcada va al Debe o al Haber;
+ *  - 'actos': dada una situación, decir si es hecho natural, acto jurídico, ilícito, etc.
  */
 
 interface Item {
@@ -70,6 +71,25 @@ const DEBEHABER: Item[] = [
   { ctx: 'Pagás $50.000 de una fiesta en efectivo', q: 'Disponibilidades', ans: 'H', why: 'Disminuye un activo → Haber. El gasto va al Debe.' },
 ];
 
+/* hechos y actos jurídicos (CCyCN arts. 257 a 261), con casos de los parciales */
+const ACTOS: Item[] = [
+  { q: 'Un rayo incendia el galpón asegurado de la empresa', ans: 'N', why: 'No interviene una persona: es un hecho de la naturaleza. Igual es jurídico, porque activa el seguro.' },
+  { q: 'Una pandemia restringe la circulación y demora las entregas', ans: 'N', why: 'Hecho de la naturaleza con consecuencias jurídicas (puede justificar un incumplimiento).' },
+  { q: 'Muere uno de los socios fundadores', ans: 'N', why: 'La muerte es un hecho natural, y es jurídico: abre la sucesión y afecta a la sociedad.' },
+  { q: 'Tus padres te donan un departamento, lo aceptás y lo ponen a tu nombre', ans: 'AJ', why: 'Acto voluntario y lícito que busca de forma inmediata transferir un derecho: acto jurídico (caso del parcial).' },
+  { q: 'La EBT firma el contrato de alquiler de su oficina', ans: 'AJ', why: 'Las partes buscan crear derechos y obligaciones: acto jurídico. Todo contrato lo es.' },
+  { q: 'Dos personas contraen matrimonio', ans: 'AJ', why: 'Acto voluntario y lícito que crea una relación jurídica: acto jurídico.' },
+  { q: 'Los socios constituyen una SAS', ans: 'AJ', why: 'Buscan crear una persona jurídica: acto jurídico.' },
+  { q: 'Salís de viaje en auto hacia Bahía Blanca', ans: 'NO', why: 'No nace, cambia ni se extingue ninguna relación jurídica: ni siquiera es un hecho jurídico (caso del parcial).' },
+  { q: 'Encontrás una billetera en la calle y la levantás', ans: 'S', why: 'Acto voluntario y lícito que genera consecuencias (tenés que devolverla) sin que las hayas buscado: acto lícito simple.' },
+  { q: 'Pintás un cuadro y nace tu derecho de autor', ans: 'S', why: 'No pintaste para adquirir un derecho, pero lo adquiriste: acto lícito simple, no acto jurídico.' },
+  { q: 'Un empleado choca el auto de la empresa por manejar mirando el celular', ans: 'IL', why: 'Daño por negligencia (culpa): hecho ilícito, un cuasi-delito.' },
+  { q: 'Un socio desvía fondos de la empresa a su cuenta a propósito', ans: 'IL', why: 'Daño con intención (dolo): hecho ilícito, un delito.' },
+  { q: 'Un chico de 8 años rompe la vidriera de un local', ans: 'INV', why: 'El acto ilícito de un menor de 10 años es involuntario: le falta discernimiento.' },
+  { q: 'Una persona privada de la razón firma un pagaré', ans: 'INV', why: 'Quien está privado de la razón no tiene discernimiento: el acto es involuntario.' },
+  { q: 'Un chico de 11 años compra un celular con sus ahorros', ans: 'INV', why: 'El acto lícito de un menor de 13 años es involuntario por falta de discernimiento.' },
+];
+
 const OPTS: Record<string, { k: string; t: string }[]> = {
   clasificar: [
     { k: 'A', t: 'Activo' },
@@ -82,6 +102,24 @@ const OPTS: Record<string, { k: string; t: string }[]> = {
     { k: 'D', t: 'Debe' },
     { k: 'H', t: 'Haber' },
   ],
+  actos: [
+    { k: 'N', t: 'Hecho de la naturaleza' },
+    { k: 'INV', t: 'Hecho humano involuntario' },
+    { k: 'S', t: 'Acto lícito simple' },
+    { k: 'AJ', t: 'Acto jurídico' },
+    { k: 'IL', t: 'Hecho ilícito' },
+    { k: 'NO', t: 'No es hecho jurídico' },
+  ],
+};
+
+type Mode = 'clasificar' | 'debehaber' | 'actos';
+
+const DATA: Record<Mode, Item[]> = { clasificar: CLASIF, debehaber: DEBEHABER, actos: ACTOS };
+
+const HEAD: Record<Mode, { title: string; caption: string }> = {
+  clasificar: { title: '🗂️ ¿Qué tipo de cuenta es?', caption: 'Clasificá cada cuenta. Es el paso previo a poder armar un asiento.' },
+  debehaber: { title: '↔️ ¿Debe o Haber?', caption: 'Para cada hecho, decidí de qué lado va la cuenta marcada.' },
+  actos: { title: '⚖️ ¿Hecho o acto jurídico?', caption: 'Clasificá cada situación según el Código Civil y Comercial.' },
 };
 
 function shuffled<T>(a: T[]): T[] {
@@ -100,10 +138,8 @@ function shuffled<T>(a: T[]): T[] {
     <div class="anim">
       <div class="head">
         <div class="titles">
-          <div class="title">{{ mode() === 'clasificar' ? '🗂️ ¿Qué tipo de cuenta es?' : '↔️ ¿Debe o Haber?' }}</div>
-          <div class="caption">
-            {{ mode() === 'clasificar' ? 'Clasificá cada cuenta. Es el paso previo a poder armar un asiento.' : 'Para cada hecho, decidí de qué lado va la cuenta marcada.' }}
-          </div>
+          <div class="title">{{ head().title }}</div>
+          <div class="caption">{{ head().caption }}</div>
         </div>
         <div class="chips">
           <div class="chip good">Aciertos: <b>{{ score() }}</b> / {{ done() }}</div>
@@ -170,13 +206,14 @@ function shuffled<T>(a: T[]): T[] {
   `,
 })
 export class TrainerDetail {
-  readonly mode = input<'clasificar' | 'debehaber'>('clasificar');
+  readonly mode = input<Mode>('clasificar');
+  readonly head = computed(() => HEAD[this.mode()]);
 
   /** cambia en cada vuelta para volver a mezclar */
   private readonly round = signal(0);
   readonly items = computed(() => {
     this.round();
-    return shuffled(this.mode() === 'clasificar' ? CLASIF : DEBEHABER).slice(0, 12);
+    return shuffled(DATA[this.mode()]).slice(0, 12);
   });
   readonly opts = computed(() => OPTS[this.mode()]);
   readonly total = computed(() => this.items().length);

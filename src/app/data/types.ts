@@ -16,6 +16,9 @@ export type Widget =
   | 'loan'
   | 'van'
   | 'bond'
+  | 'actos'
+  | 'sociedad'
+  | 'edc'
   | 'quiz';
 
 export interface Topic {

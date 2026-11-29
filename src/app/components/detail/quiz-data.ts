@@ -804,4 +804,460 @@ export const QUESTIONS: Question[] = [
     ],
     explain: 'Los pagos de la acción dependen de la performance de la empresa y de cómo reparte sus beneficios.',
   },
+
+  /* ---------- Derecho: Constitución, fuentes, actos jurídicos (2° parcial) ---------- */
+  {
+    sec: 'Derecho',
+    q: 'La forma republicana de gobierno…',
+    options: [
+      'Establece la división de poderes horizontal: la soberanía y el ejercicio del poder residen en el pueblo.',
+      'Estipula que las autoridades electas representan al pueblo, que les delega el poder.',
+      'Es la división de poderes vertical, donde las provincias ceden poder al Estado nacional.',
+      'Todas son correctas.',
+    ],
+    explain: 'Pregunta del 2° parcial 2025. La segunda opción es la forma representativa y la tercera la federal: las tres están en el art. 1, pero cada una significa otra cosa.',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Cuál NO es una fuente formal del derecho?',
+    options: ['La doctrina.', 'La ley.', 'Los usos y costumbres.', 'Los fallos plenarios.'],
+    explain: 'La doctrina (lo que escriben los juristas) es una fuente material, como los principios generales, el derecho comparado y la jurisprudencia.',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Cuál es la jerarquía de normas en Argentina?',
+    options: [
+      'Constitución y tratados con rango constitucional > leyes nacionales > leyes provinciales > otras normas.',
+      'Constitución > tratados internacionales > leyes nacionales > leyes provinciales.',
+      'Tratados internacionales > Constitución > leyes nacionales > leyes provinciales.',
+      'Leyes nacionales > Constitución > leyes provinciales > decretos.',
+    ],
+    explain: 'Los tratados del art. 75 inc. 22 tienen la misma jerarquía que la Constitución, "en las condiciones de su vigencia".',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Cuál de estas afirmaciones es correcta?',
+    options: [
+      'Todo acto jurídico es lícito y voluntario.',
+      'Para que exista un hecho jurídico es necesario que exista un acto jurídico.',
+      'Los actos jurídicos pueden ser ilícitos.',
+      'Un hecho humano involuntario es un hecho de la naturaleza.',
+    ],
+    explain: 'Art. 259: el acto jurídico es el acto voluntario lícito con fin jurídico inmediato. Es una especie de hecho jurídico, no al revés.',
+  },
+  {
+    sec: 'Derecho',
+    q: 'Salís de viaje en auto hacia Bahía Blanca. ¿Qué es, jurídicamente?',
+    options: [
+      'No es un hecho jurídico: no crea, modifica ni extingue ninguna relación jurídica.',
+      'Un acto jurídico.',
+      'Un hecho de la naturaleza.',
+      'Un acto lícito simple.',
+    ],
+    explain: 'Caso del recuperatorio 2024. En cambio, el incendio de un galpón asegurado o una pandemia sí son hechos jurídicos (de la naturaleza), y una donación aceptada es un acto jurídico.',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Qué tres condiciones internas hacen voluntario a un acto?',
+    options: ['Discernimiento, intención y libertad.', 'Capacidad, forma y causa.', 'Sujeto, objeto y causa.', 'Consentimiento, causa y objeto.'],
+    explain: 'Y además una condición externa: que se manifieste por un hecho exterior. Sujeto, objeto, forma y causa son los elementos del acto jurídico.',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Cuándo el silencio vale como manifestación de voluntad?',
+    options: [
+      'Solo cuando hay un deber de expedirse (por ley, por acuerdo, por los usos o por declaraciones anteriores).',
+      'Siempre: quien calla otorga.',
+      'Nunca, en ningún caso.',
+      'Cuando el oferente lo pone como condición en su carta oferta.',
+    ],
+    explain: 'Art. 263. Por eso una carta oferta con "aceptación tácita si no contestás en 10 días" no obliga al cliente: él no tiene deber de expedirse.',
+  },
+  {
+    sec: 'Derecho',
+    q: 'Si hablamos de la causa del acto jurídico, nos referimos a…',
+    options: [
+      'La finalidad perseguida por las partes al llevar a cabo el acto.',
+      'El medio por el cual la persona manifiesta exteriormente su voluntad.',
+      'La cosa sobre la cual recae el acto jurídico.',
+      'Ninguna es correcta.',
+    ],
+    explain: 'Pregunta del 2° parcial 2026. El medio de manifestación es la forma; la cosa sobre la que recae es el objeto.',
+  },
+  {
+    sec: 'Derecho',
+    q: 'Contratás a un desarrollador para que te entregue un MVP funcionando. ¿Qué tipo de obligación es?',
+    options: ['De resultado.', 'De medios.', 'De no hacer.', 'De dar cosa cierta.'],
+    explain: 'Si lo contratás por horas de trabajo es de medios (diligencia); si te tiene que entregar el MVP, es de resultado: hay incumplimiento si no lo logra.',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Qué vicio hay cuando una parte aprovecha la necesidad o inexperiencia de la otra para obtener una ventaja desproporcionada?',
+    options: ['Lesión.', 'Simulación.', 'Fraude.', 'Nulidad.'],
+    explain: 'Art. 332. La simulación es un acuerdo para engañar a terceros, y el fraude es el deudor que se desprende de bienes para perjudicar a sus acreedores.',
+  },
+
+  /* ---------- Contratos ---------- */
+  {
+    sec: 'Contratos',
+    q: '¿Cómo se llama el acto jurídico por el que dos o más partes consienten crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales?',
+    options: ['Contrato.', 'Sociedad.', 'Obligación.', 'Ninguna.'],
+    explain: 'Es la definición del art. 957 del CCyCN.',
+  },
+  {
+    sec: 'Contratos',
+    q: 'Consentimiento, causa y objeto son…',
+    options: ['Elementos de un contrato.', 'Partes de un contrato.', 'Sinónimos de partes y elementos.', 'Ninguna es correcta.'],
+    explain: 'Las partes son las personas que lo otorgan (art. 1023). Los elementos son consentimiento, causa, objeto, forma y capacidad.',
+  },
+  {
+    sec: 'Contratos',
+    q: '¿Qué representa mejor el principio de autonomía de la voluntad?',
+    options: [
+      'Las partes pueden crear sus propias reglas contractuales, siempre que no violen normas imperativas.',
+      'Las partes pueden celebrar cualquier contrato, aunque contradiga normas de orden público.',
+      'Los jueces deben intervenir en todo contrato para garantizar su justicia.',
+      'La moral y las buenas costumbres siempre prevalecen sobre la voluntad de las partes.',
+    ],
+    explain: 'El límite es el orden público (art. 958). Los jueces solo pueden modificar un contrato en los casos del art. 960.',
+  },
+  {
+    sec: 'Contratos',
+    q: '¿Qué significa que un contrato es ley entre las partes?',
+    options: [
+      'Que las partes se obligan a su cumplimiento.',
+      'Que tiene jerarquía superior a las leyes, pero no a la Constitución.',
+      'Que por la autonomía de la voluntad los jueces no pueden modificarlo en ningún caso.',
+      'Que también obliga a los terceros que lo conocen.',
+    ],
+    explain: 'Pacta sunt servanda. El contrato no está por encima de la ley, y por el efecto relativo solo obliga a las partes.',
+  },
+  {
+    sec: 'Contratos',
+    q: '¿Qué relación hay entre el efecto relativo de los contratos y los terceros?',
+    options: [
+      'Los contratos solo obligan a las partes, salvo excepciones legales.',
+      'Los contratos afectan a todas las personas que conozcan su existencia.',
+      'Solo los terceros pueden exigir judicialmente su cumplimiento.',
+      'Los terceros siempre son beneficiarios automáticos.',
+    ],
+    explain: 'Art. 1021: el contrato solo tiene efecto entre las partes contratantes.',
+  },
+  {
+    sec: 'Contratos',
+    q: 'En un contrato paritario…',
+    options: [
+      'Las partes se ponen de acuerdo de igual a igual.',
+      'Existen cláusulas predispuestas por una de las partes.',
+      'Las partes tienen obligaciones recíprocas.',
+      'Hay compensación en dinero.',
+    ],
+    explain: 'Las cláusulas predispuestas son del contrato de adhesión. Obligaciones recíprocas es bilateral; compensación en dinero es oneroso.',
+  },
+  {
+    sec: 'Contratos',
+    q: 'Un contrato es de consumo cuando…',
+    options: [
+      'Una de las partes usa el bien o servicio para consumo suyo, de su familia o grupo social.',
+      'Se rige solamente por el Código Civil y Comercial.',
+      'Se rige por la Ley de Contrato de Trabajo.',
+      'Las dos partes son empresas.',
+    ],
+    explain: 'Se aplica la Ley de Defensa del Consumidor, además del régimen general.',
+  },
+  {
+    sec: 'Contratos',
+    q: '¿Cuál es un límite a la autonomía de la voluntad?',
+    options: ['El orden público.', 'La conveniencia de una de las partes.', 'La rentabilidad del negocio.', 'La opinión de un tercero.'],
+    explain: 'Pregunta del 2° parcial 2026. Art. 958: las partes son libres dentro de los límites de la ley y el orden público.',
+  },
+
+  /* ---------- Sociedades ---------- */
+  {
+    sec: 'Sociedades',
+    q: '¿Qué tienen en común las SRL, las SA y las SAS?',
+    options: [
+      'La limitación de la responsabilidad de los socios.',
+      'La obligación de cotizar en bolsa.',
+      'La posibilidad de emitir deuda pública.',
+      'Que se constituyen con un mínimo de dos socios.',
+    ],
+    explain: 'En los tres tipos los socios responden solo hasta su aporte. Ojo: la SA y la SAS pueden ser unipersonales.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'A diferencia de las personas humanas, la sociedad tiene derechos…',
+    options: [
+      'Porque la ley le confiere personalidad.',
+      'Por su sola razón de existir.',
+      'Solo si cotiza en bolsa.',
+      'Solo si tiene más de 50 socios.',
+    ],
+    explain: 'La sociedad es una ficción legal: tiene personalidad jurídica porque la ley se la da. Las personas humanas tienen derechos por existir.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'La existencia de la persona jurídica privada comienza, como regla, desde…',
+    options: ['Su constitución.', 'Su primera asamblea.', 'La designación del síndico.', 'Su cotización en bolsa.'],
+    explain: 'Art. 142. No necesita autorización para funcionar, salvo que una ley la exija.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'En una Sociedad Anónima, ¿quién representa legalmente a la sociedad?',
+    options: ['El presidente del directorio.', 'El síndico.', 'El contador público.', 'Cualquier accionista mayoritario.'],
+    explain: 'El presidente tiene la firma y rinde cuentas al directorio y a los accionistas.',
+  },
+  {
+    sec: 'Sociedades',
+    q: '¿Qué función cumple la Asamblea en una Sociedad Anónima?',
+    options: [
+      'Es el órgano de gobierno que toma decisiones estratégicas de manera no continua.',
+      'Ejecuta las operaciones comerciales del día a día.',
+      'Administra el patrimonio social en forma permanente.',
+      'Representa a la sociedad frente a terceros.',
+    ],
+    explain: 'La asamblea se reúne por convocatoria. El directorio es el órgano permanente que administra, y el presidente representa.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'En una SA, una misma persona…',
+    options: [
+      'Puede ser director, socio y empleado.',
+      'Puede ser director y socio, pero no empleado.',
+      'Puede ser socio y empleado, pero no director.',
+      'Solo puede tener uno de los tres roles.',
+    ],
+    explain: 'Son los tres sombreros del founder: como socio cobra dividendos, como director honorarios y como empleado sueldo.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'El honorario es la remuneración de…',
+    options: ['Los directores.', 'Los socios.', 'Los empleados de buen desempeño.', 'Los síndicos únicamente.'],
+    explain: 'Los socios cobran dividendos y los empleados sueldos. Los honorarios del directorio los fija el estatuto o la asamblea.',
+  },
+  {
+    sec: 'Sociedades',
+    q: '¿Qué relación hay entre el capital social y los derechos de los socios?',
+    options: [
+      'Los derechos, como el voto y los dividendos, están vinculados a su participación en el capital.',
+      'El capital social solo cumple una función simbólica.',
+      'Todos los socios tienen los mismos derechos, sin importar su aporte.',
+      'El capital social no afecta la distribución de utilidades.',
+    ],
+    explain: 'Pregunta del 2° parcial 2025. A más participación, más votos y más dividendos.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'Tres socios quieren constituir su EBT online y tener el CUIT en 24 horas. ¿Qué tipo societario?',
+    options: ['SAS.', 'SRL.', 'SA.', 'Sociedad de hecho.'],
+    explain: 'La SAS de la Ley 27.349 se constituye por medios digitales con firma digital. No puede ser entidad financiera ni explotar concesiones.',
+  },
+  {
+    sec: 'Sociedades',
+    q: '¿Cuál es el máximo de socios de una SRL?',
+    options: ['50.', '20.', '100.', 'No tiene máximo.'],
+    explain: 'El capital de la SRL se divide en cuotas y cada cuota da un voto.',
+  },
+
+  /* ---------- Trabajo ---------- */
+  {
+    sec: 'Trabajo',
+    q: '¿Cuál es la función principal del principio protectorio en el Derecho Laboral?',
+    options: [
+      'Compensar la desigualdad estructural entre empleador y trabajador.',
+      'Favorecer al empleador en situaciones de conflicto.',
+      'Mantener la neutralidad entre las partes del contrato.',
+      'Promover el trabajo informal como mecanismo de inclusión.',
+    ],
+    explain: 'De él derivan la norma más favorable al trabajador y la irrenunciabilidad.',
+  },
+  {
+    sec: 'Trabajo',
+    q: '¿Qué entiende el Derecho cuando se dan las tres dependencias (económica, técnica y jurídica)?',
+    options: [
+      'Que hay un vínculo de subordinación y se aplica la normativa laboral.',
+      'Que el trabajador puede ser considerado autónomo.',
+      'Que el trabajador debe registrarse como monotributista.',
+      'Que es una relación de colaboración entre iguales.',
+    ],
+    explain: 'Aunque el trabajador facture como monotributista, si hay dependencia es una relación laboral.',
+  },
+  {
+    sec: 'Trabajo',
+    q: 'Si hay dos normas laborales que podrían aplicarse, ¿cuál se aplica?',
+    options: ['La más favorable al trabajador.', 'La más favorable al empleador.', 'La más antigua.', 'La que se pactó por escrito.'],
+    explain: 'Es una de las reglas que derivan del principio protectorio.',
+  },
+  {
+    sec: 'Trabajo',
+    q: '¿Qué prohíbe la irrenunciabilidad?',
+    options: [
+      'Los acuerdos que supriman o reduzcan los derechos del trabajador previstos en la ley, los convenios o el contrato.',
+      'Los acuerdos que supriman, reduzcan o mejoren los derechos del trabajador.',
+      'Que el trabajador renuncie a su empleo, por el deber de lealtad.',
+      'Que el empleador despida sin causa.',
+    ],
+    explain: 'Trampa de parcial: mejorar los derechos sí se puede. Tampoco se admiten presunciones en contra del trabajador que lleven a sostener que renunció a un derecho.',
+  },
+  {
+    sec: 'Trabajo',
+    q: 'El art. 14 bis protege contra el despido arbitrario. Eso significa que…',
+    options: [
+      'Si se despide sin causa, hay que indemnizar al trabajador.',
+      'Los trabajadores no pueden ser despedidos sin justa causa.',
+      'Nada: la Ley Bases dejó sin efecto esa protección.',
+      'El trabajador puede elegir no ser despedido.',
+    ],
+    explain: 'No prohíbe el despido sin causa: lo encarece con una indemnización.',
+  },
+  {
+    sec: 'Trabajo',
+    q: '¿En qué se basa el derecho del empleador sobre los inventos de un trabajador?',
+    options: [
+      'En el tipo de invención (de servicio, ocasional o personal) y su relación con el objeto del contrato.',
+      'En que todo invento hecho durante la relación laboral es de la empresa.',
+      'En la presunción de que el empleador financió toda invención.',
+      'En que el trabajador lo haya hecho en su tiempo libre.',
+    ],
+    explain: 'Lo que el trabajador inventa haciendo aquello para lo que lo contrataron es del empleador; lo personal es del trabajador.',
+  },
+  {
+    sec: 'Trabajo',
+    q: '¿Cuál es el fundamento del sistema UOCRA, que reemplaza la indemnización por un fondo de cese laboral?',
+    options: [
+      'La naturaleza temporal y discontinua de las obras no genera expectativa de estabilidad.',
+      'Los trabajadores de la construcción están registrados como autónomos.',
+      'En la construcción no existen relaciones laborales formales.',
+      'Los trabajadores tienen estabilidad absoluta en sus puestos.',
+    ],
+    explain: 'Como cada obra termina, el sistema acumula un fondo que el trabajador cobra al irse.',
+  },
+
+  /* ---------- Regímenes de promoción y Economía del Conocimiento ---------- */
+  {
+    sec: 'Promoción',
+    q: '¿Cómo se crea un régimen de promoción de un sector productivo?',
+    options: ['Mediante una ley.', 'Mediante un decreto.', 'Mediante una resolución.', 'Mediante un fallo plenario.'],
+    explain: 'Los incentivos fiscales y tributarios son materia de ley: los tiene que aprobar el Congreso.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'Para que exista y esté vigente un régimen de promoción con incentivos fiscales hace falta que…',
+    options: [
+      'El Congreso apruebe una ley, el Ejecutivo la reglamente por decreto y la autoridad de aplicación fije las condiciones por resolución.',
+      'El Ejecutivo apruebe un decreto de necesidad y urgencia.',
+      'AFIP (ARCA) apruebe una resolución general que lo cree.',
+      'Ninguna de las anteriores.',
+    ],
+    explain: 'Es la cadena de la Ley 27.506: ley (2019), Decreto reglamentario 1034/2020 y resoluciones de la autoridad de aplicación.',
+  },
+  {
+    sec: 'Promoción',
+    q: '¿Puede un monotributista inscribirse en el régimen de Economía del Conocimiento?',
+    options: ['No: el régimen es para personas jurídicas.', 'Sí, si exporta.', 'Sí, si factura software.', 'Sí, si tiene empleados.'],
+    explain: 'Art. 4: personas jurídicas constituidas en el país o habilitadas para actuar en él. Aparece en los tres parciales de Derecho.',
+  },
+  {
+    sec: 'Promoción',
+    q: '¿Qué porcentaje de la facturación tiene que venir de actividades promovidas para entrar a la Ley 27.506?',
+    options: ['70%.', '50%.', '30%.', '100%.'],
+    explain: 'Y si todavía no factura, puede entrar acreditando que desarrolla las actividades. Además tiene que cumplir 2 de 3 requisitos adicionales.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'Además del 70% de facturación, ¿cuántos de los requisitos adicionales (calidad, capacitación o I+D, exportaciones) hay que cumplir?',
+    options: ['Al menos 2 de los 3.', 'Los 3.', 'Al menos 1.', 'Ninguno: alcanza con el 70%.'],
+    explain: 'Por eso exportar no es obligatorio: alcanza con tener calidad e invertir en capacitación o I+D.',
+  },
+  {
+    sec: 'Promoción',
+    q: '¿Cuánto tiene que exportar una PyME para cumplir el requisito de exportaciones?',
+    options: ['Al menos el 10% de su facturación.', 'Al menos el 4%.', 'Al menos el 13%.', 'Al menos el 70%.'],
+    explain: 'Micro 4%, PyME 10%, grande 13%. Las de servicios profesionales usan siempre el porcentaje de gran empresa.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'En la revalidación bianual del Registro de Economía del Conocimiento hay que acreditar que…',
+    options: [
+      'Todas las anteriores: está al día, mantuvo o aumentó la nómina, sigue en las actividades promovidas e incrementó los requisitos adicionales.',
+      'Solo que está al día con sus obligaciones fiscales.',
+      'Solo que mantuvo su nómina de personal.',
+      'Que empezó a exportar.',
+    ],
+    explain: 'Art. 4, punto III. Es pregunta fija de los parciales de 2024, 2025 y 2026.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'Más allá de la revalidación bianual, ¿qué le exige el régimen a las empresas?',
+    options: [
+      'Controles anuales de cumplimiento de obligaciones y auditorías anuales de nómina y facturación.',
+      'Que a partir de los dos años empiecen a exportar.',
+      'Todas las anteriores.',
+      'Ninguna es correcta.',
+    ],
+    explain: 'En el parcial es la opción "B y C son correctas". La ley no obliga a empezar a exportar.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'Una EBT desarrolla software para otra empresa de su mismo grupo y se lo factura. ¿Cuenta para el régimen?',
+    options: [
+      'No: es autodesarrollo y queda excluido (art. 5).',
+      'Sí, porque lo factura.',
+      'Sí, si el grupo es extranjero.',
+      'Sí, si supera el 70% de la facturación.',
+    ],
+    explain: 'El autodesarrollo es lo hecho para uso propio o para empresas vinculadas, como usuario final.',
+  },
+  {
+    sec: 'Promoción',
+    q: '¿Cuánto se reduce el impuesto a las ganancias para una PyME inscripta en el régimen?',
+    options: ['40%.', '60%.', '20%.', '70%.'],
+    explain: 'Micro 60%, PyME 40%, grande 20%. El 70% es el tope del bono de crédito fiscal sobre las contribuciones patronales.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'El derecho de exportación del 0% para la Economía del Conocimiento…',
+    options: [
+      'Lo fijó el Ejecutivo por decreto, así que lo puede modificar.',
+      'Está garantizado por la ley y no se puede cambiar.',
+      'Lo fija cada provincia.',
+      'Solo rige para las grandes empresas.',
+    ],
+    explain: 'Está en el Decreto 1034/2020, no en la Ley 27.506.',
+  },
+  {
+    sec: 'Promoción',
+    q: '¿Por qué un régimen de promoción debería tener un plazo máximo?',
+    options: [
+      'Porque si no, el sector se vuelve rent-seeker y vive del beneficio.',
+      'Porque lo exige la Constitución.',
+      'Porque los bonos de crédito fiscal vencen.',
+      'Porque así lo pide la OMC.',
+    ],
+    explain: 'Es el argumento de Ha-Joon Chang (Retirar la escalera) que cita la cátedra.',
+  },
+
+  /* ---------- EBT: incubación y aceleración (clase 8) ---------- */
+  {
+    sec: 'EBT',
+    q: '¿Qué distingue a una aceleradora de una incubadora?',
+    options: [
+      'La aceleradora trabaja con startups en crecimiento, en programas intensivos de 3 a 6 meses, e invierte a cambio de acciones.',
+      'La aceleradora da oficinas y acompaña durante años la validación de la idea.',
+      'La incubadora siempre invierte capital a cambio de acciones.',
+      'No hay diferencia: son sinónimos.',
+    ],
+    explain: 'La incubadora acompaña la etapa temprana (validar la idea, armar el MVP), puede durar años, da espacio físico y generalmente no financia.',
+  },
+  {
+    sec: 'EBT',
+    q: '¿Qué mide la escala TRL?',
+    options: [
+      'La madurez de una tecnología, del 1 (idea) al 9 (producto desplegado en el mercado).',
+      'La rentabilidad de una EBT.',
+      'El riesgo crediticio de una startup.',
+      'La cantidad de patentes de una empresa.',
+    ],
+    explain: 'Technology Readiness Level: la creó la NASA en los 70 y hoy la usan agencias, aceleradoras e inversores.',
+  },
 ];

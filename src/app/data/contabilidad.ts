@@ -424,6 +424,32 @@ export const CONTABILIDAD: Section[] = [
 <p><strong>Lectura de EBT I SA:</strong> la empresa está <strong>sana</strong>: cubre lo que vence más de 2 veces, es mayormente de los socios y tiene un margen bruto típico de software. <strong>El punto de atención no es la solvencia, es la caja</strong>: hay $605.000 sin cobrar y $115.500 de IVA a depositar.</p>`,
       },
       {
+        title: 'Señales de alerta ("yellow flags")',
+        html: `
+<p>Dos infografías que circulan en la carpeta compartida de la materia (de Brian Feroldi, en inglés) resumen qué mirar para detectar problemas. Ninguna es una prueba de que algo ande mal: son señales para <strong>preguntar más</strong>.</p>
+<div class="tablewrap"><table>
+<tr><th>En el Cuadro de Resultados</th><th>Por qué preocupa</th></tr>
+<tr><td>El crecimiento de las ventas <strong>se desploma</strong> de golpe</td><td>El negocio puede estar perdiendo mercado</td></tr>
+<tr><td>El <strong>margen bruto cae</strong> período a período</td><td>Pierde poder de precio o le suben los costos</td></tr>
+<tr><td>El gasto en <strong>marketing crece más rápido que las ventas</strong></td><td>Cada venta nueva cuesta cada vez más</td></tr>
+<tr><td>Hay una <strong>desvalorización del goodwill</strong></td><td>Pagó de más por una empresa que compró</td></tr>
+<tr><td>La <strong>dilución</strong> es excesiva (cada vez más acciones)</td><td>La ganancia por acción se reparte entre más acciones</td></tr>
+<tr><td>Paga una <strong>tasa de impuestos</strong> siempre menor que la del país</td><td>Las ganancias pueden no ser sostenibles</td></tr>
+</table></div>
+<div class="tablewrap"><table>
+<tr><th>En el Balance</th><th>Por qué preocupa</th></tr>
+<tr><td>La <strong>caja es menor que la deuda total</strong></td><td>Depende de refinanciarse</td></tr>
+<tr><td>La <strong>deuda de corto plazo supera a la caja</strong></td><td>Puede tener problemas para pagar este año</td></tr>
+<tr><td>Los <strong>créditos por ventas crecen más rápido que las ventas</strong></td><td>Vende pero no cobra, o vende con plazos cada vez más largos</td></tr>
+<tr><td>Los <strong>bienes de cambio crecen más rápido que las ganancias</strong></td><td>Stock que no rota</td></tr>
+<tr><td>El <strong>goodwill</strong> pasa del 50% del activo</td><td>Gran parte del activo es la prima pagada por adquisiciones</td></tr>
+<tr><td>Los <strong>intangibles</strong> pasan del 50% del activo</td><td>Activos difíciles de valuar y de vender</td></tr>
+<tr><td>Hay <strong>acciones preferidas</strong></td><td>Tienen prioridad sobre los accionistas comunes</td></tr>
+<tr><td>Los <strong>resultados acumulados son negativos</strong></td><td>La empresa perdió plata en su historia</td></tr>
+</table></div>
+<span class="tip">Varias se leen con los <strong>ratios</strong> del tema anterior: la caja contra la deuda es la liquidez, y la deuda contra el patrimonio es el endeudamiento.</span>`,
+      },
+      {
         title: 'Lo que los estados contables no dicen',
         html: `
 <ol>

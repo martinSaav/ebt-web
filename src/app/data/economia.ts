@@ -25,7 +25,7 @@ export const ECONOMIA: Section[] = [
 <tr><td>1ª parte</td><td>Economía (variaciones, inflación, crecimiento, contexto argentino e internacional), nociones contables e impositivas, costos, finanzas corporativas, creación de valor, acciones y bonos, capital de trabajo, evaluación de proyectos.</td></tr>
 <tr><td>2ª parte</td><td>Derecho (fuentes, jerarquía, civil y comercial), personas físicas y jurídicas, contratos, sociedades, licitaciones, ejercicio profesional y código de ética, propiedad intelectual, regímenes de promoción.</td></tr>
 </table></div>
-<span class="tip">El primer parcial es teórico-práctico y se concentra en <strong>Economía, Contabilidad y Finanzas</strong>. Este sitio cubre esa primera parte.</span>`,
+<span class="tip">El primer parcial es de desarrollo y se concentra en <strong>Economía, Contabilidad y Finanzas</strong>. El segundo es de opción múltiple y toma <strong>Derecho</strong>: Constitución, actos jurídicos, contratos, sociedades, trabajo y Economía del Conocimiento. Este sitio cubre las dos partes.</span>`,
       },
       {
         title: 'Contexto internacional y nacional',
@@ -85,6 +85,30 @@ export const ECONOMIA: Section[] = [
 <tr><td>Estructura productiva</td><td>Las empresas</td></tr>
 <tr><td>Infraestructura científico-tecnológica</td><td>Universidades y laboratorios</td></tr>
 </table></div>`,
+      },
+      {
+        title: 'Valor agregado, incubación y aceleración',
+        html: `
+<p><strong>Valor agregado:</strong> la diferencia entre el valor de los insumos y el valor del producto final. Una empresa compra acero a $10, lo convierte en piezas y las vende a $50: agregó <strong>$40</strong>.</p>
+<div class="tablewrap"><table>
+<tr><th>Tipo de valor agregado</th><th>Qué es</th><th>Ejemplo</th></tr>
+<tr><td>Funcional</td><td>Mejoras técnicas o prácticas</td><td>Una API de geolocalización que mejora una app de delivery</td></tr>
+<tr><td>Emocional</td><td>Una conexión emocional con el consumidor</td><td>Una startup de salud mental digital</td></tr>
+<tr><td>Estético</td><td>Diseño o presentación</td><td>Una fintech con una UX excepcional</td></tr>
+</table></div>
+<p>Importa porque mide la <strong>eficiencia</strong>, da <strong>competitividad</strong>, permite cobrar <strong>más precio y margen</strong> y aumenta la <strong>satisfacción</strong> del cliente. En una EBT el valor agregado viene de la <strong>innovación continua</strong>, de resolver <strong>problemas complejos</strong>, de la <strong>propiedad intelectual</strong> (patentes que se pueden licenciar) y de integrarse a <strong>ecosistemas</strong> tecnológicos.</p>
+<p><strong>Ecosistema de innovación:</strong> empresas, universidades, gobierno, inversores, incubadoras y aceleradoras interactuando. En el Triángulo de Sábato <strong>el valor está en las interacciones</strong>, no en cada vértice: una universidad que investiga sin conectarse con empresas no genera impacto económico.</p>
+<div class="tablewrap"><table>
+<tr><th></th><th>Incubadora</th><th>Aceleradora</th></tr>
+<tr><td>Etapa</td><td>Temprana: validar la idea, armar el MVP</td><td>Crecimiento: escalar</td></tr>
+<tr><td>Duración</td><td>Larga, puede durar años</td><td><strong>3 a 6 meses</strong>, intensivo</td></tr>
+<tr><td>Financiamiento</td><td>Generalmente no da plata directa</td><td>Capital semilla o acceso a inversores, <strong>a cambio de acciones</strong></td></tr>
+<tr><td>Networking</td><td>Mentores y recursos básicos</td><td>Inversores y mentores de alto nivel</td></tr>
+<tr><td>Espacio físico</td><td>Da oficinas y recursos compartidos</td><td>Suele no darlo</td></tr>
+</table></div>
+<p>Una <strong>aceleradora</strong> es una entidad privada (generalmente un fondo) que invierte a cambio de participación, entrena con expertos y mentorías, fija un plan con hitos tecnológicos y ayuda a atraer otras inversiones (ángeles, fondos).</p>
+<p><strong>TRL</strong> (<em>Technology Readiness Level</em>): escala del <strong>1 al 9</strong> que mide la madurez de una tecnología, desde la idea hasta el producto desplegado en el mercado. La creó la NASA en los 70 y hoy la usan agencias, aceleradoras e inversores.</p>
+<p>En la UBA: el primer <strong>Reglamento de creación y promoción de EBT</strong> y el programa <strong>Hecho en UBA</strong>.</p>`,
       },
       {
         title: 'EBTs en LATAM y debilidades del ecosistema',

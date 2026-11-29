@@ -100,6 +100,30 @@ export const REPASO: Section[] = [
 <tr><td>Valor de una acción (Gordon)</td><td><span class="formula">P<sub>0</sub> = D<sub>1</sub> / (r − g)</span></td></tr>
 </table></div>`,
       },
+      {
+        title: 'Derecho: lo que hay que memorizar',
+        html: `
+<div class="tablewrap"><table>
+<tr><th>Tema</th><th>Dato</th></tr>
+<tr><td>Forma de gobierno (art. 1 CN)</td><td>Representativa (el pueblo delega) · republicana (división horizontal de poderes) · federal (división vertical)</td></tr>
+<tr><td>Jerarquía</td><td>CN + tratados del art. 75 inc. 22 &gt; leyes nacionales &gt; leyes provinciales &gt; otras normas</td></tr>
+<tr><td>Fuentes formales</td><td>Ley, usos y costumbres, fallos plenarios (la doctrina es material)</td></tr>
+<tr><td>Hecho / acto jurídico</td><td>Art. 257 / art. 259: acto jurídico = voluntario + lícito + fin jurídico inmediato</td></tr>
+<tr><td>Involuntario</td><td>Privado de razón · ilícito de menor de 10 · lícito de menor de 13</td></tr>
+<tr><td>Elementos del acto</td><td>Sujeto, objeto, forma, causa</td></tr>
+<tr><td>Elementos del contrato</td><td>Consentimiento, causa, objeto, forma, capacidad</td></tr>
+<tr><td>Contrato</td><td>Art. 957 · efecto relativo art. 1021 · vinculante art. 959 · jueces art. 960</td></tr>
+<tr><td>SRL</td><td>Cuotas · máximo 50 socios · gerentes</td></tr>
+<tr><td>SA</td><td>Acciones · capital mínimo $100.000 (LGS) · directorio hasta 3 años · puede cotizar</td></tr>
+<tr><td>SAS</td><td>Ley 27.349 · digital, CUIT en 24 h · capital 2 SMVM · no financiera ni concesiones</td></tr>
+<tr><td>Remuneraciones</td><td>Socio → dividendo · director → honorario · empleado → sueldo</td></tr>
+<tr><td>Ley 27.506</td><td>Personas jurídicas · 70% de facturación promovida · 2 de 3 requisitos</td></tr>
+<tr><td>Capacitación / I+D / exportaciones</td><td>Micro 1% / 1% / 4% · PyME 2% / 2% / 10% · Grande 5% / 3% / 13%</td></tr>
+<tr><td>Reducción de Ganancias</td><td>Micro 60% · PyME 40% · Grande 20%</td></tr>
+<tr><td>Bono de crédito fiscal</td><td>Hasta 70% de las contribuciones patronales (80% con incentivo) · intransferible · 24 + 12 meses</td></tr>
+<tr><td>Permanencia</td><td>Revalidación cada 2 años · controles anuales · auditorías · suspensión de 3 meses a 1 año</td></tr>
+</table></div>`,
+      },
     ],
   },
 
@@ -247,6 +271,143 @@ export const REPASO: Section[] = [
 <li><strong>Tasa real ≠ tasa nominal − inflación</strong> en general: la relación correcta es multiplicativa.</li>
 <li><strong>Ganancia en pesos ≠ ganancia en dólares:</strong> siempre hay que mirar la variación del tipo de cambio.</li>
 </ol>`,
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  {
+    slug: 'parciales',
+    title: 'Parciales reales resueltos',
+    short: 'Parciales reales',
+    icon: '📄',
+    color: '#79c0ff',
+    tag: 'Repaso',
+    tagline: 'Los parciales que circulan entre alumnos, pregunta por pregunta, con la respuesta escondida y por qué.',
+    topics: [
+      {
+        title: '1° parcial · 06/05/2026 · Tema A (Economía, contabilidad y finanzas)',
+        html: `
+<p>Examen <strong>de desarrollo</strong>: 10 preguntas, 90 minutos. Pensá cada respuesta antes de abrirla.</p>
+<details><summary>1 · (3 pts) Defina Balance y Cuadro de Resultados y cómo se relacionan ambos documentos.</summary>
+<p>El <strong>Balance</strong> (estado de situación patrimonial) es una <strong>foto</strong> a una fecha: lo que la empresa tiene (activo), lo que debe (pasivo) y lo que es de los dueños (PN = A − P).</p>
+<p>El <strong>Cuadro de Resultados</strong> es una <strong>película</strong> de un período: ingresos menos egresos, en cascada, hasta el resultado del ejercicio.</p>
+<p><strong>Relación:</strong> el resultado del ejercicio que da el Cuadro de Resultados entra al Balance como una línea del <strong>Patrimonio Neto</strong> (utilidades del ejercicio). Es el puente entre los dos: una ganancia hace crecer el PN.</p></details>
+<details><summary>2 · (2 pts) Defina qué es el ROI y cómo se calcula.</summary>
+<p>El <strong>ROI</strong> (retorno sobre la inversión) mide cuánto se gana por cada peso invertido:</p>
+<span class="formula">ROI = Ganancia neta / Inversión total × 100</span>
+<p>Ejemplo de la clase: (25.000 − 15.000) / 15.000 = <strong>66,67%</strong>.</p></details>
+<details><summary>3 · (2 pts) Tres bancos le prestan $2.000.000 a 3 meses: Banco 1 TNA 12% con capitalización mensual, Banco 2 TEM 1,1%, Banco 3 TEA 13%. ¿Cuál elige?</summary>
+<p>Hay que llevar todo a la <strong>misma tasa efectiva</strong>. En mensual:</p>
+<div class="tablewrap"><table class="num">
+<tr><th>Banco</th><th>Cuenta</th><th>TEM</th><th>TEA</th></tr>
+<tr><td>1</td><td>12% / 12</td><td>1,000%</td><td>12,68%</td></tr>
+<tr><td>2</td><td>dato</td><td>1,100%</td><td>14,03%</td></tr>
+<tr><td>3</td><td>(1,13)<sup>1/12</sup> − 1</td><td>1,024%</td><td>13,00%</td></tr>
+</table></div>
+<p>Elijo el <strong>Banco 1</strong>: es el más barato. La trampa es comparar 12% contra 13% contra 1,1% sin convertir: la TNA se divide (es nominal), pero la TEA se pasa a mensual con potencia.</p></details>
+<details><summary>4 · (4 pts) Para el banco elegido, calcule las 3 cuotas, amortizaciones e intereses por sistema francés y por sistema alemán.</summary>
+<p><strong>Francés</strong> (i = 1% mensual, n = 3): F = [1 − 1,01<sup>−3</sup>] / 0,01 = 2,9410 → cuota = 2.000.000 / 2,9410 = <strong>$680.044,22</strong>.</p>
+<div class="tablewrap"><table class="num">
+<tr><th>Mes</th><th>Cuota</th><th>Interés</th><th>Amortización</th><th>Saldo</th></tr>
+<tr><td>1</td><td>680.044,22</td><td>20.000,00</td><td>660.044,22</td><td>1.339.955,78</td></tr>
+<tr><td>2</td><td>680.044,22</td><td>13.399,56</td><td>666.644,67</td><td>673.311,11</td></tr>
+<tr><td>3</td><td>680.044,22</td><td>6.733,11</td><td>673.311,11</td><td>0,00</td></tr>
+</table></div>
+<p><strong>Alemán</strong>: amortización fija = 2.000.000 / 3 = $666.666,67; el interés se calcula sobre el saldo.</p>
+<div class="tablewrap"><table class="num">
+<tr><th>Mes</th><th>Cuota</th><th>Interés</th><th>Amortización</th><th>Saldo</th></tr>
+<tr><td>1</td><td>686.666,67</td><td>20.000,00</td><td>666.666,67</td><td>1.333.333,33</td></tr>
+<tr><td>2</td><td>680.000,00</td><td>13.333,33</td><td>666.666,67</td><td>666.666,67</td></tr>
+<tr><td>3</td><td>673.333,33</td><td>6.666,67</td><td>666.666,67</td><td>0,00</td></tr>
+</table></div>
+<p>Podés comprobarlo en el <a href="/s/prestamos#t2">simulador de préstamos</a> con $2.000.000, 1% y 3 cuotas.</p></details>
+<details><summary>5 · (1 pt) Defina conceptualmente a la tasa de interés.</summary>
+<p>Es el <strong>costo del dinero</strong> en un período: el precio que se paga por usar dinero ajeno, o lo que se resigna por no ponerlo a rendir (costo de oportunidad). También mide el <strong>riesgo</strong>: a mayor riesgo, mayor tasa.</p></details>
+<details><summary>6 · (1 pt) Según Carlos Maslatón, ¿cuáles son los 4 activos financieros en los que hay que enfocarse?</summary>
+<p><em>No está en ninguna slide de las carpetas: se habrá dicho en clase. Completalo con tus apuntes o preguntalo en el Slack de la materia.</em></p></details>
+<details><summary>7 · (2 pts) Cuadro comparativo entre bonos y acciones para el Directorio de EBT I SA.</summary>
+<div class="tablewrap"><table>
+<tr><th></th><th>Bonos</th><th>Acciones</th></tr>
+<tr><td>Renta</td><td><strong>Fija</strong>: la promesa de pagos se conoce de antemano</td><td><strong>Variable</strong>: depende del desempeño de la empresa y de cuánto reparta</td></tr>
+<tr><td>Qué es para el emisor</td><td>Deuda</td><td>Participación en el capital</td></tr>
+<tr><td>Qué cobra el tenedor</td><td>Cupones y el valor nominal al vencimiento</td><td>Dividendos y la eventual suba del precio</td></tr>
+<tr><td>Derechos políticos</td><td>No vota</td><td>Vota en la asamblea de accionistas</td></tr>
+<tr><td>Cómo se valúa</td><td>Valor presente de cupones + VN, a la going rate</td><td>Gordon (P<sub>0</sub> = D<sub>1</sub> / (r − g)) o PER comparable × UPA</td></tr>
+<tr><td>Riesgo principal</td><td>Suba de tasas (más cuanto más larga la duration) y default</td><td>Resultados de la empresa y expectativas del mercado</td></tr>
+</table></div></details>
+<details><summary>8 · (1 pt) EBT I SA quiere comercializar bienes de consumo. Según la microeconomía, ¿qué tipo de bienes recomienda? Justifique.</summary>
+<p>Es una pregunta abierta: lo que se evalúa es la justificación con <strong>elasticidades</strong>. Un argumento sólido:</p>
+<ul>
+<li>Bienes de demanda <strong>inelástica</strong> (necesarios, con pocos sustitutos): una suba de precio <strong>aumenta la facturación</strong>, porque la cantidad cae proporcionalmente menos.</li>
+<li>Bienes <strong>normales o de lujo</strong> si se espera que el ingreso crezca (Ey &gt; 0); evitar los <strong>inferiores</strong> (Ey &lt; 0), que se venden menos cuando la gente gana más.</li>
+</ul></details>
+<details><summary>9 · (2 pts) ¿Qué es la cadena de valor de una organización y por qué es tan importante?</summary>
+<p>Es el concepto de <strong>Porter</strong> (1985): el conjunto de actividades que la empresa realiza para <strong>crear, producir y entregar</strong> su producto. Se divide en actividades <strong>primarias</strong> (insumos, operaciones, logística, ventas y marketing, servicio) y <strong>de apoyo</strong> (I+D, RR.HH., finanzas, infraestructura).</p>
+<p>Es importante porque muestra <strong>dónde se generan los costos y el valor</strong>: permite detectar mejoras y elegir una ventaja competitiva (liderazgo en costos, diferenciación o enfoque).</p></details>
+<details><summary>10 · (2 pts) ¿Cómo está compuesta la cuenta corriente de un país? Si es negativa, ¿qué puede hacer un gobierno en el corto plazo?</summary>
+<span class="formula">CC = RF + X − M</span>
+<p>La balanza comercial (exportaciones menos importaciones) más la remuneración neta de factores con el exterior (intereses, dividendos, utilidades).</p>
+<p>Si es <strong>negativa</strong> salen más divisas de las que entran. En el corto plazo se compensa <strong>tomando deuda</strong> o con inversión que entra (cuenta capital y financiera positiva) o <strong>usando reservas</strong> (ΔR &lt; 0). Es insostenible a largo plazo.</p></details>`,
+      },
+      {
+        title: '2° parcial · 25/06/2025 · Tema A (Derecho)',
+        html: `
+<p>Opción múltiple de elección única: 20 preguntas, 60 minutos. Estas mismas preguntas están en el <a href="/s/quiz">quiz</a> (filtros de Derecho).</p>
+<details><summary>1 · La forma republicana de gobierno…</summary><p><strong>Establece la división de poderes horizontal: la soberanía y el ejercicio del poder residen en el pueblo.</strong> "Las autoridades electas representan al pueblo" es la forma representativa; "las provincias ceden poder al Estado nacional" es la federal.</p></details>
+<details><summary>2 · ¿Cuál NO es una fuente formal del derecho? (doctrina, ley, usos y costumbres, fallos plenarios)</summary><p><strong>La doctrina</strong>: es una fuente material.</p></details>
+<details><summary>3 · ¿Cuál es correcta? (hecho requiere acto · actos jurídicos ilícitos · hecho involuntario = natural · todo acto jurídico es lícito y voluntario)</summary><p><strong>Todo acto jurídico es lícito y voluntario</strong> (art. 259). Las otras invierten la relación o mezclan categorías.</p></details>
+<details><summary>4 · La manifestación de la voluntad puede exteriorizarse… (oralmente, por escrito, signos inequívocos, hecho material)</summary><p><strong>Todas son correctas</strong> (art. 262).</p></details>
+<details><summary>5 · ¿Qué representa mejor la autonomía de la voluntad en los contratos?</summary><p><strong>Las partes pueden crear sus propias reglas contractuales, siempre que no violen normas imperativas.</strong></p></details>
+<details><summary>6 · ¿Qué relación hay entre el efecto relativo de los contratos y los terceros?</summary><p><strong>Los contratos solo obligan a las partes, salvo excepciones legales</strong> (art. 1021).</p></details>
+<details><summary>7 · ¿Qué tienen en común SRL, SA y SAS?</summary><p><strong>La limitación de la responsabilidad de los socios.</strong></p></details>
+<details><summary>8 · En una SA, ¿quién representa legalmente a la sociedad?</summary><p><strong>El presidente del directorio.</strong></p></details>
+<details><summary>9 · ¿Qué función cumple la Asamblea en una SA?</summary><p><strong>Es el órgano de gobierno que toma decisiones estratégicas de manera no continua.</strong> El día a día y la administración permanente son del directorio.</p></details>
+<details><summary>10 · ¿Función principal del principio protectorio en el Derecho Laboral?</summary><p><strong>Compensar la desigualdad estructural entre empleador y trabajador.</strong></p></details>
+<details><summary>11 · ¿Qué pasa si se dan las tres dependencias (económica, técnica y jurídica)?</summary><p><strong>Hay un vínculo de subordinación y se aplica la normativa laboral.</strong></p></details>
+<details><summary>12 · ¿Por qué el empleador tiene derecho a controlar la actividad del trabajador?</summary><p><strong>Porque el poder de dirección implica orientar y supervisar las tareas sin afectar la dignidad del trabajador.</strong></p></details>
+<details><summary>13 · ¿En qué se basa el derecho del empleador sobre inventos del trabajador?</summary><p><strong>En el tipo de invención (de servicio, ocasional o personal) y su relación con el objeto del contrato.</strong></p></details>
+<details><summary>14 · Si hay dos normas laborales aplicables, ¿cuál se aplica?</summary><p><strong>La más favorable al trabajador.</strong></p></details>
+<details><summary>15 · ¿Fundamento del sistema UOCRA (fondo de cese en lugar de indemnización)?</summary><p><strong>La naturaleza temporal y discontinua de las obras no genera expectativa de estabilidad.</strong></p></details>
+<details><summary>16 · ¿Puede un monotributista acceder al régimen de Economía del Conocimiento?</summary><p><strong>No</strong>: el art. 4 habla de personas jurídicas.</p></details>
+<details><summary>17 · Para la existencia y vigencia de un régimen de promoción con incentivos fiscales…</summary><p><strong>El Congreso aprueba una ley, el Ejecutivo la reglamenta por decreto y la autoridad de aplicación fija las condiciones por resolución.</strong> Un DNU o una resolución de AFIP no alcanzan.</p></details>
+<details><summary>18 · ¿Qué hay que acreditar en la revalidación bianual del Registro de Economía del Conocimiento?</summary><p><strong>Todas las anteriores</strong>: estar al día, mantener o aumentar la nómina, seguir cumpliendo las actividades y haber incrementado los requisitos adicionales.</p></details>
+<details><summary>19 · Más allá de la revalidación bianual, ¿qué le exige el régimen a las empresas?</summary><p><strong>Controles anuales y auditorías (B y C).</strong> No exige empezar a exportar.</p></details>
+<details><summary>20 · ¿Qué relación hay entre el capital social y los derechos de los socios?</summary><p><strong>Los derechos (voto, dividendos) están vinculados a su participación en el capital social.</strong></p></details>`,
+      },
+      {
+        title: 'Recuperatorio · 01/07/2024 · Tema A (Derecho)',
+        html: `
+<p>Opción múltiple: 20 preguntas, 60 minutos. Acá van las que <strong>no se repiten</strong> en el parcial de 2025.</p>
+<details><summary>¿Qué significa que Argentina se organiza de forma republicana? (división territorial · división de poderes · el pueblo gobierna a través de representantes)</summary><p><strong>Que hay división de poderes.</strong> La división territorial es federal; gobernar a través de representantes es la forma representativa.</p></details>
+<details><summary>¿Cuál es la jerarquía de normas en Argentina?</summary><p><strong>Constitución y tratados con rango constitucional &gt; leyes nacionales &gt; leyes provinciales &gt; otras normas.</strong></p></details>
+<details><summary>¿Cómo se llama el acto jurídico por el que dos o más partes consienten crear, regular, modificar, transferir o extinguir relaciones jurídicas patrimoniales?</summary><p><strong>Contrato</strong> (art. 957).</p></details>
+<details><summary>Consentimiento, causa y objeto son… (partes · elementos · sinónimos · ninguna)</summary><p><strong>Elementos de un contrato.</strong></p></details>
+<details><summary>En una SA, una misma persona…</summary><p><strong>Puede ser director, socio y empleado.</strong> Son los tres sombreros del founder.</p></details>
+<details><summary>La irrenunciabilidad prohíbe…</summary><p>La opción que menciona convenciones que "supriman, reduzcan <strong>o mejoren</strong>" los derechos <strong>está mal</strong>: mejorarlos se puede. Queda la que habla de las <strong>presunciones en contra del trabajador</strong>, que la ley tampoco admite.</p></details>
+<details><summary>En un contrato paritario…</summary><p><strong>Las partes se ponen de acuerdo de igual a igual.</strong> Las cláusulas predispuestas son de los contratos de adhesión.</p></details>
+<details><summary>Un contrato de consumo, según la clasificación por su relación…</summary><p><strong>Es tal si una de las partes usa el bien o servicio para consumo suyo, de su familia o grupo social</strong> (Ley de Defensa del Consumidor).</p></details>
+<details><summary>¿Qué significa que un contrato es ley entre las partes?</summary><p><strong>Que las partes se obligan a cumplirlo.</strong> No está por encima de las leyes, y los jueces sí pueden intervenir en casos que autoriza la ley o que afectan el orden público.</p></details>
+<details><summary>¿Cómo se crea un régimen de promoción de un sector productivo? (decreto · ley · resolución)</summary><p><strong>Mediante una ley.</strong></p></details>
+<details><summary>¿Cuál NO es un hecho jurídico? (donación de un departamento · incendio de un galpón asegurado · pandemia · viaje en auto a Bahía Blanca)</summary><p><strong>Salir de viaje en auto.</strong> No crea, modifica ni extingue ninguna relación jurídica. Los otros sí, aunque el incendio y la pandemia sean hechos de la naturaleza.</p></details>
+<details><summary>Del ejemplo anterior, ¿cuáles son actos jurídicos?</summary><p><strong>Solo la donación aceptada.</strong> El incendio y la pandemia son hechos de la naturaleza, no actos.</p></details>
+<details><summary>La EBT manda una carta oferta con aceptación tácita si el cliente no responde en 10 días. ¿Es válido? (V/F)</summary><p><strong>Falso.</strong> El silencio no es manifestación de voluntad salvo que haya un deber de expedirse (art. 263), y el cliente no lo tiene.</p></details>
+<details><summary>El art. 14 bis protege contra el despido arbitrario, es decir…</summary><p><strong>Si se despide sin causa, hay que indemnizar al trabajador.</strong> No prohíbe despedir.</p></details>
+<details><summary>El dividendo es el derecho principal que persiguen… (socios · síndicos · directores)</summary><p><strong>Los socios.</strong></p></details>
+<details><summary>El honorario es la remuneración de… (socios · empleados · directores)</summary><p><strong>Los directores.</strong></p></details>`,
+      },
+      {
+        title: '2° parcial · 29/06/2026 (Derecho, fotos parciales)',
+        html: `
+<p>De este parcial circulan solo algunas fotos. Las preguntas que se ven:</p>
+<details><summary>7 · Si hablamos de la causa del acto jurídico, nos referimos a…</summary><p><strong>La finalidad perseguida por las partes al llevar a cabo el acto.</strong> "El medio por el que se manifiesta la voluntad" es la forma; "la cosa sobre la que recae" es el objeto.</p></details>
+<details><summary>8 · La autonomía de la voluntad implica que…</summary><p><strong>Las partes pueden crear sus propias normas para autorregularse.</strong></p></details>
+<details><summary>9 · ¿Cuál es un límite a la autonomía de la voluntad?</summary><p><strong>El orden público.</strong></p></details>
+<details><summary>13 · A diferencia de las personas humanas, la sociedad tiene derechos…</summary><p><strong>Porque la ley le confiere personalidad.</strong> Las personas humanas los tienen por su sola razón de existir.</p></details>
+<details><summary>14 · La existencia de la persona jurídica privada comienza, como regla, desde…</summary><p><strong>Su constitución</strong> (art. 142).</p></details>
+<details><summary>19 · Revalidación bianual del Registro de Economía del Conocimiento: ¿qué exige la ley?</summary><p><strong>Todas las anteriores.</strong></p></details>
+<details><summary>20 · Más allá de la revalidación, ¿qué le exige el régimen a las empresas?</summary><p><strong>B y C</strong>: controles anuales y auditorías.</p></details>
+<span class="tip">Conclusión: <strong>los parciales de Derecho repiten preguntas</strong> de un año a otro. Las de Economía del Conocimiento (revalidación, controles, monotributista) aparecen en los tres.</span>`,
       },
     ],
   },
