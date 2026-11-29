@@ -14,6 +14,8 @@ export const CONTABILIDAD: Section[] = [
       {
         title: 'Qué es la contabilidad',
         html: `
+<p>La contabilidad es el sistema que convierte todo lo que pasa en una empresa (compras, ventas, sueldos, préstamos) en <strong>información ordenada</strong> para tomar decisiones. Su origen moderno se atribuye a Luca Pacioli, un fraile italiano que en 1494 describió el método de la partida doble que se sigue usando hoy.</p>
+<p>Su objeto es el <strong>patrimonio</strong> del ente: todo lo que tiene (bienes y derechos) y todo lo que debe (obligaciones), lo bueno y lo malo. Y no mira solo el pasado: sirve para comparar ejercicios anteriores, para saber cómo está la empresa hoy y para proyectar cómo va a estar.</p>
 <p><em>Gancho de la clase: <strong>Luca Pacioli, Venecia 1494</strong>, "Summa de Arithmetica": la primera descripción escrita de la <strong>partida doble</strong>. No la inventó, la usaban los mercaderes venecianos. Es el mismo método que usa hoy cualquier ERP.</em></p>
 <p><strong>Contabilidad:</strong> disciplina <strong>técnica</strong> (un conjunto de reglas acordadas) que produce <strong>informes sobre el patrimonio de un ente y su evolución</strong>, para <strong>tomar decisiones</strong>.</p>
 <ul>
@@ -34,11 +36,14 @@ export const CONTABILIDAD: Section[] = [
 <li><strong>Derechos:</strong> lo que le deben (facturas por cobrar).</li>
 <li><strong>Obligaciones:</strong> lo que debe (préstamos, sueldos devengados, impuestos).</li>
 </ul>
-<p><strong>Usuarios:</strong> internos (socios, dirección, equipo de producto, directorio) y externos: el banco (¿cobra el préstamo?), el inversor (¿crece el valor?), ARCA (¿se pagó lo que corresponde?) y el comprador (¿cuánto vale?). Toda <strong>due diligence</strong> empieza por los estados contables de los 3 últimos ejercicios.</p>`,
+<p><strong>Usuarios:</strong> internos (socios, dirección, equipo de producto, directorio) y externos: el banco (¿cobra el préstamo?), el inversor (¿crece el valor?), ARCA (¿se pagó lo que corresponde?) y el comprador (¿cuánto vale?). Toda <strong>due diligence</strong> empieza por los estados contables de los 3 últimos ejercicios.</p>
+<p>Un <strong>hecho económico</strong> es cualquier hecho que modifica el patrimonio del ente: una venta, una compra, un pago de sueldos. Para registrarlo tiene que estar <strong>documentado</strong> (una factura, una nota de crédito o de débito): una promesa de palabra no modifica el patrimonio, es apenas la expectativa de un hecho futuro.</p>
+<span class="tip">En los parciales: "la contabilidad refleja <strong>hechos económicos pasados, presentes y proyectados a futuro</strong> por el ente" (respuesta corregida por la cátedra). Y un hecho económico es "un hecho que <strong>modifica el patrimonio del ente</strong>".</span>`,
       },
       {
         title: 'Los estados contables y la ecuación patrimonial',
         html: `
+<p>Los estados contables son los informes que resumen el patrimonio y su evolución. Los dos principales son el <strong>Balance</strong> y el <strong>Cuadro de Resultados</strong>, y se entienden mejor con una metáfora: el Balance es una <strong>foto</strong> de la empresa en un día (qué tiene y qué debe al 31 de diciembre), y el Cuadro de Resultados es una <strong>película</strong> de un período (cuánto ganó o perdió durante el año).</p>
 <div class="tablewrap"><table>
 <tr><th>Balance (Estado de situación patrimonial)</th><th>Cuadro de Resultados (P&amp;L)</th></tr>
 <tr><td>¿Qué tengo y qué debo <strong>hoy</strong>?</td><td>¿Cómo me fue <strong>en el período</strong>?</td></tr>
@@ -54,11 +59,14 @@ export const CONTABILIDAD: Section[] = [
 <li><strong>Derecha:</strong> ¿quién lo financió? El <strong>Pasivo</strong> son terceros (bancos, proveedores, Estado, empleados); el <strong>PN</strong> son los socios (capital aportado más ganancias retenidas).</li>
 <li>Una ronda de inversión no cambia el activo por sí sola: cambia <strong>quién lo financia</strong>.</li>
 </ul>
-<span class="warn"><strong>Deferred revenues</strong> (ingresos diferidos): plata cobrada por un servicio todavía no prestado. Es <strong>pasivo</strong> (una deuda), no un ingreso.</span>`,
+<span class="warn"><strong>Deferred revenues</strong> (ingresos diferidos): plata cobrada por un servicio todavía no prestado. Es <strong>pasivo</strong> (una deuda), no un ingreso.</span>
+<p>El Balance responde dos preguntas a la vez: del lado del <strong>activo</strong>, en qué invirtió la empresa (caja, créditos, stock, máquinas); del lado del <strong>pasivo y el patrimonio neto</strong>, cómo financió esas inversiones (con deuda de terceros o con plata de los dueños). Por eso los dos lados siempre suman lo mismo.</p>
+<p>El pasivo son obligaciones con <strong>terceros</strong> (proveedores, bancos, el fisco, los empleados), que quieren cobrar. El patrimonio neto es lo que la empresa "le debe" a sus <strong>dueños</strong>, que no quieren que se les pague sino que la empresa crezca. Por eso en un parcial la cátedra tomó como correcta la definición "el patrimonio neto son las deudas con los socios".</p>`,
       },
       {
         title: 'El resultado en cascada',
         html: `
+<p>El Cuadro de Resultados (también llamado <em>P&amp;L</em>, <em>profit and loss</em>) no muestra solo si se ganó o se perdió: muestra <strong>dónde</strong>. Por eso se arma en cascada, restando de a un tipo de egreso por vez, y cada escalón tiene un nombre y una lectura propia.</p>
 <div class="tablewrap"><table>
 <tr><th>Subtotal</th><th>Cálculo</th><th>Pregunta que responde</th></tr>
 <tr><td>Ventas</td><td>Todo lo facturado</td><td></td></tr>
@@ -68,11 +76,22 @@ export const CONTABILIDAD: Section[] = [
 <tr><td>Utilidad neta operativa</td><td>± intereses (resultado financiero)</td><td>¿Cómo está financiada?</td></tr>
 <tr><td>Utilidad neta</td><td>− impuesto a las ganancias</td><td>Lo que queda para los socios</td></tr>
 </table></div>
-<span class="tip">Si el margen bruto es malo, recortar gastos no lo arregla. En SaaS, un margen bruto menor al 70% indica que algo está roto.</span>`,
+<span class="tip">Si el margen bruto es malo, recortar gastos no lo arregla. En SaaS, un margen bruto menor al 70% indica que algo está roto.</span>
+<ul>
+<li>La <strong>cuenta más importante es Ventas</strong>: sin ventas no hay negocio.</li>
+<li>Si la <strong>utilidad bruta</strong> (ventas menos costo de ventas) da negativa, la actividad principal pierde plata: vender más solo agranda la pérdida.</li>
+<li>La <strong>utilidad de explotación</strong> dice si el negocio en sí es redituable, antes de mirar cómo se financia.</li>
+<li>Los <strong>ingresos y gastos secundarios</strong> son lo que no hace al negocio principal, como vender la camioneta de la empresa.</li>
+<li>El <strong>ajuste de ejercicios anteriores</strong> corrige errores de años previos.</li>
+<li>El <strong>impuesto a las ganancias</strong> se paga sobre la ganancia: si el resultado antes de impuestos es cero o negativo, no hay impuesto.</li>
+</ul>
+<p>El sueldo del vendedor suele ir al costo de ventas, mientras que el del líder de ventas va a gastos de administración y ventas. El flete para entregar el producto también es costo de venta.</p>`,
       },
       {
         title: 'Aspecto económico vs financiero',
         html: `
+<p>Esta es la distinción que más se repite en la materia, porque explica por qué una empresa que gana plata puede quebrar. Lo <strong>económico</strong> mira si la empresa genera valor: si sus ingresos superan sus costos y su patrimonio crece. Lo <strong>financiero</strong> mira si tiene plata disponible para pagar lo que vence.</p>
+<p>Las dos cosas no van juntas porque los hechos económicos y los movimientos de dinero ocurren en momentos distintos. Si una empresa vende todo a 90 días, económicamente ya ganó (la venta está devengada) pero financieramente no cobró nada, y mientras tanto tiene que pagar sueldos.</p>
 <p>Es lo más importante de la clase.</p>
 <div class="tablewrap"><table>
 <tr><th>Económico</th><th>Financiero</th></tr>
@@ -87,6 +106,8 @@ export const CONTABILIDAD: Section[] = [
         title: 'Cuentas patrimoniales: Activo',
         widget: 'clasificar',
         html: `
+<p>El activo es todo lo que la empresa <strong>tiene</strong> (bienes) y todo lo que le <strong>deben</strong> o tiene derecho a recibir (derechos). Se ordena de lo más líquido a lo menos líquido: primero la plata, después lo que se va a convertir en plata pronto, y al final los bienes que la empresa usa durante años.</p>
+<p>La división principal es por plazo. El <strong>activo corriente</strong> es lo que se convierte en efectivo en menos de un año (caja, bancos, inversiones de corto plazo, créditos por ventas, stock). El <strong>no corriente</strong> es lo que tarda más o no se piensa vender (bienes de uso como computadoras y servidores, cargos diferidos).</p>
 <div class="tablewrap"><table>
 <tr><th>Familia</th><th>Tipo</th><th>Comportamiento</th></tr>
 <tr><td>Patrimoniales (permanentes: arrastran saldo de un ejercicio a otro)</td><td>Activo, Pasivo, Patrimonio Neto</td><td>Arman el <strong>Balance</strong></td></tr>
@@ -105,11 +126,15 @@ export const CONTABILIDAD: Section[] = [
 <li>Asiento mensual: <strong>Debe</strong> "Amortización de bienes de uso" (egreso) / <strong>Haber</strong> "Amortizaciones acumuladas" (regularizadora del activo: resta).</li>
 <li>Ejemplo: computadoras de $500.000 a 3 años → <strong>$13.889 por mes</strong>.</li>
 <li><strong>Amortizar no saca plata de la caja.</strong> La vida útil es una <strong>estimación</strong>: estimarla mal cambia el resultado de los ejercicios siguientes.</li>
-</ul>`,
+</ul>
+<p>Las <strong>amortizaciones acumuladas</strong> son la única cuenta del activo que resta: reflejan cuánto valor contable perdieron los bienes de uso por el uso y el paso del tiempo. La amortización contable es lineal y la fija la ley (ARCA, ex AFIP): por ejemplo, los rodados se amortizan en 5 años y las propiedades en 20, y los terrenos no se amortizan. Un bien totalmente amortizado sigue en el balance mientras la empresa lo tenga, aunque valga cero.</p>
+<p>Un bien se registra por lo que <strong>costó</strong>, no por lo que vale hoy, e incluye todo lo necesario para ponerlo en funcionamiento (una máquina de USD 5.000 con USD 1.000 de instalación se registra por USD 6.000). Los intereses del préstamo que se tomó para comprarla no van al bien: son un costo financiero aparte.</p>`,
       },
       {
         title: 'Pasivo: deuda, provisión y previsión',
         html: `
+<p>El pasivo son las <strong>obligaciones con terceros</strong>: proveedores, bancos, empleados, el Estado. Se divide igual que el activo: <strong>corriente</strong> si vence en menos de un año y <strong>no corriente</strong> si vence después.</p>
+<p>La clave del tema es que no todas las obligaciones se conocen con la misma precisión. A veces se sabe exactamente cuánto y cuándo hay que pagar, y a veces solo se sabe que probablemente haya que pagar algo. La contabilidad igual tiene que reflejarlo, para no mostrar una empresa más sana de lo que está.</p>
 <p><strong>Pasivo:</strong> obligaciones con <strong>terceros</strong>, ordenadas por <strong>exigibilidad</strong>. "Terceros" <strong>excluye a los socios</strong>: lo que se les debe a ellos es PN.</p>
 <ul>
 <li><strong>Corriente</strong> (menos de 1 año) y <strong>no corriente</strong> (más de 1 año). La cuota que vence el año que viene <strong>es corriente hoy</strong>.</li>
@@ -121,11 +146,13 @@ export const CONTABILIDAD: Section[] = [
 <tr><td>¿Conozco la <strong>fecha</strong>?</td><td class="ok-c">Sí</td><td class="ok-c">Sí</td><td class="no-c">No</td></tr>
 <tr><td>Ejemplo</td><td>Cuota del préstamo</td><td>Factura de luz del mes, aguinaldo, vacaciones no gozadas</td><td>Juicio laboral en curso, garantías</td></tr>
 </table></div>
-<span class="tip">Si se puede estimar razonablemente, se contabiliza; si no, va como nota a los estados contables.</span>`,
+<span class="tip">Si se puede estimar razonablemente, se contabiliza; si no, va como nota a los estados contables.</span>
+<p>Ejemplos para fijarlo: la factura de luz que ya llegó es una <strong>deuda</strong> (se sabe el monto y la fecha). Si la factura se perdió pero se sabe que vence el 10, es una <strong>provisión</strong>: se registra un monto estimado. Un juicio laboral que tal vez se pierda, sin saber cuándo ni por cuánto, es una <strong>previsión</strong>. La previsión no mueve plata: se registra para planificar mejor.</p>`,
       },
       {
         title: 'Patrimonio Neto y cuentas transitorias',
         html: `
+<p>El patrimonio neto es lo que queda para los dueños si se restan las deudas a todo lo que la empresa tiene. Se forma con lo que los socios aportaron (el <strong>capital</strong>), con las ganancias que se decidió no repartir (las <strong>reservas</strong>) y con el resultado del período.</p>
 <p><strong>Patrimonio Neto:</strong> las obligaciones con los <strong>socios</strong>.</p>
 <ul>
 <li><strong>Capital:</strong> lo que aportaron los socios.</li>
@@ -146,7 +173,8 @@ export const CONTABILIDAD: Section[] = [
 <li><strong>Egresos:</strong> lo disminuyen (costo de ventas, sueldos, alquiler, impuestos).</li>
 <li><strong>De producción:</strong> acumulan costos de un proceso en curso (materia prima en proceso, mano de obra directa).</li>
 <li>Al <strong>cierre del ejercicio</strong> se saldan contra <strong>Utilidades</strong> y vuelven a cero: <span class="formula">Ingresos − Egresos = Utilidad neta del ejercicio → PN</span>.</li>
-</ul>`,
+</ul>
+<p>Las <strong>cuentas transitorias</strong> (ingresos y egresos) solo viven durante el ejercicio: al cierre se cancelan contra el resultado, que pasa al patrimonio neto como "Utilidades del ejercicio". Por eso se dice que la cuenta Utilidades es el <strong>puente</strong> entre el Cuadro de Resultados y el Balance, y que es la única cuenta transitoria que aparece en el Balance.</p>`,
       },
     ],
   },
@@ -164,6 +192,8 @@ export const CONTABILIDAD: Section[] = [
       {
         title: 'La partida doble',
         html: `
+<p>La partida doble parte de una idea simple: <strong>nada aparece ni desaparece de la nada</strong>. Si la empresa tiene más plata, es porque vendió algo, se endeudó o los socios aportaron. Si compró una computadora, algo tuvo que salir a cambio: plata, o una deuda con el proveedor. Por eso todo hecho económico se registra en al menos dos cuentas, por el mismo importe y en sentidos opuestos.</p>
+<p>Cada registro (asiento) tiene dos columnas. El <strong>Debe</strong> muestra el destino de los recursos (en qué se usó o qué se recibió) y el <strong>Haber</strong> su origen (de dónde salió). La suma del Debe siempre tiene que ser igual a la del Haber: si no, hay un error.</p>
 <p><strong>Principio:</strong> todo hecho económico se origina en otro <strong>de igual valor y naturaleza contraria</strong>.</p>
 <ul>
 <li>Intervienen <strong>al menos dos cuentas</strong> (pueden ser 3 o 4, nunca una).</li>
@@ -184,12 +214,14 @@ export const CONTABILIDAD: Section[] = [
 <tr><th>Fecha · Tipo · Cuenta</th><th>Debe</th><th>Haber</th></tr>
 <tr><td>15/09 · EGRESO · Sueldos de adm. y ventas</td><td>500.000</td><td></td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;PASIVO · Sueldos a pagar</td><td></td><td>500.000</td></tr>
-</table></div>`,
+</table></div>
+<span class="tip">Regla para no perderse: <strong>las pérdidas se debitan y las ganancias se acreditan</strong>. Un egreso (sueldos, alquiler) siempre va al Debe; un ingreso (ventas, intereses ganados) siempre va al Haber. Con eso y saber que el activo crece por el Debe, sale casi cualquier asiento.</span>`,
       },
       {
         title: 'La tabla: qué aumenta por el debe y qué por el haber',
         widget: 'debehaber',
         html: `
+<p>La tabla resume todos los casos posibles, pero conviene entender la lógica en lugar de memorizarla. El activo es lo que la empresa tiene, así que cuando aumenta se anota en el Debe (destino). El pasivo y el patrimonio neto son fuentes de financiamiento, así que cuando aumentan se anotan en el Haber (origen). Las cuentas de resultado siguen la misma lógica: los egresos consumen recursos (Debe) y los ingresos los generan (Haber).</p>
 <p>Es la tabla para memorizar:</p>
 <div class="tablewrap"><table>
 <tr><th>Tipo de cuenta</th><th>Aumenta por</th><th>Disminuye por</th><th>Saldo</th></tr>
@@ -206,6 +238,8 @@ export const CONTABILIDAD: Section[] = [
       {
         title: 'Devengamiento',
         html: `
+<p>El <strong>devengamiento</strong> es el momento en que ocurre el hecho económico: cuando se presta el servicio, se entrega la mercadería o se trabaja el mes. El <strong>cobro</strong> o el <strong>pago</strong> es el momento en que se mueve el dinero. La contabilidad registra los resultados cuando se devengan, no cuando se cobran o se pagan.</p>
+<p>Por eso una venta a 30 días es ingreso hoy, aunque la plata llegue el mes que viene, y el sueldo de noviembre es egreso de noviembre aunque se pague el 5 de diciembre. Es la misma diferencia que entre lo económico (devengado) y lo financiero (percibido).</p>
 <div class="tablewrap"><table>
 <tr><th>Devengamiento</th><th>Cobro / pago (percibido)</th></tr>
 <tr><td>Cuando se realiza la transacción (se presta el servicio o se entrega el bien)</td><td>Cuando la plata entra o sale</td></tr>
@@ -228,11 +262,13 @@ export const CONTABILIDAD: Section[] = [
 <ul>
 <li><strong>Una empresa rentable se puede quedar sin caja:</strong> si paga los costos antes de cobrar, financia al cliente con capital propio. <strong>Cuanto más rápido crece, más plata necesita.</strong></li>
 <li><strong>Ciclo de conversión de efectivo</strong> = <span class="formula">días de cobranza + días de stock − días de pago</span>. En SaaS con pago anual adelantado es <strong>negativo</strong>: el cliente financia a la empresa.</li>
-</ul>`,
+</ul>
+<span class="tip">Caso típico de parcial: en el libro diario, el 31/10 se registra "Gastos de administración" en el Debe contra "Sueldos a pagar" en el Haber: <strong>se devengaron los sueldos</strong>. El 5/11, "Sueldos a pagar" en el Debe contra "Cuenta corriente" en el Haber: <strong>se pagaron</strong>.</span>`,
       },
       {
         title: 'Los libros y el circuito contable',
         html: `
+<p>Para que todo esto no sea un caos, la contabilidad sigue un orden. Primero se define el <strong>plan de cuentas</strong>: la lista ordenada y numerada de todas las cuentas que va a usar la empresa. El <strong>manual de cuentas</strong> va un paso más allá y explica cada cuenta en detalle: qué se registra, cuándo y con qué variantes.</p>
 <ul>
 <li><strong>Plan de cuentas:</strong> listado ordenado y numerado de todas las cuentas. Es el "esquema de la base de datos".</li>
 <li><strong>Manual de cuentas:</strong> el plan más el detalle de qué se imputa en cada cuenta y con qué criterio. Es la "documentación del esquema".</li>
@@ -258,12 +294,14 @@ export const CONTABILIDAD: Section[] = [
 </table></div>
 <p><strong>Mayorizar:</strong> copiar cada línea del Diario a la cuenta que corresponde, en forma de "T" (debe a la izquierda, haber a la derecha). Un saldo imposible, como una caja negativa, delata un error.</p>
 <div class="flow"><span>Hecho económico</span><span>Asiento en el Diario</span><span>Mayorización</span><span>Saldo por cuenta</span><span>Estados contables</span><span>Análisis</span></div>
-<p>El Balance de cierre es el de apertura del período siguiente.</p>`,
+<p>El Balance de cierre es el de apertura del período siguiente.</p>
+<p>El <strong>libro diario</strong> registra los asientos en orden cronológico, día por día: sirve para controlar el día a día y es obligatorio. El <strong>libro mayor</strong> toma esos mismos asientos y los agrupa por cuenta, para ver cómo evoluciona el saldo de cada una (cuánta plata hay en el banco, cuánto se le debe a los proveedores) y detectar errores. A partir del mayor se arman el Balance y el Cuadro de Resultados.</p>`,
       },
       {
         title: 'IVA: la empresa lo recauda, no lo paga',
         widget: 'iva',
         html: `
+<p>El IVA es un impuesto que paga el <strong>consumidor final</strong>, pero que recaudan las empresas en cada etapa de la cadena. Cuando una empresa vende, cobra el IVA y se lo debe al Estado (débito fiscal). Cuando compra, paga IVA que después puede descontar (crédito fiscal). Lo que deposita es la diferencia: el IVA sobre el valor que ella agregó.</p>
 <div class="tablewrap"><table>
 <tr><th>Concepto (alícuota 21%)</th><th>Qué es</th><th>Dónde va</th></tr>
 <tr><td>IVA crédito fiscal (compras)</td><td>Derecho contra el Estado</td><td><strong>ACTIVO</strong></td></tr>
@@ -280,11 +318,13 @@ export const CONTABILIDAD: Section[] = [
 <li>Si C.F. &gt; D.F., hay <strong>saldo a favor</strong> (un activo que se usa en los meses siguientes).</li>
 <li>EBT I SA: D.F. $315.000 − C.F. ($31.500 + $105.000 + $42.000 + $21.000 = $199.500) = <strong>$115.500 a pagar</strong>.</li>
 </ul>
-<span class="ebt">Una EBT que <strong>exporta servicios</strong> acumula saldo a favor, porque la exportación no genera débito. Es plata inmovilizada en ARCA.</span>`,
+<span class="ebt">Una EBT que <strong>exporta servicios</strong> acumula saldo a favor, porque la exportación no genera débito. Es plata inmovilizada en ARCA.</span>
+<p>Por eso el IVA nunca es un ingreso ni un egreso de la empresa: el débito fiscal es un pasivo (plata del Estado que la empresa tiene en su poder) y el crédito fiscal es un activo (un derecho a descontar). Una consecuencia importante para las EBT que exportan: las exportaciones no pagan IVA, así que acumulan crédito fiscal que no pueden descontar contra ventas y tienen que recuperar con un trámite de devolución ante ARCA, que lleva tiempo.</p>`,
       },
       {
         title: 'Ganancias, Ingresos Brutos y Ley de Economía del Conocimiento',
         html: `
+<p>Además del IVA, una empresa enfrenta otros impuestos con lógicas distintas. El <strong>impuesto a las ganancias</strong> se paga sobre el resultado: si la empresa pierde, no paga. <strong>Ingresos Brutos</strong> es provincial y se paga sobre la facturación, gane o pierda la empresa, por eso pesa tanto en negocios de margen bajo.</p>
 <div class="tablewrap"><table>
 <tr><th>Impuesto a las Ganancias (nacional)</th><th>Ingresos Brutos (provincial)</th></tr>
 <tr><td>Grava el <strong>resultado</strong></td><td>Grava la <strong>facturación</strong></td></tr>
@@ -317,6 +357,8 @@ export const CONTABILIDAD: Section[] = [
       {
         title: 'El ejercicio integrador: EBT I SA',
         html: `
+<p>Este ejercicio junta todo lo visto en contabilidad: una empresa ficticia, EBT I SA, que durante un mes se constituye, compra equipos, contrata gente, vende, cobra, paga y se endeuda. Cada operación hay que registrarla con su asiento, pasarla al mayor y, al final, armar el Balance y el Cuadro de Resultados.</p>
+<p>La mejor forma de estudiarlo es hacerlo uno mismo antes de mirar la solución, y verificar en cada paso que el Balance siga cerrando (activo = pasivo + patrimonio neto). Si en algún paso no cierra, el error está en ese asiento.</p>
 <p><strong>Empresa de criptografía y seguridad informática, 4 socios.</strong></p>
 <ul>
 <li>01/09/2023: capital de <strong>$1.000.000</strong>. Préstamo bancario de <strong>$200.000 al 1% mensual en 10 cuotas</strong>: la cuota de capital es de $20.000 más el interés, y se paga el último día hábil. <strong>Solo el interés es resultado.</strong></li>
@@ -349,6 +391,7 @@ export const CONTABILIDAD: Section[] = [
         title: 'Solución paso a paso: Diario, Mayor y estados',
         widget: 'ledger',
         html: `
+<p>El simulador recorre los asientos uno por uno. En cada paso se ve qué cuentas se mueven, cómo cambian sus saldos en el mayor y cómo queda el Balance. Fijate en tres cosas: que cada asiento tenga el mismo total en el Debe y en el Haber, que las ventas y compras separen el IVA, y que los resultados se registren cuando se devengan, no cuando se cobran.</p>
 <p>El simulador de abajo registra los 14 asientos de a uno. Con cada asiento vas viendo cómo se mueven las cuentas del <strong>Mayor</strong>, el <strong>Cuadro de Resultados</strong> y el <strong>Balance</strong>, y que la ecuación patrimonial cierra en todos los pasos.</p>
 <p><strong>Las cuatro trampas del ejercicio:</strong></p>
 <ul>
@@ -361,6 +404,7 @@ export const CONTABILIDAD: Section[] = [
       {
         title: 'Los estados finales y cómo leerlos',
         html: `
+<p>Con los estados armados, el trabajo no termina: hay que <strong>leerlos</strong>. La pregunta de parcial suele ser "analice la situación económica y financiera de la empresa", y se responde en dos partes: qué dice el Cuadro de Resultados (si gana y cuánto) y qué dice el Balance (si puede pagar lo que debe y cómo se financia).</p>
 <div class="tablewrap"><table class="num">
 <tr><th>Cuadro de Resultados — septiembre 2023</th><th>$</th></tr>
 <tr><td>Ventas</td><td>1.500.000</td></tr>
@@ -390,12 +434,15 @@ export const CONTABILIDAD: Section[] = [
 <tr><td><strong>Total activo no corriente</strong></td><td><strong>500.000</strong></td><td><strong>Total PN</strong></td><td><strong>1.239.200</strong></td></tr>
 <tr class="tot"><td>TOTAL ACTIVO</td><td>1.684.700</td><td>TOTAL PASIVO + PN</td><td>1.684.700</td></tr>
 </table></div>
-<span class="tip">El PN pasó de $1.000.000 a <strong>$1.239.200</strong>: creció exactamente la utilidad. El activo cambió de forma (ahora hay equipos y un crédito). <strong>La caja bajó de $1.200.000 a $359.700 aunque la empresa ganó plata.</strong> Económico ≠ financiero.</span>`,
+<span class="tip">El PN pasó de $1.000.000 a <strong>$1.239.200</strong>: creció exactamente la utilidad. El activo cambió de forma (ahora hay equipos y un crédito). <strong>La caja bajó de $1.200.000 a $359.700 aunque la empresa ganó plata.</strong> Económico ≠ financiero.</span>
+<p>Algunas reglas que dio la cátedra para leer un balance: si más del <strong>20% del activo está en efectivo</strong>, esa plata no está generando nada; si hay muchos bienes <strong>muy amortizados</strong>, habría que renovar equipos; la <strong>deuda tiene que ser menor que el activo</strong>; y la cuenta de <strong>deudores (créditos por ventas) no tiene que crecer</strong> sin control, porque es plata vendida que no se cobra y que no paga intereses.</p>`,
       },
       {
         title: 'Análisis de estados contables: los ratios',
         widget: 'ratios',
         html: `
+<p>Los números sueltos de un balance dicen poco: tener $1.000.000 de deuda es mucho para un kiosco y nada para una multinacional. Los <strong>ratios</strong> resuelven eso comparando una cuenta con otra, y así permiten medir la salud de la empresa y compararla con otras o con ella misma en el tiempo.</p>
+<p>Se agrupan según la pregunta que responden: <strong>liquidez</strong> (¿puede pagar sus deudas de corto plazo?), <strong>endeudamiento</strong> (¿cuánto depende de plata de terceros?) y <strong>rentabilidad</strong> (¿cuánto gana en relación con lo que tiene o con lo que pusieron los dueños?).</p>
 <p>Un número solo no dice nada: hay que compararlo contra el sector o contra el propio pasado.</p>
 <p><strong>Liquidez — ¿puedo pagar lo que vence?</strong> (aspecto financiero)</p>
 <div class="tablewrap"><table>
@@ -453,17 +500,20 @@ export const CONTABILIDAD: Section[] = [
       {
         title: 'Lo que los estados contables no dicen',
         html: `
+<p>Los estados contables son la mejor fuente de información sobre una empresa, pero tienen límites. Registran lo que se puede medir en dinero y documentar, y lo valúan al costo histórico. Todo lo que no entra en esa definición queda afuera, aunque sea lo más valioso.</p>
 <ol>
 <li><strong>Es una foto de un día:</strong> se puede "acomodar" (<em>window dressing</em>: pagar el 2/1 en vez del 28/12).</li>
 <li><strong>Valores históricos:</strong> un inmueble de hace 20 años figura por lo que costó.</li>
 <li><strong>Faltan los intangibles propios:</strong> equipo, código, base de usuarios, marca. Es el activo principal de una EBT.</li>
 <li><strong>Hay criterio adentro:</strong> vida útil, previsiones, momento de reconocer los ingresos.</li>
 </ol>
-<span class="tip">La contabilidad es un <strong>punto de partida, no un veredicto</strong>.</span>`,
+<span class="tip">La contabilidad es un <strong>punto de partida, no un veredicto</strong>.</span>
+<p>En una EBT esto pesa mucho: el talento del equipo, la base de usuarios, la reputación o el conocimiento acumulado no aparecen en el balance, salvo que se compre otra empresa y se pague por ellos (eso es el <strong>fondo de comercio</strong> o <em>goodwill</em>: el valor de los beneficios extra que genera una empresa por su clientela, su organización o su prestigio). Por eso las empresas tecnológicas suelen cotizar muy por encima de su valor contable.</p>`,
       },
       {
         title: 'Normas, auditoría y ajuste por inflación',
         html: `
+<p>Para que los estados contables de distintas empresas se puedan comparar y sean confiables, se arman siguiendo <strong>normas</strong> comunes y los revisa un <strong>auditor</strong> independiente. El régimen impositivo cambia de un país a otro, pero el modelo de estados contables está estandarizado.</p>
 <ul>
 <li><strong>FACPCE</strong> (Federación Argentina de Consejos Profesionales de Ciencias Económicas): dicta las <strong>Resoluciones Técnicas (RT)</strong>. Los <strong>consejos provinciales</strong> adoptan cada RT en su jurisdicción.</li>
 <li><strong>RT 54:</strong> Norma Unificada Argentina de Contabilidad.</li>

@@ -21,6 +21,8 @@ export const DERECHO: Section[] = [
       {
         title: 'Qué es el Derecho y sus tradiciones',
         html: `
+<p>Para un ingeniero, el derecho puede parecer lejano, pero define las reglas de juego de cualquier empresa: qué se puede hacer, cómo se forma un contrato, quién responde si algo sale mal y qué beneficios da el Estado. Conocer las leyes importa porque influyen en las decisiones de una EBT y de las personas que la forman.</p>
+<p>El derecho no es igual en todo el mundo: cada sociedad lo construye según su historia. Por eso conviene saber en qué tradición está Argentina, porque eso explica, por ejemplo, por qué casi todo está escrito en códigos y leyes.</p>
 <p>El Derecho <strong>regula el funcionamiento de una comunidad determinada, en un tiempo y un espacio particular</strong>. Es producto del desarrollo histórico y geográfico de un pueblo. En concreto:</p>
 <ul>
 <li>Establece pautas de conducta y regula las interacciones entre individuos.</li>
@@ -39,6 +41,7 @@ export const DERECHO: Section[] = [
       {
         title: 'La Constitución: representativa, republicana y federal',
         html: `
+<p>La Constitución es la ley que está por encima de todas las demás: organiza el Estado, reparte el poder y fija los derechos y garantías de las personas. Cualquier norma que la contradiga es inválida. El artículo 1 define en tres palabras cómo se gobierna el país, y las tres son pregunta frecuente de parcial.</p>
 <p>La Constitución es la <strong>base de todo el ordenamiento jurídico</strong> del Estado. Es una rama del <strong>Derecho Público</strong>: establece obligaciones, derechos y garantías, y el orden jurídico-político del país.</p>
 <p><strong>Artículo 1°:</strong> "La Nación Argentina adopta para su gobierno la forma <strong>representativa republicana federal</strong>".</p>
 <div class="tablewrap"><table>
@@ -54,11 +57,13 @@ export const DERECHO: Section[] = [
 <tr><td>Legislativo</td><td>Discute y aprueba las políticas de Estado (<strong>leyes</strong>)</td><td>Colegiado y bicameral (Diputados y Senadores)</td></tr>
 <tr><td>Ejecutivo</td><td>Administra, <strong>reglamenta</strong> y aplica las políticas de Estado</td><td>Unipersonal (el Presidente)</td></tr>
 <tr><td>Judicial</td><td>Garantiza el cumplimiento de los derechos, las garantías y las políticas de Estado</td><td>Corte Suprema, tribunales federales, cámaras</td></tr>
-</table></div>`,
+</table></div>
+<p>La idea de fondo de los "pesos y contrapesos" es que ningún poder pueda imponerse solo: el Congreso hace las leyes, pero el Presidente puede vetarlas; el Presidente las aplica, pero los jueces pueden declarar que algo es inconstitucional; los jueces deciden, pero los nombra el Ejecutivo con acuerdo del Senado. Para una EBT esto importa porque un régimen de promoción, por ejemplo, necesita pasar por los tres poderes para existir y sostenerse.</p>`,
       },
       {
         title: 'Fuentes del derecho y jerarquía de normas',
         html: `
+<p>Las <strong>fuentes del derecho</strong> son de dónde sale una norma. Las <strong>formales</strong> obligan por sí mismas: la ley, los usos y costumbres cuando la ley los admite y los fallos plenarios de los tribunales. Las <strong>materiales</strong> no obligan pero orientan a quien interpreta: lo que escriben los juristas (doctrina), lo que resolvieron otros jueces (jurisprudencia), los principios generales y el derecho de otros países.</p>
 <div class="tablewrap"><table>
 <tr><th>Fuentes formales</th><th>Fuentes materiales</th></tr>
 <tr><td>
@@ -79,11 +84,13 @@ export const DERECHO: Section[] = [
 <span class="warn"><strong>Pregunta típica:</strong> "¿Cuál NO es una fuente formal?" → la <strong>doctrina</strong>. Es una fuente material.</span>
 <p><strong>Jerarquía (prelación normativa):</strong></p>
 <div class="flow"><span>Constitución + tratados con jerarquía constitucional (art. 75 inc. 22)</span><span>Leyes nacionales</span><span>Leyes provinciales</span><span>Otras normas (decretos, resoluciones)</span></div>
-<span class="tip">Los tratados de derechos humanos del art. 75 inc. 22 están <strong>al mismo nivel</strong> que la Constitución, "en las condiciones de su vigencia". Por eso la respuesta correcta no pone a los tratados ni por encima ni por debajo de la Constitución: los pone <strong>junto</strong> a ella.</span>`,
+<span class="tip">Los tratados de derechos humanos del art. 75 inc. 22 están <strong>al mismo nivel</strong> que la Constitución, "en las condiciones de su vigencia". Por eso la respuesta correcta no pone a los tratados ni por encima ni por debajo de la Constitución: los pone <strong>junto</strong> a ella.</span>
+<p>La <strong>jerarquía</strong> ordena qué norma gana cuando dos se contradicen: la de mayor rango. Una ley no puede ir contra la Constitución, un decreto no puede ir contra una ley y una resolución de un organismo no puede ir contra un decreto. Por eso los beneficios impositivos de un régimen de promoción tienen que estar en una ley: un decreto o una resolución solos no alcanzan.</p>`,
       },
       {
         title: 'Derecho civil: el Código y sus principios',
         html: `
+<p>El derecho se divide en <strong>público</strong> (la organización del Estado y su relación con las personas: constitucional, administrativo, penal) y <strong>privado</strong> (las relaciones entre personas: civil y comercial). Todo lo que hace una empresa con sus clientes, proveedores y socios está regido por el derecho privado, que en Argentina está en el Código Civil y Comercial de la Nación, vigente desde 2015.</p>
 <p>El Derecho Privado se divide en derecho de las personas y derecho patrimonial (parte general, derechos reales, familia, contratos, sucesiones, obligaciones). Lo rige el <strong>Código Civil y Comercial de la Nación</strong> (CCyCN, Ley 26.994).</p>
 <p><strong>Constitucionalización del derecho privado:</strong> el derecho civil y comercial tiene que estar en armonía con la Constitución, no ser una doctrina aparte. Se da por la <strong>reforma constitucional de 1994</strong> y la <strong>Ley 26.994</strong> que aprobó el nuevo Código.</p>
 <ul>
@@ -109,6 +116,8 @@ export const DERECHO: Section[] = [
         title: 'Hechos y actos jurídicos',
         widget: 'actos',
         html: `
+<p>No todo lo que pasa le importa al derecho. Un <strong>hecho jurídico</strong> es cualquier acontecimiento que hace nacer, cambiar o terminar una relación jurídica: un incendio que activa un seguro, la muerte de una persona que abre una sucesión, la firma de un contrato. Salir a pasear en auto, en cambio, no produce ninguna consecuencia jurídica.</p>
+<p>Dentro de los hechos jurídicos, los más importantes para una empresa son los <strong>actos jurídicos</strong>: los que una persona hace <strong>a propósito</strong>, de forma lícita, para producir un efecto jurídico. Comprar, vender, alquilar, constituir una sociedad o firmar un contrato de trabajo son actos jurídicos.</p>
 <div class="tablewrap"><table>
 <tr><th>Concepto</th><th>Definición (CCyCN)</th></tr>
 <tr><td><strong>Hecho jurídico</strong> (art. 257)</td><td>El acontecimiento que, conforme al ordenamiento jurídico, <strong>produce el nacimiento, modificación o extinción</strong> de relaciones o situaciones jurídicas. Puede venir de la naturaleza o de una persona.</td></tr>
@@ -151,6 +160,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Obligaciones',
         html: `
+<p>Casi todo lo que hace una empresa genera <strong>obligaciones</strong>: pagar a un proveedor, entregar un producto, prestar un servicio, no revelar un secreto. Una obligación es un vínculo jurídico entre un acreedor (quien puede exigir) y un deudor (quien debe cumplir), y su característica central es que, si el deudor no cumple, el acreedor puede recurrir a la justicia para obtener lo que se le debe o una indemnización.</p>
 <p><strong>Art. 724:</strong> la obligación es una relación jurídica en la que el <strong>acreedor</strong> tiene derecho a exigir del <strong>deudor</strong> una prestación para satisfacer un interés lícito y, si no se cumple, a obtenerla <strong>forzadamente</strong>.</p>
 <p>Elementos: <strong>sujetos</strong> (acreedor y deudor, pueden ser varios), <strong>prestación</strong>, <strong>interés</strong> y <strong>vínculo</strong>. Una relación jurídica en general se compone de sujeto, objeto, causa y contenido (derechos y obligaciones).</p>
 <ul>
@@ -183,6 +193,8 @@ export const DERECHO: Section[] = [
       {
         title: 'El contrato y la autonomía de la voluntad',
         html: `
+<p>El contrato es la herramienta principal de cualquier empresa: con contratos se compra, se vende, se contrata gente, se alquila una oficina, se licencia un software y se forma una sociedad. Es un acuerdo entre partes que crea obligaciones que la ley hace cumplir.</p>
+<p>La regla de fondo es la <strong>libertad</strong>: las partes pueden acordar lo que quieran, con el contenido que quieran. Pero esa libertad tiene un límite, el <strong>orden público</strong>: las normas que la ley considera tan importantes que nadie puede dejarlas de lado por contrato.</p>
 <p><strong>Art. 957 CCyCN:</strong> contrato es el <strong>acto jurídico</strong> mediante el cual dos o más partes manifiestan su consentimiento para <strong>crear, regular, modificar, transferir o extinguir</strong> relaciones jurídicas <strong>patrimoniales</strong>.</p>
 <p><strong>Autonomía de la voluntad:</strong> las personas pueden crear sus propias normas para autorregularse (consagrada en los arts. 14, 17 y 19 de la Constitución). <em>Pacta sunt servanda</em>: los pactos son para cumplirse. <strong>El contrato es ley entre las partes</strong>: se obligan a cumplirlo.</p>
 <p><strong>Límites:</strong></p>
@@ -209,6 +221,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Clasificación de los contratos',
         html: `
+<p>Clasificar los contratos no es un ejercicio teórico: según en qué categoría caiga un contrato, se le aplican reglas distintas. Un contrato de consumo, por ejemplo, tiene protecciones extra para el consumidor que no tiene un contrato entre dos empresas, y uno de trabajo se rige por una ley propia que protege al trabajador.</p>
 <div class="tablewrap"><table>
 <tr><th>Criterio</th><th>Tipos</th></tr>
 <tr><td>Según las obligaciones</td><td><strong>Unilaterales</strong> (una sola parte se obliga: donación) · <strong>Bilaterales</strong> (obligaciones recíprocas: la mayoría) · <strong>Plurilaterales</strong> (como el de sociedad)</td></tr>
@@ -222,6 +235,7 @@ export const DERECHO: Section[] = [
       {
         title: 'La sociedad como persona jurídica',
         html: `
+<p>Cuando varias personas arman una empresa, lo habitual es crear una <strong>sociedad</strong>: una persona jurídica distinta de sus socios, con su propio nombre, patrimonio y domicilio. Es una ficción legal, pero una muy útil: la sociedad puede firmar contratos, tener bienes y endeudarse, y en los tipos de responsabilidad limitada los socios no responden con su patrimonio personal por las deudas de la empresa.</p>
 <p><strong>Ley General de Sociedades, art. 1:</strong> hay sociedad si una o más personas, en forma organizada según uno de los <strong>tipos</strong> de la ley, se obligan a realizar <strong>aportes</strong> para producir o intercambiar bienes o servicios, <strong>participando de los beneficios y soportando las pérdidas</strong>.</p>
 <ul>
 <li>La sociedad <strong>unipersonal</strong> solo puede ser <strong>SA</strong> (SAU), y no puede constituirla otra sociedad unipersonal. Excepción: la <strong>SAS</strong> de la Ley 27.349.</li>
@@ -238,12 +252,15 @@ export const DERECHO: Section[] = [
 <tr><td>Objeto (art. 156)</td><td>Preciso y determinado.</td></tr>
 </table></div>
 <p><strong>Inscripción:</strong> el acto constitutivo y sus modificaciones se inscriben en el Registro Público (en CABA, la <strong>IGJ</strong>). Los actos <strong>no inscriptos son inoponibles a terceros</strong>.</p>
-<p><strong>Balances:</strong> de ejercicio (todas las sociedades), especiales (cuando se necesitan), trimestrales (las que cotizan en bolsa) y consolidados (grupos económicos).</p>`,
+<p><strong>Balances:</strong> de ejercicio (todas las sociedades), especiales (cuando se necesitan), trimestrales (las que cotizan en bolsa) y consolidados (grupos económicos).</p>
+<p>El <strong>acto constitutivo</strong> (Ley General de Sociedades, art. 11) tiene que incluir: los datos de los socios; la razón social y el domicilio; el objeto; el capital, en moneda argentina, con el aporte de cada socio; un plazo de duración determinado; cómo se organizan la administración, la fiscalización y las reuniones de socios; las reglas para repartir utilidades y soportar pérdidas (si no se dice nada, en proporción a los aportes); y las cláusulas sobre derechos y obligaciones de los socios, el funcionamiento, la disolución y la liquidación.</p>
+<p>El <strong>balance de ejercicio</strong> que presenta una sociedad no es un solo documento: incluye los cuatro estados contables básicos (situación patrimonial, resultados, evolución del patrimonio neto y flujo de efectivo), las notas y anexos, el informe del auditor, el del síndico y la memoria del directorio.</p>`,
       },
       {
         title: 'Tipos societarios: SRL, SA y SAS',
         widget: 'sociedad',
         html: `
+<p>La ley ofrece varios "moldes" de sociedad, y elegir uno es una de las primeras decisiones de una EBT. Cambia cuánto cuesta y tarda constituirla, cuántos socios puede tener, si puede salir a buscar inversores con acciones y qué controles tiene. En la práctica, las EBT argentinas eligen casi siempre entre tres: SRL, SA y SAS.</p>
 <div class="tablewrap"><table>
 <tr><th></th><th>SRL</th><th>SA</th><th>SAS (Ley 27.349)</th></tr>
 <tr><td>Pensada para</td><td>PyMEs y empresas familiares</td><td>Grandes empresas, muchos socios</td><td>Emprendedores: constitución express</td></tr>
@@ -262,6 +279,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Órganos de la sociedad y los tres sombreros del founder',
         html: `
+<p>Una sociedad funciona como un pequeño Estado, con funciones separadas. El <strong>gobierno</strong> (la asamblea de accionistas) toma las grandes decisiones y elige a quienes administran. La <strong>administración</strong> (el directorio) maneja la empresa día a día. La <strong>representación</strong> (el presidente) firma en nombre de la sociedad. Y la <strong>fiscalización</strong> (la sindicatura) controla que todo se haga según la ley y el estatuto.</p>
 <div class="tablewrap"><table>
 <tr><th>Órgano</th><th>En la SA</th><th>Qué hace</th></tr>
 <tr><td><strong>Gobierno</strong></td><td>Asamblea de accionistas</td><td>Órgano <strong>no permanente</strong>: se reúne por convocatoria. Sus decisiones obligan a todos los socios. La <strong>ordinaria</strong> (una vez al año) aprueba el balance, designa y remueve directores, aprueba su gestión, decide los dividendos y los aumentos de capital. La <strong>extraordinaria</strong>, cualquier otro asunto con orden del día específico.</td></tr>
@@ -286,6 +304,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Contrato de trabajo (lo que toman los parciales)',
         html: `
+<p>El derecho del trabajo nace de una constatación: entre un empleador y un trabajador no hay igualdad. El trabajador necesita el empleo para vivir y negocia en desventaja. Por eso la ley no deja todo librado a lo que acuerden las partes, como en los demás contratos, sino que fija un piso de derechos que no se puede perforar.</p>
 <p><em>Es la clase del 02/11, "Derecho del Trabajo y Previsión Social", que no tiene slides ni grabación en la carpeta. Está armado a partir de las preguntas de los segundos parciales, con lo que establece la Ley de Contrato de Trabajo (LCT).</em></p>
 <ul>
 <li><strong>Relación de dependencia:</strong> se da cuando hay <strong>tres dependencias</strong>, la <strong>técnica, la económica y la jurídica</strong>. Hay subordinación y se aplica la normativa laboral, aunque el trabajador esté facturando como monotributista.</li>
@@ -315,6 +334,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Qué son los regímenes de promoción',
         html: `
+<p>Un régimen de promoción es una decisión del Estado de favorecer a un sector que considera estratégico, generalmente con beneficios impositivos. La lógica es que ese sector genera algo valioso para todo el país (empleo calificado, exportaciones, conocimiento) que justifica cobrarle menos impuestos, al menos durante un tiempo.</p>
 <p>Son un conjunto de <strong>programas, medidas administrativas y criterios</strong> que adopta el Estado (en sus distintos niveles) para favorecer la expansión, el desarrollo, la modernización y la inversión de ciertas actividades productivas, para hacer más <strong>competitivo</strong> a ese sector.</p>
 <ul>
 <li>Tienen que tener un <strong>tiempo máximo</strong>: si no, el sector se vuelve <em>rent-seeker</em> y vive del beneficio (Ha-Joon Chang, <em>Retirar la escalera</em>).</li>
@@ -330,6 +350,7 @@ export const DERECHO: Section[] = [
       {
         title: 'La Ley 27.506 de Economía del Conocimiento',
         html: `
+<p>La Ley de Economía del Conocimiento es el régimen de promoción más importante para las EBT argentinas. Reemplazó y amplió a la vieja ley de software de 2004: ya no se limita a la programación, sino que abarca todas las actividades que aplican conocimiento intensivo, de la biotecnología a la industria aeroespacial.</p>
 <p><strong>Objeto (art. 1):</strong> promocionar actividades económicas que apliquen el uso del <strong>conocimiento y la digitalización de la información</strong>, apoyado en la ciencia y la tecnología, para obtener bienes, prestar servicios o mejorar procesos.</p>
 <p><strong>Marco normativo:</strong></p>
 <div class="tablewrap"><table>
@@ -362,6 +383,7 @@ export const DERECHO: Section[] = [
         title: 'Quién puede entrar: requisitos',
         widget: 'edc',
         html: `
+<p>Entrar al régimen no es automático: hay que cumplir requisitos que buscan asegurar que el beneficio vaya a empresas que realmente hacen las actividades promovidas, que están en regla y que invierten en crecer. La lógica es "doble": un requisito de base (que la actividad sea la principal de la empresa) y requisitos adicionales que muestran compromiso con la calidad, la capacitación, la investigación o la exportación.</p>
 <p><strong>Sujetos alcanzados (art. 4):</strong> las <strong>personas jurídicas</strong> constituidas en Argentina o habilitadas para actuar en el país que:</p>
 <ul>
 <li>Estén al día con sus obligaciones <strong>fiscales, laborales, gremiales y previsionales</strong> (con certificado de libre deuda).</li>
@@ -396,6 +418,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Cómo mantenerse en el régimen',
         html: `
+<p>Entrar al régimen es solo el principio. La ley exige que la empresa siga cumpliendo y, además, que <strong>mejore</strong>: cada dos años tiene que demostrar que sigue en regla, que no achicó su plantilla y que aumentó sus inversiones en calidad, capacitación, I+D o exportación. Si no cumple, pierde los beneficios e incluso puede tener que devolverlos.</p>
 <div class="flow"><span>Revalidación bianual</span><span>Controles anuales</span><span>Auditorías</span></div>
 <p><strong>Revalidación cada 2 años</strong> (art. 4, punto III). Hay que acreditar que la empresa:</p>
 <ol>
@@ -420,6 +443,7 @@ export const DERECHO: Section[] = [
       {
         title: 'Beneficios de la Ley 27.506',
         html: `
+<p>Los beneficios apuntan a bajar el costo de las dos cosas que más pesan en una empresa de conocimiento: los <strong>sueldos</strong> (con un bono de crédito fiscal sobre las contribuciones patronales) y los <strong>impuestos sobre la ganancia</strong> (con una reducción de Ganancias). Además dan previsibilidad, porque los beneficios se mantienen mientras la empresa siga inscripta.</p>
 <div class="tablewrap"><table>
 <tr><th>Beneficio</th><th>Detalle</th></tr>
 <tr><td>Estabilidad fiscal</td><td>Previsibilidad: los beneficios se mantienen mientras dure la inscripción</td></tr>
