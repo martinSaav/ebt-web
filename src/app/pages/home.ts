@@ -34,6 +34,10 @@ const UNITS = [
           </div>
         }
       </div>
+      <a class="teoria" routerLink="/s/teoria">
+        <span class="tbig">🎓 Teoría para el 1° parcial</span>
+        <span class="tsub">Las preguntas que siempre se toman, con la respuesta completa: tasa de interés y sistemas de préstamo (6 de 6), cuenta corriente y los activos de Maslatón (5 de 6), bancos, bonos vs acciones, cadena de valor y elasticidad (4 de 6)…</span>
+      </a>
       <div class="cta">
         <a class="btn" routerLink="/s/analisis" fragment="t1">📚 Ir al ejercicio EBT I SA</a>
         <a class="btn" routerLink="/s/parciales">📄 Parciales reales</a>
@@ -115,6 +119,21 @@ const UNITS = [
     .ulink:hover { background: var(--panel-2); color: var(--text); }
     .ulink:hover span { opacity: 1; }
 
+    .teoria {
+      display: block;
+      margin: 22px auto 0;
+      max-width: 760px;
+      text-align: left;
+      background: linear-gradient(135deg, rgba(46, 160, 67, 0.16), rgba(31, 111, 235, 0.12));
+      border: 1px solid #2ea043;
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      color: var(--text);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .teoria:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+    .tbig { display: block; font-weight: 800; font-size: 1.1rem; color: #7ee787; margin-bottom: 4px; }
+    .tsub { display: block; color: var(--text-dim); font-size: 0.88rem; line-height: 1.45; }
     .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
     .btn {
       background: var(--panel);

@@ -20,6 +20,7 @@ export type Widget =
   | 'costos'
   | 'sociedad'
   | 'edc'
+  | 'loanshapes'
   | 'quiz'
   | 'quiz2';
 

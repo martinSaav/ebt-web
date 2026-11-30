@@ -18,6 +18,7 @@ import { BondDetail } from '../components/detail/bond-detail';
 import { QuizDetail } from '../components/detail/quiz-detail';
 import { SociedadDetail } from '../components/detail/sociedad-detail';
 import { EdcDetail } from '../components/detail/edc-detail';
+import { LoanshapesDetail } from '../components/detail/loanshapes-detail';
 
 @Component({
   selector: 'app-section',
@@ -40,6 +41,7 @@ import { EdcDetail } from '../components/detail/edc-detail';
     BondDetail,
     SociedadDetail,
     EdcDetail,
+    LoanshapesDetail,
     QuizDetail,
   ],
   template: `
@@ -146,6 +148,10 @@ import { EdcDetail } from '../components/detail/edc-detail';
               }
               @case ('edc') {
                 @defer (on viewport; prefetch on idle) { <app-edc-detail /> }
+                @placeholder { <div class="wph"></div> }
+              }
+              @case ('loanshapes') {
+                @defer (on viewport; prefetch on idle) { <app-loanshapes-detail /> }
                 @placeholder { <div class="wph"></div> }
               }
               @case ('quiz') {
