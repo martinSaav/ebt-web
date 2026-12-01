@@ -283,8 +283,33 @@ export const REPASO: Section[] = [
     icon: '📄',
     color: '#79c0ff',
     tag: 'Repaso',
-    tagline: 'Nueve parciales de 2023 a 2026 que circulan entre alumnos, pregunta por pregunta, con la respuesta escondida y por qué.',
+    tagline: 'Diez parciales de 2023 a 2026 que circulan entre alumnos, pregunta por pregunta, con la respuesta escondida y por qué.',
     topics: [
+      {
+        title: '1° recuperatorio · 30/11/2026 · Tema A',
+        html: `
+<p>Opción múltiple: 20 preguntas, 60 minutos. Todo teórico. Es en buena parte el recuperatorio de 2024 con algunas opciones cambiadas, así que hay que leer con cuidado.</p>
+<details><summary>1 · ¿Qué diferencia principalmente a una EBT de una empresa tradicional? (vende al exterior · menos empleados · su fuente de valor es el conocimiento y la tecnología)</summary><p><strong>Que su principal fuente de valor es el conocimiento y la tecnología.</strong></p></details>
+<details><summary>2 · La diferencia entre Económico y Financiero es…</summary><p><strong>Lo económico tiene que ver con lo patrimonial y lo financiero con la liquidez</strong> (opción b). La opción "todas incorrectas" no va.</p></details>
+<details><summary>3 · Los factores de la producción son…</summary><p><strong>Tierra, trabajo, capital y empresario/Estado.</strong></p></details>
+<details><summary>4 · La FPP… (puntos eficientes · óptimo entre 2 bienes · escasez)</summary><p><strong>Todas las anteriores son correctas.</strong> Es la respuesta que corrigió la cátedra en 2023: marcar solo "los puntos eficientes" es incompleto.</p></details>
+<details><summary>5 · ¿De qué variables depende la función de demanda?</summary><p><strong>Todas</strong>: precio del bien, ingreso disponible, precio del sustituto y del complementario.</p></details>
+<details><summary>6 · ¿Cuál NO es una función del dinero? (medio de pago · rendimiento · unidad de cuenta · depósito de valor)</summary><p><strong>Rendimiento.</strong> El depósito de valor sí es una función (es la primera que se pierde con la inflación); el rendimiento es una característica.</p></details>
+<details><summary>7 · ¿Cuál definición es incorrecta? (circulante · reservas internacionales · depósitos)</summary><p><strong>Todas son correctas</strong> (opción d). Cambió respecto de 2024: ahora dice "Reservas <strong>Internacionales</strong> son los dólares y divisas del Banco Central", que es correcto. En 2024 decía solo "Reservas", y en la base monetaria R son las reservas de los bancos.</p></details>
+<details><summary>8 · La tasa de interés es…</summary><p><strong>Todas las anteriores son correctas</strong>: costo del dinero, medida del riesgo y forma de medir el costo de oportunidad.</p></details>
+<details><summary>9 · La inflación de demanda…</summary><p><strong>Se origina por un aumento de la demanda agregada por encima de la oferta agregada</strong> (c). Las otras opciones describen la de costos, la inercial y la monetaria, así que "todas correctas" no va.</p></details>
+<details><summary>10 · ¿Cuál afirmación sobre los cuellos de botella es correcta?</summary><p><strong>Son limitaciones en una parte del proceso, que tiene menos capacidad o velocidad que las etapas anteriores o posteriores.</strong> El rendimiento lo marca la etapa más lenta, y sí generan acumulación.</p></details>
+<details><summary>11 · ¿Cuáles son los tres vértices del Triángulo de Sábato? (universidad, empresa y Estado · capital, trabajo y tierra · gobierno, estructura científico-tecnológica y estructura productiva)</summary><p><strong>Gobierno, estructura científico-tecnológica y estructura productiva</strong> (c) es la terminología de Sábato y Botana. "Universidad, empresa y Estado" (a) dice lo mismo en simple, así que la pregunta es ambigua; si la cátedra da la (a) por buena, es porque las dos describen lo mismo. "Todas" no va porque incluye "capital, trabajo y tierra".</p></details>
+<details><summary>12 · La contabilidad refleja…</summary><p><strong>Hechos económicos pasados, presentes y proyectados a futuro por el ente.</strong></p></details>
+<details><summary>13 · El cuadro de resultados…</summary><p><strong>C y A</strong>: está formado por las cuentas transitorias y refleja las ganancias y las pérdidas.</p></details>
+<details><summary>14 · El balance…</summary><p><strong>D y B</strong>: refleja el estado patrimonial en un momento determinado y está formado por las cuentas patrimoniales.</p></details>
+<details><summary>15 · En una provisión contable…</summary><p><strong>Conozco la fecha de pago pero no el monto.</strong> Esta vez la opción está (en 2024 no estaba y había que marcar "ninguna").</p></details>
+<details><summary>16 · Libro diario: ventas el 1/10, cobradas el 5/10; sueldos devengados el 31/10 y pagados el 5/11.</summary><p><strong>El 1/10 hubo un devengamiento originado por una venta</strong> (b). El 5/10 hubo un cobro, no un pago, así que "todas incorrectas" no va.</p></details>
+<details><summary>17 · La tasa de interés nominal… (toda la información · incluye la cantidad de capitalizaciones · informa la inflación · todas correctas · todas incorrectas)</summary><p><strong>Todas las definiciones son incorrectas</strong> (e). "Incluye la cantidad de veces que se capitalizan los intereses" describe a la tasa <strong>efectiva</strong>, según la corrección de la cátedra en 2023; la nominal justamente no lo dice.</p></details>
+<details><summary>18 · En interés simple, los intereses al cabo de n períodos se calculan como…</summary><p><strong>La sumatoria de los intereses de cada período.</strong></p></details>
+<details><summary>19 · ¿Qué significa que el VAN sea 0?</summary><p><strong>Que el proyecto le es indistinto a la organización.</strong></p></details>
+<details><summary>20 · ¿Qué condiciones básicas debe cumplir el flujo de fondos de un proyecto?</summary><p><strong>Todos los valores deben representar dinero en efectivo y ser marginales: ocurrir solo si se lleva adelante el proyecto</strong> (a). "Contable o en efectivo" está mal: el flujo de fondos solo registra efectivo.</p></details>`,
+      },
       {
         title: '1° parcial · 06/05/2026 · Tema A (Economía, contabilidad y finanzas)',
         html: `
@@ -532,14 +557,27 @@ export const REPASO: Section[] = [
 <details><summary>El honorario es la remuneración de… (socios · empleados · directores)</summary><p><strong>Los directores.</strong></p></details>`,
       },
       {
-        title: '2° parcial · 29/06/2026 (Derecho, fotos parciales)',
+        title: '2° parcial · 1C 2026 (Derecho, completo)',
         html: `
-<p>De este parcial circulan solo algunas fotos. Las preguntas que se ven:</p>
-<details><summary>7 · Si hablamos de la causa del acto jurídico, nos referimos a…</summary><p><strong>La finalidad perseguida por las partes al llevar a cabo el acto.</strong> "El medio por el que se manifiesta la voluntad" es la forma; "la cosa sobre la que recae" es el objeto.</p></details>
+<p>Opción múltiple: 20 preguntas, una sola correcta, se aprueba con 12. Las incorrectas no restan.</p>
+<details><summary>1 · Los principales elementos de una relación jurídica son…</summary><p><strong>Sujeto, contenido, causa y objeto.</strong> Sujeto: quiénes; objeto: sobre qué bienes o cosas; causa: de dónde surge; contenido: los derechos y obligaciones.</p></details>
+<details><summary>2 · "El federalismo establece la división de poderes en sentido horizontal, con pesos y contrapesos entre los poderes Ejecutivo, Legislativo y Judicial." (V/F)</summary><p><strong>Falso.</strong> Eso describe a la forma <strong>republicana</strong>. El federalismo es la división <strong>vertical</strong>: las provincias ceden competencias al Estado nacional.</p></details>
+<details><summary>3 · ¿Cuál NO es una fuente material del derecho? (usos, prácticas y costumbres · fallos inter partes · derecho comparado · principios generales)</summary><p><strong>Los usos, prácticas y costumbres jurídicas</strong>: son fuente formal. Ojo: la pregunta de 2025 era al revés ("¿cuál NO es fuente formal?" → la doctrina).</p></details>
+<details><summary>4 · "Un acto jurídico requiere necesariamente la existencia de un simple acto lícito." (V/F)</summary><p><strong>Falso.</strong> El acto lícito simple y el acto jurídico son dos especies distintas de actos voluntarios lícitos: el primero produce efectos sin buscarlos, el segundo los busca como fin inmediato.</p></details>
+<details><summary>5 · El Poder Ejecutivo…</summary><p><strong>Administra, reglamenta y aplica las políticas de Estado.</strong> Discutir y aprobar es del Legislativo; garantizar los derechos, del Judicial.</p></details>
+<details><summary>6 · Para que se configure un acto voluntario necesitamos… (discernimiento · intención · voluntad · combinaciones)</summary><p><strong>A y B: discernimiento e intención.</strong> Las tres condiciones internas son discernimiento, intención y <strong>libertad</strong>; "voluntad" no es una de ellas, es lo que resulta. La opción "todas" incluiría a la voluntad.</p></details>
+<details><summary>7 · Si hablamos de la causa del acto jurídico, nos referimos a…</summary><p><strong>La finalidad perseguida por las partes al llevar a cabo el acto.</strong> El medio por el que se manifiesta la voluntad es la forma; la cosa sobre la que recae, el objeto.</p></details>
 <details><summary>8 · La autonomía de la voluntad implica que…</summary><p><strong>Las partes pueden crear sus propias normas para autorregularse.</strong></p></details>
 <details><summary>9 · ¿Cuál es un límite a la autonomía de la voluntad?</summary><p><strong>El orden público.</strong></p></details>
+<details><summary>10 · Respecto de la forma, la regla general en los contratos es…</summary><p><strong>La libertad de forma.</strong> Las excepciones son la forma escrita y la solemnidad absoluta (escritura pública).</p></details>
+<details><summary>11 · Un contrato en el que una sola parte asume obligaciones es…</summary><p><strong>Unilateral</strong> (como la donación).</p></details>
+<details><summary>12 · La sociedad unipersonal solo puede constituirse como…</summary><p><strong>Sociedad Anónima</strong> (SAU). Por fuera de la Ley General de Sociedades está la SAS de la Ley 27.349.</p></details>
 <details><summary>13 · A diferencia de las personas humanas, la sociedad tiene derechos…</summary><p><strong>Porque la ley le confiere personalidad.</strong> Las personas humanas los tienen por su sola razón de existir.</p></details>
 <details><summary>14 · La existencia de la persona jurídica privada comienza, como regla, desde…</summary><p><strong>Su constitución</strong> (art. 142).</p></details>
+<details><summary>15 · Para agregar un rubro adicional a los del art. 2 de la Ley de Economía del Conocimiento es necesario…</summary><p><strong>Que la autoridad de aplicación (el Poder Ejecutivo) lo determine.</strong> La ley prevé que el Ejecutivo amplíe los rubros por tecnologías emergentes; no hace falta otra ley.</p></details>
+<details><summary>16 · De acuerdo con la LEC, las Sociedades Anónimas…</summary><p><strong>Pueden inscribirse al régimen si cumplen con todos los requisitos.</strong> Limitar la responsabilidad no las excluye: el régimen es para personas jurídicas.</p></details>
+<details><summary>17 · "Las actividades de autodesarrollo están incluidas en el régimen de la LEC por fomentar la I+D en las PyMEs." (V/F)</summary><p><strong>Falso.</strong> El autodesarrollo está excluido (art. 5).</p></details>
+<details><summary>18 · "La determinación de un tiempo máximo de un régimen de promoción es un requisito fundamental para su existencia." (V/F)</summary><p><strong>Verdadero</strong>, según la cátedra: sin plazo máximo el sector se vuelve rent-seeker.</p></details>
 <details><summary>19 · Revalidación bianual del Registro de Economía del Conocimiento: ¿qué exige la ley?</summary><p><strong>Todas las anteriores.</strong></p></details>
 <details><summary>20 · Más allá de la revalidación, ¿qué le exige el régimen a las empresas?</summary><p><strong>B y C</strong>: controles anuales y auditorías.</p></details>
 <span class="tip">Conclusión: <strong>los parciales de Derecho repiten preguntas</strong> de un año a otro. Las de Economía del Conocimiento (revalidación, controles, monotributista) aparecen en los tres.</span>`,
@@ -561,13 +599,13 @@ export const REPASO: Section[] = [
         title: 'Primer parcial: economía, contabilidad y finanzas',
         widget: 'quiz',
         html: `
-<p>Clases del 20/08 al 01/10: la materia y las EBT, economía, contabilidad, cadena de valor, valor tiempo del dinero y evaluación de proyectos, más las master classes de costos y de Maslatón. Muchas preguntas salen de parciales de 2023 a 2026. Elegí una unidad o respondé todas. Las opciones se mezclan en cada intento, y cada respuesta trae la explicación.</p>`,
+<p>Clases del 20/08 al 01/10: la materia y las EBT, economía, contabilidad, cadena de valor, valor tiempo del dinero y evaluación de proyectos, más las master classes de costos y de Maslatón. Solo teoría: no hay preguntas de cálculo. Muchas preguntas salen de parciales de 2023 a 2026. Elegí una unidad o respondé todas. Las opciones se mezclan en cada intento, y cada respuesta trae la explicación.</p>`,
       },
       {
         title: 'Segundo parcial: derecho',
         widget: 'quiz2',
         html: `
-<p>Clases del 26/10 al 12/11: el Derecho y los actos jurídicos, contratos y sociedades, derecho del trabajo y regímenes de promoción. Muchas preguntas salen de parciales reales de 2024, 2025 y 2026.</p>`,
+<p>Clases del 26/10 al 12/11: el Derecho y los actos jurídicos, contratos y sociedades, derecho del trabajo y previsión social, y regímenes de promoción. Solo teoría: no hay preguntas de cálculo. Muchas preguntas salen de parciales reales de 2024, 2025 y 2026.</p>`,
       },
     ],
   },

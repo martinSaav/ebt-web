@@ -229,7 +229,7 @@ export const TEORIA: Section[] = [
 <li><strong>Conclusión:</strong> combinar los dos aspectos. Los casos típicos son "económicamente bien, financieramente mal" (gana, pero no cobra y no puede pagar), "financieramente bien, económicamente mal" (tiene caja, pero pierde plata) o ambos bien o mal.</li>
 </ol>
 <p><strong>Reglas que dio la cátedra:</strong> la deuda tiene que ser menor que el activo; la cuenta de deudores no tiene que crecer (es plata vendida que no se cobra y no paga intereses); más del 20% del activo en efectivo es plata ociosa; muchos bienes muy amortizados indican que hay que renovar equipos.</p>
-<p>El 1° parcial del 25/10/2024 tiene un caso completo resuelto en <a href="/s/parciales#t2">Parciales reales</a>.</p>`,
+<p>El 1° parcial del 25/10/2024 tiene un caso completo resuelto en <a href="/s/parciales#t3">Parciales reales</a>.</p>`,
       },
       {
         title: '2 de 6 · Diferencia entre lo económico y lo financiero',

@@ -183,12 +183,12 @@ export const DERECHO: Section[] = [
   /* ================================================================ */
   {
     slug: 'contratos',
-    title: 'Contratos, sociedades y trabajo',
+    title: 'Derecho comercial: contratos y sociedades',
     short: 'Contratos y sociedades',
     icon: '🤝',
     color: '#ff7b72',
-    tag: '2° parcial · 29/10 y 02/11',
-    tagline: 'Qué hace válido a un contrato, qué tipo societario le conviene a una EBT, quién manda en una SA y qué protege la ley laboral.',
+    tag: '2° parcial · 29/10',
+    tagline: 'Qué hace válido a un contrato, cuáles son sus elementos, qué tipo societario le conviene a una EBT y quién manda en una SA.',
     topics: [
       {
         title: 'El contrato y la autonomía de la voluntad',
@@ -301,11 +301,24 @@ export const DERECHO: Section[] = [
 </table></div>
 <span class="tip">En una SA <strong>la misma persona puede ser director, socio y empleado a la vez</strong>. Es lo normal en una EBT chica: el founder usa los tres sombreros.</span>`,
       },
+    ],
+  },
+
+  /* ================================================================ */
+  {
+    slug: 'trabajo',
+    title: 'Derecho del trabajo y previsión social',
+    short: 'Trabajo y previsión',
+    icon: '👷',
+    color: '#d2a8ff',
+    tag: '2° parcial · 02/11',
+    tagline: 'Qué protege la ley laboral, cuándo hay relación de dependencia y cómo funciona la seguridad social.',
+    topics: [
       {
-        title: 'Contrato de trabajo (lo que toman los parciales)',
+        title: 'Contrato de trabajo y sus principios',
         html: `
 <p>El derecho del trabajo nace de una constatación: entre un empleador y un trabajador no hay igualdad. El trabajador necesita el empleo para vivir y negocia en desventaja. Por eso la ley no deja todo librado a lo que acuerden las partes, como en los demás contratos, sino que fija un piso de derechos que no se puede perforar.</p>
-<p><em>Es la clase del 02/11, "Derecho del Trabajo y Previsión Social", que no tiene slides ni grabación en la carpeta. Está armado a partir de las preguntas de los segundos parciales, con lo que establece la Ley de Contrato de Trabajo (LCT).</em></p>
+<p><em>Esta clase no tiene slides ni grabación en la carpeta. El tema está armado a partir de las preguntas de los segundos parciales de 2024 y 2025, con lo que establece la Ley de Contrato de Trabajo (LCT).</em></p>
 <ul>
 <li><strong>Relación de dependencia:</strong> se da cuando hay <strong>tres dependencias</strong>, la <strong>técnica, la económica y la jurídica</strong>. Hay subordinación y se aplica la normativa laboral, aunque el trabajador esté facturando como monotributista.</li>
 <li><strong>Principio protectorio:</strong> la ley laboral existe para <strong>compensar la desigualdad estructural</strong> entre empleador y trabajador.</li>
@@ -317,6 +330,28 @@ export const DERECHO: Section[] = [
 <li><strong>Construcción (sistema UOCRA):</strong> la indemnización se reemplaza por un <strong>fondo de cese laboral</strong>, porque la naturaleza <strong>temporal y discontinua</strong> de las obras no genera expectativa de estabilidad.</li>
 </ul>
 <span class="warn"><strong>Trampa:</strong> una opción de parcial dice que la irrenunciabilidad prohíbe convenciones que "supriman, reduzcan <strong>o mejoren</strong>" los derechos. Mejorarlos está permitido: esa opción está mal.</span>`,
+      },
+      {
+        title: 'Previsión social: la seguridad social',
+        html: `
+<p><em>Sin slides en la carpeta: es el contenido general del sistema argentino de seguridad social, para completar la parte de "previsión social" del título de la clase. Hasta ahora ningún parcial conocido lo preguntó.</em></p>
+<p>La <strong>seguridad social</strong> es el sistema que protege a las personas frente a las contingencias que les impiden trabajar o aumentan sus gastos: la vejez, la invalidez, la muerte, la enfermedad, el desempleo, los accidentes de trabajo y las cargas de familia. Tiene base constitucional: el <strong>art. 14 bis</strong> dice que el Estado otorgará los beneficios de la seguridad social, con carácter de <strong>integral e irrenunciable</strong>, y menciona el seguro social obligatorio, las jubilaciones y pensiones móviles y la protección integral de la familia.</p>
+<div class="tablewrap"><table>
+<tr><th>Subsistema</th><th>Qué cubre</th></tr>
+<tr><td><strong>Jubilaciones y pensiones</strong> (SIPA, administrado por ANSES)</td><td>Vejez, invalidez y muerte</td></tr>
+<tr><td><strong>Obras sociales</strong> y PAMI (INSSJP)</td><td>Salud del trabajador y su familia; PAMI, la de los jubilados</td></tr>
+<tr><td><strong>Asignaciones familiares</strong></td><td>Cargas de familia: hijos, matrimonio, nacimiento</td></tr>
+<tr><td><strong>Seguro de desempleo</strong></td><td>Pérdida del empleo sin causa</td></tr>
+<tr><td><strong>Riesgos del trabajo</strong> (ART, Ley 24.557)</td><td>Accidentes de trabajo y enfermedades profesionales</td></tr>
+</table></div>
+<p><strong>Cómo se financia:</strong></p>
+<ul>
+<li><strong>Aportes:</strong> los paga el <strong>trabajador</strong>; el empleador los descuenta del sueldo y los deposita. Son el 17% del sueldo bruto: 11% jubilación, 3% PAMI y 3% obra social. Por eso el sueldo "de bolsillo" es menor que el bruto.</li>
+<li><strong>Contribuciones:</strong> las paga el <strong>empleador</strong>, encima del sueldo. Son las "cargas sociales" o contribuciones patronales.</li>
+<li>La <strong>ART</strong> es un seguro obligatorio que contrata y paga el empleador.</li>
+<li>Los <strong>monotributistas y autónomos</strong> pagan sus propios aportes: no tienen empleador que los descuente.</li>
+</ul>
+<span class="ebt">Conexión con el resto del parcial: el <strong>bono de crédito fiscal</strong> de la Ley de Economía del Conocimiento es un porcentaje de las <strong>contribuciones patronales</strong>; para inscribirse hay que estar al día con las obligaciones <strong>previsionales</strong> (se acredita con el formulario 931), y tener trabajadores no registrados hace caer los beneficios.</span>`,
       },
     ],
   },

@@ -7,7 +7,7 @@ const UNITS = [
   { name: 'Economía', icon: '🌎', color: '#34d399', slugs: ['economia', 'mercado', 'elasticidad', 'dinero'] },
   { name: 'Contabilidad', icon: '📒', color: '#a78bfa', slugs: ['contabilidad', 'partida-doble', 'analisis'] },
   { name: 'Finanzas', icon: '📈', color: '#ffa657', slugs: ['valor', 'costos', 'tiempo', 'prestamos', 'proyectos', 'maslaton'] },
-  { name: 'Derecho', icon: '⚖️', color: '#f778ba', slugs: ['derecho', 'contratos', 'promocion'] },
+  { name: 'Derecho', icon: '⚖️', color: '#f778ba', slugs: ['derecho', 'contratos', 'trabajo', 'promocion'] },
 ];
 
 @Component({

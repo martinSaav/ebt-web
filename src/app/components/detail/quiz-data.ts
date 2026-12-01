@@ -84,12 +84,6 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Economía',
-    q: 'El PBI nominal crece 100% y el real 5%. ¿Cuánto subieron los precios?',
-    options: ['Alrededor de 90,5%.', '95%.', '105%.', '20%.'],
-    explain: 'La relación es multiplicativa: (1 + 1,00) = (1 + 0,05)(1 + π) → π = 2 / 1,05 − 1 ≈ 90,5%. Restar da 95%, que está mal.',
-  },
-  {
-    sec: 'Economía',
     q: '¿Qué diferencia al PBI a precios constantes del PBI a precios corrientes?',
     options: [
       'El constante valúa las cantidades de cada año con los precios de un año base, y así elimina el efecto de la inflación.',
@@ -191,12 +185,6 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Mercado',
-    q: 'Con QD = 19 − 6P y QO = 6P − 5, ¿cuál es el equilibrio?',
-    options: ['P = $2 y Q = 7.', 'P = $1 y Q = 13.', 'P = $3 y Q = 1.', 'P = $2 y Q = 12.'],
-    explain: '19 − 6P = 6P − 5 → 24 = 12P → P = 2. Q = 19 − 12 = 7.',
-  },
-  {
-    sec: 'Mercado',
     q: 'El excedente del consumidor es…',
     options: [
       'La diferencia entre lo que estaba dispuesto a pagar y lo que pagó.',
@@ -219,24 +207,6 @@ export const QUESTIONS: Question[] = [
   },
 
   /* ---------- Elasticidad (clase 03) ---------- */
-  {
-    sec: 'Elasticidad',
-    q: 'Un bien pasa de $80 a $100 y la cantidad cae de 50 a 40. ¿Elasticidad con punto medio?',
-    options: ['1 (unitaria).', '0,8 (inelástica).', '1,25 (elástica).', '2 (elástica).'],
-    explain: '%ΔQ = 10 / 45 = 22,2%; %ΔP = 20 / 90 = 22,2% → Ep = 1.',
-  },
-  {
-    sec: 'Elasticidad',
-    q: 'Tu demanda es elástica (Ep = 2) y subís el precio 10%. ¿Qué pasa con la facturación?',
-    options: ['Cae cerca de 12%.', 'Sube 10%.', 'Sube cerca de 4,5%.', 'No cambia.'],
-    explain: 'La cantidad cae 20%: 1,10 × 0,80 = 0,88. Con demanda elástica, subir el precio baja la facturación.',
-  },
-  {
-    sec: 'Elasticidad',
-    q: 'Si Ep = 0,4 y subís el precio 15%, la facturación…',
-    options: ['Sube cerca de 8,1%.', 'Cae cerca de 8,1%.', 'Sube 15%.', 'Cae 6%.'],
-    explain: 'La cantidad cae 0,4 × 15% = 6% → 1,15 × 0,94 = 1,081. Con demanda inelástica, subir el precio sube la facturación.',
-  },
   {
     sec: 'Elasticidad',
     q: 'La elasticidad cruzada entre dos bienes es negativa. Son…',
@@ -285,12 +255,6 @@ export const QUESTIONS: Question[] = [
     q: '¿Cómo se compone la base monetaria?',
     options: ['Circulante en manos del público más reservas bancarias (C + R).', 'Circulante más depósitos (C + D).', 'Depósitos más préstamos.', 'M1 más plazos fijos.'],
     explain: 'BM = C + R. La oferta monetaria es M = C + D. Es fácil confundirlas.',
-  },
-  {
-    sec: 'Dinero',
-    q: 'Si M crece 40%, V no cambia y Q crece 2%, ¿cuánto suben los precios según la teoría cuantitativa?',
-    options: ['Alrededor de 37,3%.', '42%.', '38%.', '40%.'],
-    explain: '1,40 × 1 = (1 + π) × 1,02 → π ≈ 37,3%. La resta (38%) es solo una aproximación.',
   },
   {
     sec: 'Dinero',
@@ -406,32 +370,9 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Partida doble',
-    q: 'Comprás un equipo de $500.000 + IVA. ¿Por cuánto se activa?',
-    options: ['$500.000.', '$605.000.', '$395.000.', '$105.000.'],
-    explain: 'Los bienes se activan por el neto. Los $105.000 de IVA son crédito fiscal: un activo aparte, no parte del costo.',
-  },
-  {
-    sec: 'Partida doble',
     q: 'El IVA débito fiscal es…',
     options: ['Un pasivo: una deuda con el Estado.', 'Un egreso.', 'Un ingreso.', 'Un activo.'],
     explain: 'El IVA nunca es resultado. D.F. (ventas) = pasivo. C.F. (compras) = activo. La empresa lo recauda, no lo paga.',
-  },
-  {
-    sec: 'Partida doble',
-    q: 'El banco te acredita un préstamo de $500.000. ¿Cuál es el asiento?',
-    options: [
-      'Debe Cuenta corriente / Haber Deudas bancarias.',
-      'Debe Cuenta corriente / Haber Ingresos.',
-      'Debe Deudas bancarias / Haber Cuenta corriente.',
-      'Debe Egresos / Haber Deudas bancarias.',
-    ],
-    explain: 'Sube un activo (Debe) y sube un pasivo (Haber). No hay ninguna cuenta de resultado: pedir prestado no es ganancia.',
-  },
-  {
-    sec: 'Partida doble',
-    q: 'Pagás una cuota de préstamo: $20.000 de capital y $2.000 de interés. ¿Qué es resultado?',
-    options: ['Solo los $2.000 de interés.', 'Los $22.000.', 'Solo los $20.000 de capital.', 'Nada.'],
-    explain: 'El capital cancela pasivo (Debe Deudas bancarias). Solo el interés es egreso.',
   },
   {
     sec: 'Partida doble',
@@ -481,34 +422,6 @@ export const QUESTIONS: Question[] = [
   /* ---------- Análisis (clase 07) ---------- */
   {
     sec: 'Análisis',
-    q: 'En EBT I SA, la empresa ganó $239.200 en el mes pero la caja bajó de $1.200.000 a $359.700. ¿Por qué?',
-    options: [
-      'Porque compró equipos, constituyó un plazo fijo y vendió a crédito: el resultado es económico y la caja es financiera.',
-      'Porque el resultado está mal calculado.',
-      'Porque pagó $840.000 de impuestos.',
-      'Porque los socios retiraron dividendos.',
-    ],
-    explain: 'El activo cambió de forma: $500.000 en equipos, $220.000 en plazo fijo y $605.000 por cobrar.',
-  },
-  {
-    sec: 'Análisis',
-    q: 'Activo corriente de $1.184.700 y pasivo corriente de $445.500. ¿Liquidez corriente?',
-    options: ['2,66.', '0,38.', '1,30.', '$739.200.'],
-    explain: 'AC / PC = 2,66. El 1,30 es la liquidez inmediata y los $739.200 son el capital de trabajo (AC − PC).',
-  },
-  {
-    sec: 'Análisis',
-    q: 'Una empresa muestra un ROE del 170% con un PN muy chico. ¿Cómo se lee?',
-    options: [
-      'Es apalancamiento disfrazado: hay que mirar también el ROA y el endeudamiento.',
-      'Es la mejor empresa del sector.',
-      'El ROE está mal calculado: no puede superar el 100%.',
-      'Significa que no tiene deuda.',
-    ],
-    explain: 'ROE = utilidad neta / PN. Si el PN es mínimo porque casi todo lo financian terceros, el ROE se infla sin que el negocio sea mejor.',
-  },
-  {
-    sec: 'Análisis',
     q: '¿Cuál es la peor opinión que puede dar un auditor?',
     options: ['La abstención de opinión.', 'Con salvedades.', 'Favorable.', 'Adversa.'],
     explain: 'En la abstención el auditor ni siquiera pudo formarse una opinión, generalmente por falta de información. Y recordá: un dictamen favorable no certifica que la empresa esté sana.',
@@ -556,18 +469,6 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Valor',
-    q: 'Un servicio cobra $10.000 y cuesta $7.000. ¿Cuál es su rentabilidad?',
-    options: ['42,86%.', '30%.', '70%.', '142,86%.'],
-    explain: 'Rentabilidad = ganancia / costos = 3.000 / 7.000. El 30% es el margen (ganancia / precio): no son lo mismo.',
-  },
-  {
-    sec: 'Valor',
-    q: 'App SaaS: USD 10.000 de costo fijo, precio de USD 10 y costo variable de USD 2 por usuario. ¿Punto de equilibrio?',
-    options: ['1.250 usuarios.', '1.000 usuarios.', '5.000 usuarios.', '833 usuarios.'],
-    explain: 'CF / (precio − costo variable) = 10.000 / 8 = 1.250.',
-  },
-  {
-    sec: 'Valor',
     q: 'AWS, con infraestructura barata a escala, es un ejemplo de estrategia de…',
     options: ['Liderazgo en costos.', 'Diferenciación.', 'Enfoque.', 'Integración vertical.'],
     explain: 'Liderazgo en costos: AWS. Diferenciación: Apple (diseño + ecosistema). Enfoque: un SaaS de nicho.',
@@ -582,12 +483,6 @@ export const QUESTIONS: Question[] = [
       'La primera etapa del proceso.',
     ],
     explain: 'La eficiencia del proceso completo la fija la etapa restringida, y el trabajo se acumula antes de ella.',
-  },
-  {
-    sec: 'Valor',
-    q: 'Invertís USD 15.000 y generás ingresos por USD 25.000. ¿ROI?',
-    options: ['66,67%.', '40%.', '166,67%.', '60%.'],
-    explain: 'ROI = ganancia neta / inversión = (25.000 − 15.000) / 15.000.',
   },
 
   /* ---------- Valor tiempo y tasas ---------- */
@@ -604,18 +499,6 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Tasas',
-    q: '$10.000 al 10% anual durante 30 años. ¿Cuánto hay al final con interés simple y con compuesto?',
-    options: ['$40.000 y unos $174.500.', '$40.000 y $40.000.', '$30.000 y $174.500.', '$13.000 y $40.000.'],
-    explain: 'Simple: 10.000 × (1 + 0,10 × 30) = 40.000. Compuesto: 10.000 × 1,1³⁰ ≈ 174.494.',
-  },
-  {
-    sec: 'Tasas',
-    q: 'Un plazo fijo tiene TNA 16% con capitalización trimestral. ¿Cuál es la TEA?',
-    options: ['16,99%.', '16%.', '4%.', '64%.'],
-    explain: 'Tasa trimestral = 16% / 4 = 4%. TEA = 1,04⁴ − 1 = 16,99%.',
-  },
-  {
-    sec: 'Tasas',
     q: '¿Cuál es el problema de la TNA?',
     options: [
       'Que no dice cuántas veces se capitalizan los intereses en el año.',
@@ -624,24 +507,6 @@ export const QUESTIONS: Question[] = [
       'Que solo se usa para préstamos.',
     ],
     explain: 'La TNA es información incompleta. La TEA incluye las capitalizaciones y es la que realmente se paga o se cobra.',
-  },
-  {
-    sec: 'Tasas',
-    q: '¿Qué tasa mensual equivale a una TEA del 60%?',
-    options: ['3,99%.', '5%.', '4,5%.', '6%.'],
-    explain: '(1,60)^(1/12) − 1 = 3,99%. Dividir por 12 (5%) está mal: las tasas efectivas se convierten con potencias.',
-  },
-  {
-    sec: 'Tasas',
-    q: 'Una inversión rinde 50% nominal en un año con 40% de inflación. ¿Tasa real?',
-    options: ['7,14%.', '10%.', '90%.', '12,5%.'],
-    explain: '1,50 / 1,40 − 1 = 7,14%. La resta (10%) solo aproxima cuando la inflación ronda el 1% o 2%.',
-  },
-  {
-    sec: 'Tasas',
-    q: 'Ganás 40% en pesos mientras el dólar sube 60%. Medido en dólares…',
-    options: ['Perdiste 12,5%.', 'Ganaste 40%.', 'Perdiste 20%.', 'Quedaste igual.'],
-    explain: '1,40 / 1,60 − 1 = −12,5%. Ganancia en pesos no es ganancia en dólares.',
   },
 
   /* ---------- Anualidades y préstamos ---------- */
@@ -658,12 +523,6 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Préstamos',
-    q: '¿Cuánto vale hoy una perpetuidad de $100 por año con una tasa del 10%?',
-    options: ['$1.000.', '$110.', '$10.000.', 'Infinito.'],
-    explain: 'VP = C / i = 100 / 0,10. Aunque los pagos no terminan nunca, su valor presente es finito.',
-  },
-  {
-    sec: 'Préstamos',
     q: 'En el sistema francés…',
     options: [
       'La cuota es constante y la amortización crece período a período.',
@@ -672,12 +531,6 @@ export const QUESTIONS: Question[] = [
       'El interés se calcula sobre la deuda original.',
     ],
     explain: 'Francés: cuota constante. Alemán: amortización constante. Bullet: capital al final. Directo: interés sobre la deuda original.',
-  },
-  {
-    sec: 'Préstamos',
-    q: 'Préstamo de $1.000 al 10% en 4 cuotas por sistema alemán. ¿Cuánto es la primera cuota?',
-    options: ['$350.', '$315,47.', '$250.', '$100.'],
-    explain: 'Amortización = 1.000 / 4 = 250. Interés = 1.000 × 10% = 100. Cuota = 350. Los $315,47 son la cuota del francés.',
   },
   {
     sec: 'Préstamos',
@@ -755,17 +608,6 @@ export const QUESTIONS: Question[] = [
   },
   {
     sec: 'Proyectos',
-    q: 'En el ejemplo de la clase, ¿por qué el flujo del año 3 incluye $230 y no $110 por el bien de uso?',
-    options: [
-      'Porque al flujo entra la plata de la venta ($230); los $110 son la utilidad contable, que solo sirve para calcular el impuesto.',
-      'Porque $230 es el valor contable del bien.',
-      'Porque se suman las amortizaciones.',
-      'Porque los $110 ya se cobraron en el año 0.',
-    ],
-    explain: 'Rezago técnico $230 (lo que se cobra) − rezago contable $120 = utilidad de $110, que paga 30% de ganancias.',
-  },
-  {
-    sec: 'Proyectos',
     q: 'Un bono paga un cupón del 8% y la going rate es del 10%. ¿Cómo cotiza?',
     options: ['Bajo la par.', 'Sobre la par.', 'A la par.', 'No se puede saber sin el plazo.'],
     explain: 'Paga menos que el mercado, así que su precio es menor al valor nominal. Con VN $1.000 a 4 años vale $936,60.',
@@ -775,12 +617,6 @@ export const QUESTIONS: Question[] = [
     q: 'Sube la tasa de interés de mercado. ¿Qué le pasa al precio de un bono ya emitido?',
     options: ['Baja.', 'Sube.', 'No cambia: es renta fija.', 'Depende de si es convertible.'],
     explain: 'Los pagos están fijos; lo que cambia es la tasa a la que se descuentan. Y cuanto mayor la duration, más cae.',
-  },
-  {
-    sec: 'Proyectos',
-    q: 'Una acción pagará $50 de dividendo, que crece 4% anual, y el inversor exige 14%. ¿Precio por Gordon?',
-    options: ['$500.', '$357.', '$1.250.', '$278.'],
-    explain: 'P₀ = D₁ / (r − g) = 50 / (0,14 − 0,04) = 500.',
   },
   {
     sec: 'Proyectos',
@@ -1519,5 +1355,432 @@ export const QUESTIONS: Question[] = [
       'El primario es para acciones y el secundario para bonos.',
     ],
     explain: 'Nadie compraría en la emisión algo que después no pudiera vender.',
+  },
+
+  /* ---------- Teoría que reemplaza a las preguntas de cálculo ---------- */
+  {
+    sec: 'Economía',
+    q: '¿Cómo se relacionan el crecimiento nominal, el crecimiento real y la inflación?',
+    options: [
+      'Se multiplican: (1 + nominal) = (1 + real) × (1 + inflación).',
+      'Se suman: nominal = real + inflación.',
+      'Se restan: real = inflación − nominal.',
+      'No tienen relación entre sí.',
+    ],
+    explain: 'La relación es multiplicativa. Sumar o restar solo da una aproximación cuando las tasas son chicas.',
+  },
+  {
+    sec: 'Mercado',
+    q: '¿Qué es el equilibrio de mercado?',
+    options: [
+      'El punto donde la cantidad demandada es igual a la cantidad ofrecida: ahí se forman el precio y la cantidad de equilibrio.',
+      'El precio que fija el Estado para que nadie pierda.',
+      'El punto donde la empresa maximiza su ganancia.',
+      'El precio más bajo al que se puede vender.',
+    ],
+    explain: 'Nadie lo decide: si sobra producto el precio baja, y si falta sube, hasta igualar oferta y demanda.',
+  },
+  {
+    sec: 'Mercado',
+    q: 'Un precio máximo fijado POR DEBAJO del equilibrio provoca…',
+    options: ['Escasez: se quiere comprar más de lo que se ofrece.', 'Excedente de producto.', 'Ningún efecto.', 'Un aumento de la cantidad comerciada.'],
+    explain: 'Un precio mínimo por encima del equilibrio provoca lo contrario: excedente. En los dos casos se comercia menos.',
+  },
+  {
+    sec: 'Elasticidad',
+    q: '¿Qué mide la elasticidad-precio de la demanda?',
+    options: [
+      'La sensibilidad de la cantidad demandada ante las variaciones del precio.',
+      'El cociente entre la demanda y la oferta.',
+      'Un valor siempre positivo que indica cuán caro es un bien.',
+      'La variación del precio ante un cambio en el ingreso.',
+    ],
+    explain: 'Es la variación porcentual de la cantidad demandada cuando el precio varía 1%. Normalmente es negativa y se usa su valor absoluto.',
+  },
+  {
+    sec: 'Elasticidad',
+    q: 'Si la demanda de un bien es elástica y la empresa sube el precio, la facturación…',
+    options: ['Baja, porque la cantidad cae más que proporcionalmente.', 'Sube.', 'No cambia.', 'Depende solo de los costos.'],
+    explain: 'Con demanda elástica conviene bajar el precio. Con demanda inelástica, subirlo aumenta la facturación.',
+  },
+  {
+    sec: 'Elasticidad',
+    q: 'Si la demanda de un bien es inelástica y la empresa sube el precio, la facturación…',
+    options: ['Sube, porque la cantidad cae proporcionalmente menos que lo que sube el precio.', 'Baja.', 'Queda igual siempre.', 'Se vuelve cero.'],
+    explain: 'Por eso conviene vender bienes de demanda inelástica: dan más margen para fijar precios.',
+  },
+  {
+    sec: 'Elasticidad',
+    q: '¿Cómo es la curva de una demanda perfectamente inelástica?',
+    options: ['Vertical: la cantidad no cambia aunque cambie el precio.', 'Horizontal.', 'Una hipérbola.', 'Con pendiente positiva.'],
+    explain: 'La perfectamente elástica es horizontal y la unitaria tiene forma de hipérbola.',
+  },
+  {
+    sec: 'Elasticidad',
+    q: 'Para calcular la elasticidad sin que el resultado dependa del punto de partida se usa…',
+    options: ['La fórmula del punto medio (elasticidad arco).', 'El valor absoluto.', 'La elasticidad cruzada.', 'El precio de equilibrio.'],
+    explain: 'Usa los promedios de cantidad y precio, y da lo mismo si el precio sube o baja.',
+  },
+  {
+    sec: 'Dinero',
+    q: '¿Qué dice la teoría cuantitativa del dinero (M · V = P · Q)?',
+    options: [
+      'Si la velocidad del dinero y la producción no cambian, más dinero se traduce en precios más altos.',
+      'Que la cantidad de dinero no afecta los precios.',
+      'Que la inflación solo depende de los costos.',
+      'Que el dinero siempre aumenta la producción.',
+    ],
+    explain: 'Es la base de la inflación monetaria: emitir más de lo que la gente quiere tener sube los precios.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: '¿Por qué el IVA no es un ingreso ni un egreso de la empresa?',
+    options: [
+      'Porque la empresa lo recauda para el Estado: el débito fiscal es un pasivo y el crédito fiscal un activo.',
+      'Porque es un impuesto provincial.',
+      'Porque solo lo pagan las empresas que exportan.',
+      'Porque se registra en el patrimonio neto.',
+    ],
+    explain: 'Quien paga el IVA es el consumidor final; la empresa deposita la diferencia entre el débito y el crédito.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: 'Pedir un préstamo al banco, ¿genera un ingreso?',
+    options: [
+      'No: aumentan el activo (la plata) y el pasivo (la deuda); no hay ninguna cuenta de resultado.',
+      'Sí: es un ingreso de la empresa.',
+      'Sí, pero solo por los intereses.',
+      'Depende del plazo del préstamo.',
+    ],
+    explain: 'Endeudarse no es ganar. Cuando se paga la cuota, solo el interés es un egreso; el capital cancela pasivo.',
+  },
+  {
+    sec: 'Análisis',
+    q: '¿Qué mide la liquidez corriente (activo corriente / pasivo corriente)?',
+    options: [
+      'La capacidad de pagar las deudas de corto plazo con los activos de corto plazo.',
+      'La rentabilidad de los socios.',
+      'Qué parte del activo financiaron terceros.',
+      'El margen de cada venta.',
+    ],
+    explain: 'Es un indicador financiero: en general se espera que sea mayor a 1.',
+  },
+  {
+    sec: 'Análisis',
+    q: '¿Qué mide el ROE?',
+    options: [
+      'La rentabilidad del patrimonio de los socios: utilidad neta / patrimonio neto.',
+      'La liquidez inmediata.',
+      'El endeudamiento.',
+      'El margen bruto.',
+    ],
+    explain: 'Es lo que mira el inversor. Un ROE muy alto con un patrimonio neto muy chico suele ser apalancamiento, no mérito.',
+  },
+  {
+    sec: 'Valor',
+    q: '¿Qué es el ROI?',
+    options: [
+      'Un indicador de rentabilidad: la ganancia neta dividida la inversión total, en porcentaje.',
+      'La ganancia dividida las ventas.',
+      'La tasa mínima que exigen los inversores.',
+      'El valor actual de los flujos de un proyecto.',
+    ],
+    explain: 'Responde "¿cuánto gané por cada peso que puse?". No considera el tiempo ni el riesgo: para eso está el VAN.',
+  },
+  {
+    sec: 'Valor',
+    q: '¿Qué es el punto de equilibrio?',
+    options: [
+      'La cantidad que hay que vender para que los ingresos cubran todos los costos.',
+      'El precio de equilibrio del mercado.',
+      'El momento en que se recupera la inversión.',
+      'La cantidad que maximiza las ventas.',
+    ],
+    explain: 'Se calcula como costos fijos / (precio − costo variable unitario). Por debajo se pierde, por encima se gana.',
+  },
+  {
+    sec: 'Valor',
+    q: '¿Qué diferencia a la rentabilidad del margen?',
+    options: [
+      'La rentabilidad compara la ganancia con el costo o la inversión; el margen, con el precio de venta.',
+      'Son lo mismo.',
+      'El margen siempre es mayor que la rentabilidad.',
+      'La rentabilidad solo se usa en bonos.',
+    ],
+    explain: 'Con los mismos números, la rentabilidad siempre da más alta que el margen.',
+  },
+  {
+    sec: 'Tasas',
+    q: '¿Qué es el valor tiempo del dinero?',
+    options: [
+      'El principio de que una suma vale más hoy que en el futuro, porque hoy se la puede poner a rendir.',
+      'El valor del dinero sin considerar la tasa ni la inflación.',
+      'La inflación acumulada de un período.',
+      'El tipo de cambio en el tiempo.',
+    ],
+    explain: 'Considera la tasa de interés y el tiempo. El valor sin considerar esas variables es el valor nominal.',
+  },
+  {
+    sec: 'Tasas',
+    q: '¿Qué es la TEA?',
+    options: [
+      'La tasa efectiva anual: incluye todas las capitalizaciones del año y es la que realmente se paga o cobra.',
+      'La tasa que se anuncia en los contratos, sin capitalizaciones.',
+      'La tasa descontada la inflación.',
+      'La tasa que cobra el Banco Central.',
+    ],
+    explain: 'La TNA es la que se anuncia; la real es la que descuenta la inflación.',
+  },
+  {
+    sec: 'Tasas',
+    q: '¿Cómo se pasa una tasa efectiva anual a una tasa efectiva mensual?',
+    options: ['Con potencias: (1 + TEA) = (1 + TEM)^12.', 'Dividiendo por 12.', 'Multiplicando por 12.', 'Restando la inflación.'],
+    explain: 'Solo la TNA se divide por la cantidad de capitalizaciones. Las tasas efectivas se convierten con potencias.',
+  },
+  {
+    sec: 'Tasas',
+    q: '¿Cómo se calcula la tasa real?',
+    options: [
+      '1 + tasa real = (1 + tasa efectiva) / (1 + inflación), con las dos tasas en el mismo período.',
+      'Tasa efectiva menos inflación, siempre.',
+      'Tasa nominal por inflación.',
+      'Tasa efectiva más inflación.',
+    ],
+    explain: 'Es la ecuación de Fisher. Si la inflación es mensual y la tasa anual, primero se pasan al mismo período.',
+  },
+  {
+    sec: 'Tasas',
+    q: '¿Qué es el interés compuesto?',
+    options: [
+      'El que se suma al capital y empieza a generar intereses propios en los períodos siguientes.',
+      'El que siempre se calcula sobre el capital original.',
+      'El interés que cobra el Estado.',
+      'El interés de un solo período.',
+    ],
+    explain: 'En el interés simple los intereses no se capitalizan: el crecimiento es lineal y no exponencial.',
+  },
+  {
+    sec: 'Préstamos',
+    q: '¿Qué es una perpetuidad?',
+    options: [
+      'Un flujo de cuotas iguales que se extiende indefinidamente: su valor presente es C / i.',
+      'Un préstamo sin intereses.',
+      'Un bono que vence en un año.',
+      'Un préstamo de cuota decreciente.',
+    ],
+    explain: 'Es la base del modelo de Gordon para valuar acciones.',
+  },
+  {
+    sec: 'Préstamos',
+    q: 'En el sistema alemán, ¿por qué la cuota es decreciente?',
+    options: [
+      'Porque la amortización es constante y el interés, calculado sobre un saldo que baja, también baja.',
+      'Porque el interés se calcula sobre la deuda original.',
+      'Porque la última cuota incluye todo el capital.',
+      'Porque la cuota se fija al inicio.',
+    ],
+    explain: 'En el francés la cuota es constante; en el directo el interés es sobre la deuda original; en el bullet el capital va al final.',
+  },
+  {
+    sec: 'Préstamos',
+    q: '¿En qué sistema se paga todo el capital en la última cuota?',
+    options: ['Bullet.', 'Francés.', 'Alemán.', 'Directo.'],
+    explain: 'Durante el plazo solo se pagan intereses. Se usa cuando la plata entra toda junta al final, y es como pagan muchos bonos.',
+  },
+  {
+    sec: 'Préstamos',
+    q: 'Ordenados de menor a mayor interés total pagado por el mismo préstamo, los sistemas son…',
+    options: ['Alemán < francés < bullet = directo.', 'Francés < alemán < directo < bullet.', 'Directo < bullet < francés < alemán.', 'Todos pagan lo mismo.'],
+    explain: 'El alemán devuelve capital antes. El bullet y el directo pagan lo mismo, pero el directo es peor porque devuelve capital antes y sigue pagando interés sobre todo.',
+  },
+  {
+    sec: 'Proyectos',
+    q: '¿Qué es la duration de un bono?',
+    options: [
+      'La distancia entre el momento de análisis y el baricentro de los pagos que promete el bono.',
+      'El plazo hasta el vencimiento.',
+      'La tasa cupón.',
+      'El precio del bono sobre su valor nominal.',
+    ],
+    explain: 'Cuanto más larga, más tarda en volver la plata y más se mueve el precio cuando cambian las tasas.',
+  },
+  {
+    sec: 'Proyectos',
+    q: '¿Qué supone el modelo de Gordon para valuar una acción?',
+    options: [
+      'Que los dividendos crecen a una tasa constante g para siempre, con r > g.',
+      'Que la acción paga un cupón fijo.',
+      'Que el precio es igual al valor contable.',
+      'Que la empresa no paga dividendos.',
+    ],
+    explain: 'P₀ = D₁ / (r − g). Si g ≥ r la fórmula no sirve.',
+  },
+  {
+    sec: 'Proyectos',
+    q: '¿Qué son los costos hundidos y cómo se tratan en el flujo de fondos de un proyecto?',
+    options: [
+      'Gastos ya hechos que ocurren igual, se haga o no el proyecto: no se incluyen porque no son marginales.',
+      'Costos futuros del proyecto: se incluyen siempre.',
+      'Costos de financiamiento: se suman al final.',
+      'Costos variables: se incluyen solo si son altos.',
+    ],
+    explain: 'Ejemplo: un estudio de mercado pagado antes de decidir el proyecto.',
+  },
+
+  /* ---------- 1° recuperatorio 30/11/2026 (Tema A) ---------- */
+  {
+    sec: 'EBT',
+    q: '¿Qué diferencia principalmente a una EBT de una empresa tradicional de servicios o productos?',
+    options: [
+      'Que su principal fuente de valor es el conocimiento y la tecnología.',
+      'Que vende principalmente en el mercado externo.',
+      'Que tiene menor cantidad de empleados.',
+      'Todas las anteriores.',
+    ],
+    explain: 'Recuperatorio del 30/11/2026. Exportar o tener pocos empleados no define a una EBT.',
+  },
+  {
+    sec: 'EBT',
+    q: '¿Cuáles son los tres vértices del Triángulo de Sábato, en la terminología de Sábato y Botana?',
+    options: [
+      'Gobierno, estructura productiva e infraestructura científico-tecnológica.',
+      'Capital, trabajo y tierra.',
+      'Bancos, empresas e inversores.',
+      'Alumnos, docentes y universidad.',
+    ],
+    explain: 'Recuperatorio del 30/11/2026. Dicho en simple: Estado, empresas y universidad (sistema científico).',
+  },
+  {
+    sec: 'Dinero',
+    q: 'Sobre los componentes del dinero, ¿cuál es incorrecta? (circulante = billetes y monedas del público · reservas internacionales = dólares y divisas del Banco Central · depósitos = dinero del público en el sistema financiero)',
+    options: ['Ninguna: todas son correctas.', 'La del circulante.', 'La de las reservas internacionales.', 'La de los depósitos.'],
+    explain: 'Recuperatorio del 30/11/2026. Ojo: en 2024 la opción decía "las Reservas son los dólares del BCRA", y ahí era incorrecta porque en la base monetaria R son las reservas de los bancos.',
+  },
+  {
+    sec: 'Valor',
+    q: '¿Cuál de estas afirmaciones sobre los cuellos de botella es correcta?',
+    options: [
+      'Son limitaciones en una parte del proceso, que tiene menos capacidad o velocidad que las etapas anteriores o posteriores.',
+      'El rendimiento del proceso lo determinan las etapas más rápidas.',
+      'Nunca provocan acumulación de trabajo pendiente.',
+      'Todas las anteriores.',
+    ],
+    explain: 'Recuperatorio del 30/11/2026. El cuello de botella marca el ritmo de todo el proceso y acumula trabajo antes de él.',
+  },
+  {
+    sec: 'Contabilidad',
+    q: 'En una provisión contable…',
+    options: ['Conozco la fecha de pago pero no el monto.', 'Conozco el monto y la fecha.', 'Conozco el monto pero no la fecha.', 'No conozco el monto ni la fecha.'],
+    explain: 'Recuperatorio del 30/11/2026. Monto y fecha conocidos es una deuda; ni monto ni fecha, una previsión.',
+  },
+  {
+    sec: 'Tasas',
+    q: 'La tasa de interés nominal…',
+    options: [
+      'Ninguna de estas: no brinda toda la información, no dice cuántas veces se capitaliza y no informa el efecto de la inflación.',
+      'Incluye la cantidad de veces que los intereses se capitalizan en un período.',
+      'Nos brinda toda la información que necesitamos.',
+      'Nos informa acerca del efecto de la inflación.',
+    ],
+    explain: 'Recuperatorio del 30/11/2026. "Incluye la cantidad de capitalizaciones" describe a la tasa efectiva, según la corrección de la cátedra en 2023.',
+  },
+  {
+    sec: 'Proyectos',
+    q: '¿Qué condiciones básicas debe cumplir el flujo de fondos de un proyecto?',
+    options: [
+      'Todos los valores deben representar dinero en efectivo y ser marginales: ocurrir solo si se lleva adelante el proyecto.',
+      'Todos los valores deben representar dinero, contable o en efectivo, y ser marginales.',
+      'Todos los valores deben ser en efectivo, incluyendo los que ocurrirían aunque no se haga el proyecto.',
+      'Todas las anteriores.',
+    ],
+    explain: 'Recuperatorio del 30/11/2026. Solo cuenta el efectivo (no lo contable), y solo lo que depende del proyecto.',
+  },
+
+  /* ---------- 2° parcial 2026-1C (Legal) ---------- */
+  {
+    sec: 'Derecho',
+    q: '¿Cuáles son los principales elementos de una relación jurídica?',
+    options: ['Sujeto, contenido, causa y objeto.', 'Solamente el sujeto.', 'Derechos, garantías y sujeto.', 'Sujeto y causa.'],
+    explain: '2° parcial 2026-1C. Sujeto (quiénes), objeto (sobre qué), causa (de dónde surge) y contenido (derechos y obligaciones).',
+  },
+  {
+    sec: 'Derecho',
+    q: '"El federalismo establece la división de poderes en sentido horizontal, con el sistema de pesos y contrapesos entre los tres poderes." ¿Verdadero o falso?',
+    options: ['Falso: eso describe a la forma republicana; el federalismo es la división vertical.', 'Verdadero.'],
+    explain: '2° parcial 2026-1C. Federal = las provincias ceden competencias a un Estado central (vertical). Republicana = división de poderes (horizontal).',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Cuál de las siguientes NO es una fuente material del derecho?',
+    options: ['Los usos, prácticas y costumbres jurídicas.', 'Los fallos inter partes.', 'El derecho comparado.', 'Los principios generales del derecho.'],
+    explain: '2° parcial 2026-1C. Los usos y costumbres son fuente formal (como la ley y los fallos plenarios).',
+  },
+  {
+    sec: 'Derecho',
+    q: '"Un acto jurídico requiere necesariamente la existencia de un simple acto lícito." ¿Verdadero o falso?',
+    options: ['Falso: son dos especies distintas de actos voluntarios lícitos.', 'Verdadero.'],
+    explain: '2° parcial 2026-1C. El acto lícito simple produce efectos jurídicos sin buscarlos; el acto jurídico los busca como fin inmediato. Uno no requiere al otro.',
+  },
+  {
+    sec: 'Derecho',
+    q: 'El Poder Ejecutivo…',
+    options: [
+      'Administra, reglamenta y aplica las políticas de Estado.',
+      'Discute y aprueba las políticas de Estado.',
+      'Garantiza el cumplimiento de los derechos.',
+      'Todas son correctas.',
+    ],
+    explain: '2° parcial 2026-1C. Discutir y aprobar leyes es del Legislativo; garantizar los derechos, del Judicial.',
+  },
+  {
+    sec: 'Derecho',
+    q: 'Para que se configure un acto voluntario necesitamos… (discernimiento · intención · voluntad)',
+    options: ['Discernimiento e intención (A y B).', 'Todas.', 'Discernimiento y voluntad.', 'Intención y voluntad.'],
+    explain: '2° parcial 2026-1C. Las condiciones internas son discernimiento, intención y libertad. "Voluntad" no es uno de los elementos: es lo que resulta de los tres.',
+  },
+  {
+    sec: 'Contratos',
+    q: 'Respecto de la forma, la regla general en los contratos es…',
+    options: ['La libertad de forma.', 'La solemnidad absoluta.', 'La escritura pública obligatoria.', 'La forma exclusivamente verbal.'],
+    explain: '2° parcial 2026-1C. Las excepciones son la forma escrita (instrumento privado) y la solemnidad absoluta (escritura pública).',
+  },
+  {
+    sec: 'Contratos',
+    q: 'Un contrato en el que una sola parte asume obligaciones es…',
+    options: ['Unilateral.', 'Bilateral.', 'Plurilateral.', 'Oneroso.'],
+    explain: '2° parcial 2026-1C. Ejemplo: la donación. Si las dos partes se obligan, es bilateral.',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'La sociedad unipersonal solo puede constituirse como…',
+    options: ['Sociedad Anónima.', 'SRL.', 'Sociedad Colectiva.', 'Sociedad de Capital e Industria.'],
+    explain: '2° parcial 2026-1C. Es la SAU (Ley General de Sociedades). La excepción por fuera de la LGS es la SAS de la Ley 27.349.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'Para agregar un rubro a los que promueve el art. 2 de la Ley de Economía del Conocimiento hace falta que…',
+    options: ['Lo determine la autoridad de aplicación (el Poder Ejecutivo).', 'Lo determine el Poder Judicial.', 'El Congreso dicte una nueva ley.'],
+    explain: '2° parcial 2026-1C. La ley dice que el Poder Ejecutivo puede ampliar los rubros en virtud de las tecnologías emergentes.',
+  },
+  {
+    sec: 'Promoción',
+    q: 'De acuerdo con la Ley de Economía del Conocimiento, las Sociedades Anónimas…',
+    options: [
+      'Pueden inscribirse al régimen si cumplen con todos los requisitos.',
+      'No pueden inscribirse por limitar su responsabilidad, aunque cumplan los requisitos.',
+    ],
+    explain: '2° parcial 2026-1C. El régimen es para personas jurídicas: una SA puede entrar si cumple.',
+  },
+  {
+    sec: 'Promoción',
+    q: '"Las actividades de autodesarrollo están incluidas en el régimen de la LEC, por fomentar la I+D en las PyMEs." ¿Verdadero o falso?',
+    options: ['Falso: el autodesarrollo está excluido (art. 5).', 'Verdadero.'],
+    explain: '2° parcial 2026-1C. Lo desarrollado para uso propio o para empresas vinculadas no computa.',
+  },
+  {
+    sec: 'Promoción',
+    q: '"La determinación de un tiempo máximo de un régimen de promoción es un requisito fundamental para su existencia." ¿Verdadero o falso?',
+    options: ['Verdadero.', 'Falso.'],
+    explain: '2° parcial 2026-1C. Según la cátedra, sin plazo máximo el sector se vuelve rent-seeker y vive del beneficio.',
   },
 ];
