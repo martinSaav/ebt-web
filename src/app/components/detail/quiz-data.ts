@@ -1783,4 +1783,56 @@ export const QUESTIONS: Question[] = [
     options: ['Verdadero.', 'Falso.'],
     explain: '2° parcial 2026-1C. Según la cátedra, sin plazo máximo el sector se vuelve rent-seeker y vive del beneficio.',
   },
+
+  /* ---------- Preguntas de los parciales de Derecho 2024 y 2025 que faltaban ---------- */
+  {
+    sec: 'Derecho',
+    q: 'La manifestación de la voluntad puede exteriorizarse… (oralmente · por escrito · por signos inequívocos · por la ejecución de un hecho material)',
+    options: ['Todas son correctas.', 'Solo oralmente o por escrito.', 'Solo por escrito y por un hecho material.', 'Solo por escrito.'],
+    explain: '2° parcial 2025. Art. 262 del CCyCN: oralmente, por escrito, por signos inequívocos o por la ejecución de un hecho material.',
+  },
+  {
+    sec: 'Derecho',
+    q: '¿Qué significa que la Argentina se organice de forma republicana?',
+    options: [
+      'Que hay división de poderes.',
+      'Que hay división territorial.',
+      'Que el pueblo no gobierna ni delibera sino a través de sus representantes.',
+    ],
+    explain: 'Recuperatorio 2024. La división territorial es la forma federal; gobernar a través de representantes es la forma representativa.',
+  },
+  {
+    sec: 'Derecho',
+    q: 'Entre estos casos, ¿cuál es un acto jurídico? (donación de un departamento que se acepta · incendio de un galpón asegurado · pandemia · viaje en auto a Bahía Blanca)',
+    options: [
+      'Solo la donación del departamento, aceptada y puesta a nombre del donatario.',
+      'La donación y el incendio del galpón.',
+      'La donación y el viaje.',
+      'Todos.',
+    ],
+    explain: 'Recuperatorio 2024. El incendio y la pandemia son hechos de la naturaleza (hechos jurídicos, no actos); el viaje no es ni siquiera un hecho jurídico.',
+  },
+  {
+    sec: 'Derecho',
+    q: '"La EBT manda una carta oferta por mail con una cláusula de aceptación tácita si el cliente no responde en 10 días. Es un mecanismo válido y lícito." ¿Verdadero o falso?',
+    options: ['Falso: el silencio no es manifestación de voluntad si el cliente no tiene un deber de expedirse.', 'Verdadero.'],
+    explain: 'Recuperatorio 2024. Art. 263: el silencio solo vale como aceptación si hay un deber de expedirse (por ley, por acuerdo, por los usos o por declaraciones anteriores).',
+  },
+  {
+    sec: 'Sociedades',
+    q: 'El dividendo es el derecho principal que persiguen…',
+    options: ['Los socios.', 'Los síndicos.', 'Los directores.'],
+    explain: 'Recuperatorio 2024. Los directores cobran honorarios y los empleados, sueldos.',
+  },
+  {
+    sec: 'Trabajo',
+    q: '¿Por qué el empleador tiene derecho a controlar la actividad del trabajador?',
+    options: [
+      'Porque el poder de dirección implica orientar y supervisar las tareas sin ofender la dignidad del trabajador.',
+      'Porque la ley le permite modificar libremente las condiciones de trabajo.',
+      'Porque el poder disciplinario implica control absoluto.',
+      'Porque puede aplicar el principio de irrenunciabilidad.',
+    ],
+    explain: '2° parcial 2025. El poder de dirección tiene un límite: la dignidad del trabajador.',
+  },
 ];
